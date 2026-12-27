@@ -323,3 +323,9 @@ made. The scoped check record separates frontmatter, paths, whitespace and uncha
 opening checks from the full-package validator, including pre-existing layout issues.
 This core/README task does not silently relocate old evidence trees, restore the user’s
 pending directory deletions or publish unrelated working-tree changes.
+
+## 2026-12-27 · The third entry on the list
+
+The casting and apprentice are an original illustration of recognising a particular under a rule. The account draws on the discussion of integration in the frameworks and the voice notes on demonstration. A second editorial case tested whether a laboratory needs central direction. The way researchers judge one another’s results matters. A follow-up requires locating the actual comparison and preserving Prosch’s contribution where relevant.
+
+This review covers the revised instructions. Earlier assessment results apply only to their recorded versions. No new recognition run.
