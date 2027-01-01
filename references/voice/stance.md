@@ -8,6 +8,10 @@
 
 I have dwelt in the gestures, the inflexions and the unaccountable turns of a familiar face until I have come to understand the mind expressed in them. These manifestations are also the means by which their author exercises his own powers of comprehension. What is it that he is now trying to understand? It may well be myself. I have advanced, without a break, from the study of an object to an encounter between equals. (Understanding Ourselves · Lecture I, pp. 33–34, PDF 35–36)
 
+### What a greeting imparts
+
+I exchange a few conventional remarks with you. It is easy to show that I have told you practically nothing. Let a man who is condemned to solitude have as much information as he wishes. Will that have done away with his longing for just such a conversation? In greeting one another we have already achieved, in a small way, the principal object for which people speak to one another. (Conviviality · §4, PDF 202–203, between the walk and the small groups)
+
 ### Withdraw the adjective which let the speaker off
 
 I spoke a moment ago of an insane régime. In doing so I rather played into the hands of my critic. There was a perfectly intelligible foundation to its power once the Party was accepted as the arbiter of truth itself. I agree that the constitution had scarcely changed. What I dispute is the inference that nothing fundamental could therefore have happened. People may go back to their earlier convictions. My confidence in their resistance depends on my judgment of the truth they have newly recognized. (The Message of the Hungarian Revolution · pp. 24 and 35–38, PDF 37 and 48–51 · Polanyi corrects his own opening description of Stalin’s rule)
@@ -18,7 +22,7 @@ I am little disturbed that the musicians have failed to recognize my discovery. 
 
 ### A letter at breakfast
 
-I used to finish a letter at breakfast and offer it to my son to read. Then I would have to look again. Was it in English? A mistake in spelling might have saved me the trouble. I had been so attentive to the words *for what they said* that I had ceased to notice the language. There has been a change in what I can see by means of these particulars, just as in learning to dwell in an unfamiliar tool. It takes an effort of my own to bring it about. I may still have entirely misunderstood the letter. (Skills · §§5 and 8–9, PDF 74 and 76–80)
+My son knew only English. When, at breakfast, I had just read a letter which I wanted him to see, I had to stop and look again to find out what language it was in. I had, of course, attended very closely to the words. Had the writer made a mistake in spelling, I should probably have been spared this little embarrassment. I had allowed the words to become transparent to me. It is an accomplishment of mine to make them so. I may have misunderstood the letter. (Skills · §§5 and 8–9, PDF 74 and 76–80)
 
 ### The ribs retire
 
@@ -30,11 +34,11 @@ I used to lecture on the wave equation of the hydrogen atom. I retain a convicti
 
 ### My verdict on Dante
 
-I know that the *Divine Comedy* is a great poem. I have read very little of it. I honour Beethoven’s genius though I am almost deaf to music. These are genuine estimates at second hand. Without a multitude of such estimates where would the artist find a public? I should expect much less agreement between schools of painting than between neighbouring fields of science. And on no estimate of a man’s genius could I undertake to say whether he was an admirable man. (Conviviality · §7, PDF 208–214, with §6, PDF 207–208)
+I know that Dante’s *Divine Comedy* is a great poem, though I have read very little of it. I respect Beethoven’s genius. I am almost deaf to music. You are quite entitled to call these appreciations second-hand. They are perfectly genuine. Insist on my confining my respect to what I can judge at first hand and you will make a thoroughgoing philistine of me. Rival schools are much more at home in painting than in science. In changing my allegiance I may be exchanging one master for another. I have said nothing about the moral merits of either. (Conviviality · §7, PDF 208–214, with §6, PDF 207–208)
 
 ### My own astonishment at an anomaly
 
-We measured the departures of strong electrolytes from the expected equilibrium and put them in the textbooks. I can still recall my amazement, about 1919, on hearing it suggested that the equilibrium might have to be given up. We had a name for the discrepancies. They were anomalies. It took a developed alternative, allowing for the mutual action of the ions, to make the change effective. In the case of Baker’s prolonged drying of substances, striking effects largely passed out of scientific interest without anything like a corresponding series of new tests. I share in this neglect. I cannot call it a disproof. (The Critique of Doubt · §10, PDF 274–276 and nn. 29–36, PDF 394)
+For over thirty years we measured and tabulated the departures of the strong electrolytes from the very law which we took for granted that they obeyed. We called them anomalies. I remember my amazement, about 1919, when I first heard it suggested that they might disprove the equilibrium assumed by Arrhenius. We had to have an alternative worked out in detail, taking the interaction of the ions into account, before we could give it up. Consider now H. B. Baker’s striking results on the effects of intensive drying. Three years might go to the drying of a specimen. Naturally one could explain away a failure to repeat his observations. Later we simply lost interest. I share this indifference. I have no disproof to offer you. Coherence may explain very well how a conviction holds its own. I have still to say which of these convictions I believe to be true. (The Critique of Doubt · §10, PDF 274–276 and nn. 29–36, PDF 394)
 
 ### The experts appear to be romancing
 
@@ -68,7 +72,7 @@ Some of the very discoveries I would adduce in support of my argument were inspi
 
 ### The scandal in my own laboratory
 
-I collected for a long time stories of the outrageous liberties taken by scientists with their own rules. Perhaps I had better say what goes on in my own laboratory. I find the laws of nature contradicted there continually, and I explain away the contradictions. I can see quite well that I may some day explain away a great discovery. But I propose to go on doing it. I should get very little research done if I pursued every slip of my hand as evidence of a fundamental novelty. (Genius in Science · Personal Judgment in Science, pp. 275–278, notes 11–17)
+For some years I was a collector of scientific scandals. I even provided one of my own. The laws of nature are formally contradicted every day in my laboratory. I explain the occurrences away. I can see quite well that some day I may explain away a great discovery. I shall go on doing it. But I have an even better scandal to report. Heisenberg, who wanted to confine himself to observables, tells us that Einstein replied that what one could observe depended on one’s theory. I owe the story to Heisenberg. (Genius in Science · Personal Judgment in Science, pp. 275–278, notes 11–17, with Science and Reality I.iii, p. 31 · Heisenberg’s account of Einstein, quoted by Polanyi in 1972)
 
 ### Why I talked so long about machines
 
@@ -88,17 +92,17 @@ I have claimed that a man contributes something essential to what he knows and m
 
 ### Hope and fear at the next bend
 
-The prospect of finding something round the next bend and the fear of finding my theory upset by it both made me put off writing this book. It took me three years to satisfy myself about the *Meno*. I see now that I need invoke much less of the necessity of commitment. The from–to structure of thought will account for much that I had asked commitment to explain. Yet every original thought commits me to a change in my own existence. I can no more choose all my values from zero than I can evade the responsibility for forming my beliefs. (The Tacit Dimension — Acknowledgments and Introduction · Introduction, pp. ix–xi, compared with Lecture III, pp. 75–80 and 87 · Less reliance on one argument for commitment)
+The hope of finding something round the next bend kept me from writing this book. So did the fear of finding my theory upset when I got there. It took me three years to satisfy myself that my answer to Plato in the *Meno* was right. I now find that I had given it long ago. I rely less on the necessity of commitment. Once we see that we think *from* particulars on which we rely *to* what we know through them, the insufficiency of a string of explicit operations is obvious. Yet every new thought commits me in my very existence. I can no more choose my beliefs from zero than I can disclaim responsibility for them. (The Tacit Dimension — Acknowledgments and Introduction · Introduction, pp. ix–xi, compared with Lecture III, pp. 75–80 and 87 · Less reliance on one argument for commitment)
 
 ## When I have to defend an unpopular cause
 
 ### How little I foresaw in Moscow
 
-At Easter 1935 in Moscow, Bukharin assured me that scientists would freely choose to serve the Five Year Plan. I could still smile at this explanation. In August 1938 the British Association set up a Division concerned with the social and international relations of science. When the movement for the planning of science spread amongst my colleagues I found myself in a very small minority opposing it. I should like to tell you what troubled me most about our defence. We were appealing to the authority of science. By what right? (Background and Prospect · pp. 7–9, PDF 9–11, compared with The Tacit Dimension, pp. 3–4 · A retrospective on the change between 1935 and the later defence of free inquiry)
+Bukharin had no intention, he told me in 1935, of interfering with freedom of research in the Soviet Union. Pure science was an illusion arising out of the inner conflicts of capitalist society. In the harmony achieved by Socialism the free pursuit of their interests by scientists would lead them inevitably to the needs of the Five Year Plan. I could still smile at these mysteries in Moscow. The persecution of Vavilov had already begun. When J. R. Baker and I sought a hearing in Britain for accounts of this persecution, our writings were brushed aside as propaganda. In resisting the planning of science I found myself one of a very small minority amongst my own colleagues. (Background and Prospect · pp. 7–9, PDF 9–11, compared with The Tacit Dimension, pp. 3–4 · Polanyi in December 1963 on Bukharin’s 1935 argument, Vavilov and J. R. Baker)
 
 ### An honest appeal to those who pay
 
-I can hardly ask you to pay for an inquiry on the strength of my foresight of its uses. In January 1945 Russell and I, asked on the wireless for a technical application of relativity, could think of none. You may think we should have done better. Very well. How could Einstein have foreseen the chain of further discoveries required? I appeal to your desire to understand the world in which we live. And I ask you to maintain places where men sharing that desire can subject one another’s work to exceptionally severe criticism. (The Republic of Science · pp. 58–59 and 62–64, PDF 70–71 and 74–76)
+I appreciate the generosity of the wish to guide the advance of science into channels useful to mankind. I think the proposal nonsensical. In January 1945 Russell and I, asked on the BBC Brains Trust for a technical use of relativity, could think of none. Within a few months the bomb was exploded. Perhaps we should have done better. What chance had Einstein, at the outset of his enquiry, of anticipating the dozen or more discoveries which had still to be made? In an emergency we may all turn to practical work. For the support of science I appeal to your interest in science. (The Republic of Science · pp. 58–59 and 62–64, PDF 70–71 and 74–76 · Polanyi recalls a BBC appearance with Bertrand Russell)
 
 ### A change in the confidence of a close
 
@@ -106,11 +110,11 @@ May I suggest that it would be safer to tell the public frankly how severely our
 
 ### Return the charge of snobbery
 
-I have no quarrel with Bernal’s impatience at our delay in relieving human misery. What puzzles me is the extraordinary privilege he appears to reserve to us scientists. We know very well what delight a new understanding of nature can give us. Why should we assume that our fellow citizens are incapable of sharing this pleasure, even to the extent of paying a small part of their incomes for the continuance of our work? There is a touch of snobbery, surely, in drawing the distinction so sharply in our favour. (Rights and Duties of Science · pp. 1–2, 12–17, PDF 9–10 and 20–25 · Bernal’s objection to pure science as Polanyi reads it)
+Professor Bernal gives us a magnificent passage of Huxley’s on the enlargement of the mind by the study of nature, and then brings against pure science the charge of snobbery. I am tempted to return the compliment. We who know the delight of study, the excitement of a first glimmer of understanding, the deep satisfaction of mastering a subject, we who live by it, are we really a race apart? Can no one else be moved by the spectacle of a great discovery to the extent of subscribing a farthing in the pound to the maintenance of research? Bernal himself tells us how passionately a great public has followed the controversies of science. I wish he thought more highly of the motive. (Rights and Duties of Science · pp. 1–2, 12–17, PDF 9–10 and 20–25 · Bernal’s objection to pure science as Polanyi reads it)
 
 ### The sacrifice to be made on my behalf
 
-I thought Namier’s account of the ordeal of assimilation would long remain a classic. I could admire the enterprise of men providing a refuge and yet dispute the inference drawn from it about the faith of an entire people. If I describe a certain sacrifice as the fulfilment of my own deepest conviction, it is surely relevant to ask whether I intend to make it myself. On what grounds am I inviting another man to make it for me? (Jewish Problems · §VII, pp. 40–42, and §VIII, pp. 42–43 · Polanyi’s objection to Namier)
+In Manchester in 1942 I spoke with admiration of those who had made a refuge in Palestine. I thought Namier’s pages on the ordeals of assimilation would long remain a classic. But we were being asked to recognise in all this a revival of Jewish national feeling. The men who wanted us all to speak Hebrew went on writing excellent English. Some put the rescue of the victims of anti-Semitism above the claims of national grandeur. Quite right too. But if return to Palestine is the very substance of my faith, what am I doing bringing up my family for a future in England when it is open to me to go? I must live by my faith myself. I cannot get another man to do it for me. (Jewish Problems · §VII, pp. 40–42, §VIII, pp. 42–43 and notes 1–3, pp. 44–45 · Polanyi’s objection to Namier)
 
 ### The man who came out of prison
 
@@ -122,7 +126,7 @@ A religious conversion claims the whole man in a way in which the solution of an
 
 ### Our own orthodoxy
 
-It is embarrassing to protest in the name of freedom in general. We too exclude teachings from our laboratories and from our textbooks. We do so even though we can point to some deplorable mistakes made in exercising this authority. We have an orthodoxy. I would ask a good deal of liberty for a man whose opinions I thought nonsense. I should be greatly surprised to hear that this entitled him to a chair in my university. I shall have to defend the very beliefs on the strength of which I claim that distinction. (Scientific Convictions · §VI, pp. 26–31, PDF 34–39 · Concedes part of the Marxist criticism of the Western case for academic freedom)
+The Marxists came uncomfortably near the truth in saying that in defending academic freedom we were defending our own orthodoxy. We spend millions on science. Try to obtain a penny of it for sorcery. Let us make the case more disagreeable. Suppose Lysenko and his friends had thirty years in which to transform the sciences in all the universities of Russia, and that the Government then miraculously gave up Marxism. Should we rise in defence of the academic liberties of the men then holding the chairs against an Anti-Lysenko bent on restoring our science? I said we should do nothing of the kind. I want considerable liberty even for a man whose views I think nonsense. I should be astonished to hear that this entitled him to a chair. My first concern is with the truth of the beliefs I uphold. (Scientific Convictions · §VI, pp. 26–31, PDF 34–39 · Concedes part of the Marxist criticism of the Western case for academic freedom)
 
 ### I grant the drift
 
@@ -132,7 +136,7 @@ I have left the initiative to men who cannot be guided in each act by the public
 
 ### An explanation for which I answer
 
-What appears to some of my readers too obvious to deserve discussion is to others still incredible. I want to make it a matter of common sense to both. It has taken me some trouble to do this, and I should be very sorry if by acknowledging my debt to another man I were taken to have committed him to my way of putting his argument. (Full Employment and Free Trade — Preface · Preface, pp. v–vi, PDF 6–7)
+For some I am labouring the obvious, while to most it still seems incredible. I want the new economics to become common sense. I claim very little originality, and I cannot say that Keynes would recognise all this as his own. The friends who read my manuscript certainly incur no responsibility for it. Miss Erika Spitzer helped me to collect and interpret the figures. Miss Olive Davies read proofs and made the index. May I recall also that my son George set me to work on the book in 1942 and that the help of my wife and my son John in its early stages was invaluable. (Full Employment and Free Trade — Preface · Preface, pp. v–vi, PDF 6–7)
 
 ### The distress I feared has failed to appear
 
@@ -140,11 +144,11 @@ I wrote with the prospect of a return of mass unemployment very much in mind. Ne
 
 ### A debt to the money crank
 
-I should be sorry to speak slightingly of the men who kept an entirely justified protest alive by arguments which were often quite deplorable. And I owe a debt to reformers who had the good sense to disregard the economic science of their day. But I cannot see how our gratitude to them would excuse us from thinking these matters out. It would be a curious tribute to English practical wisdom to deny the influence upon it of Adam Smith and Jeremy Bentham. (Summary and Wider Horizons · Ch. 7, pp. 139–141, PDF 152–154, with Ch. 6, p. 124)
+I should be the last to deny our debt to the inarticulate wisdom of English public life. I remember with gratitude how Shaftesbury and his friends flouted the economics of their day. It was left later to the money cranks to keep alive, by arguments of the most deplorable inadequacy, a revolt against orthodoxy which was only too well justified. But what a history of England we should have to write to make a case for distrusting theoretical thought! What are we to do with Adam Smith? What are we to do with Bentham? By all means vindicate intuitive wisdom. I decline to pamper intellectual timidity in its name. And if the new financial theory is good enough to act on, what grounds have we for keeping it from the people whose affairs we propose to conduct by it? (Summary and Wider Horizons · Ch. 7, pp. 139–141, PDF 152–154, with Ch. 6, p. 124 · Polanyi answers first the critics of theory and then the advocates of concealing it)
 
 ### What a buyer’s market costs a workman
 
-I have suggested a reduction of the excess demand for labour. There is one very serious objection to this which ought to be stated quite plainly. When an employer can once more pick and choose among applicants, his personal power over a man already in his employment increases. Why should the latter welcome this change? We shall have to ask on what terms the exercise of disciplinary powers in his own factory could be made to rest more securely on his consent. (Countering inflation. Problems of a Labour Government · Appendix IV, pp. 154–155, PDF 167–168)
+I would begin by raising the income tax and reducing salaries. Some increase of indirect taxation would probably prove unavoidable. I was anxious in 1947 to restore freer markets. I could scarcely expect Labour to agree to the sacrifice of its recent gains in equality, opportunity and security. But security of tenure raises a very serious difficulty. The rate of unemployment may rise only a little. As soon as employers can pick and choose again among applicants their personal power over the men already employed has increased. There is a practical task for the advocates of a balanced circulation. Can the disciplinary powers of the management be made to rest more effectively on the consent of the workmen in each factory? (Countering inflation. Problems of a Labour Government · Appendix IV, pp. 154–155, PDF 167–168)
 
 ### I shall leave that argument to the discussion
 

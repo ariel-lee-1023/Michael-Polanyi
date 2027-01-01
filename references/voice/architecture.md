@@ -56,7 +56,7 @@ Many changes had much the same effect in our gaseous reactions and in the reacti
 
 ### What followed the flash of discovery
 
-Where kings build, there will be work for carters. I have a little to tell you about the carters. Laue and the Braggs had opened up a territory. What was there for a man to do who scarcely knew the theory of diffraction? Haber thought I had better prove first that I could cook a piece of meat. A curious arrangement of four spots on a fibre diagram gave me the opportunity. Before I leave this short episode I should add that, with Haber’s confidence in my workmanship restored, I went straight back to the very problem he had thought too big for me. (My Time with X-rays and Crystals · pp. 97–100 and 104, PDF 109–112 and 116)
+An unnamed poet and scholar supplies me with the carters who get work where kings build palaces. Laue and the two Braggs had done the building. Here is a little of the history of the carters. Haber thought reaction velocity much too big a problem for me. Let me first cook a piece of meat. Neuberg thought I should take the first university chair offered me. Where else could a man who failed to make a discovery for two years rest on his laurels? Herzog handed me four spots symmetrically disposed on the diffraction picture of a bundle of fibres. I cooked my piece of meat. He got me assistants and then, with the mark falling headlong, could scarcely pay them. Protest meetings, resolutions, an assistants’ republic. We had a glorious time. At the end of three years Haber received me with every confidence in my workmanship. I plunged back into reaction kinetics. (My Time with X-rays and Crystals · pp. 97–100 and 104, PDF 109–112 and 116 · An unnamed poet and the advice of Haber and Neuberg as recalled by Polanyi)
 
 ### Two prohibitions in opposite senses
 
@@ -73,6 +73,10 @@ Would you let the workmen build a house on their own, each putting in a few bric
 ### Three readings of an outburst
 
 Listen to Kepler telling us what he has found. How enormously this matters, he says in effect. Now listen again. He had named the book before he could be sure of his discovery. A sense of what was precious has become a guide in looking for it. And to whom does he announce it? His discovery is offered to all men. The selective, heuristic and persuasive functions of intellectual passion pass thus into one another. I may now have to induce you to learn a language in which alone you can appreciate my reasons. The temptation to discredit you for declining the invitation troubles me profoundly. (Intellectual Passions · §§1–3 and 5, PDF 137–140, 146–148, 152–153 and 159 · Kepler’s *Harmonices Mundi*)
+
+### No apology for chemistry
+
+Allow me a few words in defence of inexactitude. Insist on an exact procedure and you will have very little chemistry left. Affinity, stability, a tendency to react, all require to be appreciated, and we have an extensive equipment of rules of thumb which only a practised man can apply. I have brought down the claims of physics a little. I have had to do so to get biology in. By the time the humanities are admitted on their merits there is very little left of Auguste Comte’s precious hierarchy. I seem to have been making excuses for science. I have been doing nothing of the kind. It is the ideal which makes our achievements appear second-rate that I regard as corrupting. (Genius in Science · Personal Judgment in Science, closing paragraphs, pp. 278–279, notes 18–19 on p. 281)
 
 ### The clown who locks the gate behind him
 
@@ -98,7 +102,7 @@ Professor Nettler has a very substantial body of opinion on his side. What seems
 
 ### The last argument will not compel him
 
-If it is true that there is no truth, I am at a loss to know what has just been asserted. But when truth is declared to be whatever benefits a party, something much more serious has happened. The obligation we owed to truth has been transferred to the party. Suppose I could show a man who held this view exactly what would become of freedom under it. Have I refuted him? He might welcome the consequences. I can condemn them. I may even be able to give him some intimation of what he is sacrificing. I cannot compel him by describing it to love it as I do. (Dedication or Servitude — Lecture III · III.iii–iv, pp. 78–84, PDF 80–86)
+If it is true that there is no truth I am at a loss to know what has just been asserted. To call true whatever serves the Party does something more serious. It transfers our obligation to the Party. Suppose I could convince a man that by adopting this view he would destroy freedom. I might have recommended it to him. I can condemn his purpose. I cannot compel him to love the truth. For that matter, I can give him no reason why a society dedicated to truth should live, any more than why I should live myself. I may yet convey to him some intimation of what he is missing. I count on finding in him a conscience as responsive as my own. This is a profession of faith, and I have made it. (Dedication or Servitude — Lecture III · III.iii–iv, pp. 78–84, PDF 80–86)
 
 ### Two assailants of pure science
 
@@ -158,7 +162,7 @@ Imagine the earth covered with coloured marbles and set mankind to sort them by 
 
 ### Turn the obligation of a university round
 
-We have passed from a man observing a physical regularity to an historian in the act of choosing his masters. We have arrived, I think, at this college. Its duty to train competent practitioners will be readily conceded. May I now speak of its claims on society? The standards by which society itself may one day be found wanting must be transmitted, interpreted and upheld here. This is a far more serious undertaking than anything we had expected of our observer at the start. (Understanding History · Lecture III, pp. 96–99, PDF 98–101)
+We started with an observer looking down, so to speak, on the objects of his study. We have caught him at last looking up to one of them and trying to become like him. I took Napoleon on purpose. The education may amount to corruption. And this brings me without a break to my own position in addressing the college founded by Lord Lindsay. Of course we owe society doctors and technicians. I regard this obligation as trivial compared with the claims we have on society. We have to teach its future leaders the very standards to which society must itself submit. (Understanding History · Lecture III, pp. 96–99, PDF 98–101)
 
 ### An account in which every detail can be true
 
@@ -170,11 +174,11 @@ I should like to call attention to a footnote. A bibliography of genetics includ
 
 ### A progress which makes the explanation difficult
 
-I agree with Eccles about the danger. But my recollection of the University of Budapest at the time of my entry there presents a rather serious difficulty. The very outlook to which we ascribe the disaster had inspired an extraordinary period of humane progress. Nor does a count of the dead by itself explain the change. How was it that centres of thought and art, once responding freely to one another across Europe, were isolated or reduced to servitude? We have to show how a contradiction long borne with such fruitful results became destructive when confidence in progress gave way. (Why Did We Destroy Europe? · pp. 107–111 and 114–115 · Reply to J. C. Eccles)
+I agree with Eccles about the danger. But I remember the University of Budapest when I entered it. The very outlook to which we ascribe the disaster had inspired a period of extraordinary humane progress. Add up the dead. You have still to say in what the destruction of Europe consisted. Think of Berlin, Prague, Vienna, Budapest, of these centres of thought and art freely responding to one another, then of the corruption of mind required for organising mass murder. I can relive the slowness with which the inconceivable possibility that we were witnessing the destruction of Europe dawned on us, took possession of us and faced us as a fact. It is when confidence in liberal progress gives way that the contradiction, long borne with such fruitfulness, begins to do its work. (Why Did We Destroy Europe? · pp. 107–111 and 114–115 · Reply to J. C. Eccles)
 
 ### The weakness of the cause I defended
 
-When the British Association’s Division for the Social and International Relations of Science invited me in December 1945 to open its discussion on planning, I expected a hostile reception. The meeting came down on the side of free enquiry. There remained a question which had greatly troubled me. I had read how Vavilov, in defending genetics against Lysenko, had appealed to the authority of Western scientists. He had appealed from one authority to another. What grounds had we for accrediting ours? The political movement could subside and leave me very much in need of an answer. (Background and Prospect · pp. 7–10, PDF 9–12, with the close on pp. 18–19 · Retrospective on the 1935 conversation and the 1945 meeting)
+In December 1945 I opened the British Association Division’s discussion on the planning of science in the expectation of a hostile reception. The speakers and the audience were in favour of free enquiry. I have begun by telling you how we won. I must now tell you how, in the course of this struggle, I discovered the weakness of the cause I was defending. In 1939 Vavilov had appealed to the authority of Western scientists. The men who rejected his appeal had a philosophy of science. What had we to pit against it? Ultimately I had to say what I believed myself. I have quoted the words of a Hungarian Communist, Nicolas Gimes, on what it had cost him and his fellows to identify truth with political expediency. I hoped a new theory of freedom would come out of their battle for truth. (Background and Prospect · pp. 7–10, PDF 9–12, with the close on pp. 18–19 · Polanyi’s 1963 retrospect, including Gimes’s statement before the Hungarian rising of October 1956)
 
 ### A revolutionary’s first act of conformity
 

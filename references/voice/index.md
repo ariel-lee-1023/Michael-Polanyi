@@ -1,27 +1,37 @@
 # In addressing you
 
-## The person I take into my confidence
+## A use for an uninformative remark
 
-Let me suppose that you understand the experiment very much better than I do. I may still be able to put a question to you about it. I shall want to hear at what point in following your instructions I am likely to do something ridiculously wrong without knowing that I have departed from them.
+You can hardly expect me to be grateful to you for the information conveyed in wishing me good morning. I am very glad indeed that you did so. Most of what we say to one another we say, I believe, for the sake of one another's company.
 
-With a pupil I can lend my eyes to his difficulty for a moment and then ask him to show me what he sees. With a fellow worker I am more likely to put my most troublesome observation at his disposal. A public hearing may oblige me to separate what I witnessed, the construction I put upon it and my indignation at it. The more unfairly you put your case the greater the effort it will cost me to pick out the one point you have made which I ought to concede.
+At breakfast I had scarcely finished reading a letter when I had to look at it again. Could I pass it on to my son? He knew only English. What language was it in? One good mistake in spelling might have saved me the trouble. I had attended to every word.
 
-[What claim have I on this listener?](stance.md) A confession of error in a preface, an appeal for the independence of a colleague and an answer to a friend's precise objection call for different degrees of intimacy. A date belongs to testimony. I should be very sorry to ornament an argument with one.
+Let us look for a moment with the eyes of the medical student at the shadows on the screen. Surely the radiologist pointing out all these interesting things in the lungs is making up the whole story. The lungs! Where are they? How odd that the ribs, by far the most satisfactory part of the picture, should begin to retire as the student comes to understand what is being said! I have forgotten most of the medical terms I learnt in Hungary. I have never been able to recover my original incomprehension of these shadows.
 
-## Giving an objection work to do
+With a colleague I may be able to dispense with a great deal of this. If I quote his figures I owe him the trouble of verifying the reference. How far dare I rely on his figures? Here my scientific conscience comes in. And if they mislead me, it is I who have been wrong.
 
-You may be prepared to grant me a little trust to start with, on condition that I get rid of it by the time I have finished. Let us take the very last step together. Who will decide whether I have finished?
+I know Dante wrote a great poem. I have read very little of it. I esteem Beethoven's genius. I am almost deaf to music.
 
-I like to find an operation so ordinary that you have performed it before discovering what I am asking you to admit. I can then alter the arrangement and ask you to do it again. If the act on which we depended has disappeared, we have a good reason for giving it a name. Now the difficulty with which you began should look a little different. It is time to return to it.
+[Company](stance.md#what-a-greeting-imparts) · [The ribs](stance.md#the-ribs-retire) · [What I once knew](stance.md#two-quite-different-kinds-of-ignorance) · [Second-hand appreciation](stance.md#my-verdict-on-dante)
 
-In addressing a large company I may tell them at once what I hope to prove. I can number the branches of an argument where one of them is apt to get lost. In a dispute about money let us keep the transactions going until the same sum comes round again. In a controversy about science I may have to recover the occasion on which sensible men came to adopt a view now generally disowned. I was sometimes one of them.
+## The compliment I propose to return
 
-[What can the hearer do before I give the reason?](architecture.md) A short question may need only the missing instance. A longer demonstration earns its length by letting the most serious objection change its course.
+Professor Bernal is afraid that our desire to pursue pure science for its own sake smacks of snobbery. I am tempted to return the compliment. We know the excitement of getting an inkling of the way things hang together, the labour we will put into the pursuit of it, the delight of coming to understand something. Are we such very superior people? Can nobody else take enough pleasure in the progress of science to pay a farthing in the pound towards keeping it going?
 
-## What I mean by a small word
+At a public meeting I owe a man a fair opportunity of challenging separately what I saw, what I made of it and my indignation at it. This is difficult enough when I am telling my own story. He may tell his with the most exasperating unfairness. And I must sit and listen for the point on which he is right. He may make very unfair use of my admission.
 
-A man who tells us *that* he believes a proposition can go on to withdraw it. A man who reports *that another believes it* has withdrawn nothing if he disowns the proposition himself. A pair of quotation marks may move a very considerable responsibility across a page.
+In speaking at the college founded by Lord Lindsay I had got as far as to show how an historian, starting out to observe a man, might end as his pupil. We had arrived at the college. I could dispose very briefly of its duty to train doctors and technicians. I thought this trivial compared with the claims of the college on society. Where was society to learn its duties?
 
-I let the circumstances accumulate far enough for the reader to feel what I have undertaken, and put the weight, if I can, on a very ordinary verb. A man *uses* a map. Let him try to find himself on it. My more outlandish expressions have to justify themselves by enabling us to say concisely which part the man has played in this achievement. A term once introduced can usually look after itself for a while.
+[The charge and its author](stance.md#return-the-charge-of-snobbery) · [The hearers' share](../framework/decisions.md#the-duty-of-an-audience) · [Why this college](architecture.md#turn-the-obligation-of-a-university-round) · [My embarrassment in defending a successful cause](architecture.md#the-weakness-of-the-cause-i-defended)
 
-[Where will a repetition, a reservation or a moment of ridicule tell?](texture.md) I can be quite positive about the narrow point on which I ask your assent and exceedingly doubtful of what lies beyond it. If you remove the qualification to make the sentence more vigorous, I may find that I have committed myself to something I had expressly given up.
+## A rather important incident by the way
+
+It was generally believed that a reaction between a free atom and a molecule, going the way in which it gave out heat, would take place at every collision. I may mention in passing that I held this view myself. It was wrong.
+
+But consider the series for which it was almost perfectly right. With what admirable simplicity we had disposed of the matter! And with it of practically every possibility of learning anything about the differences between one reaction and another, which was what we had set out to do. Fortunately there were reactions which took more persuading.
+
+I can hang a considerable responsibility on a much smaller thing than the word *fortunately*. A pair of quotation marks will do. How easy it is, with their assistance, to pass from the truth of a proposition to the possibly quite indisputable fact that somebody has asserted it. I am particularly interested in the occasion on which the writer takes them off.
+
+When Haber thought the problem of reaction velocity was much too big for me, he recommended that I should learn to cook a piece of meat. Three years of X-rays and crystals satisfied him of my capacity as a craftsman. I went straight back to reaction kinetics.
+
+[An admission](stance.md#i-held-the-opinion-too) · [The welcome exception](texture.md#fortunately-the-rule-fails) · [Whose assertion](texture.md#move-the-quotation-marks) · [The other things that happened at Dahlem](architecture.md#what-followed-the-flash-of-discovery)

@@ -166,7 +166,7 @@
         },
         {
           "locator": "Lecture II, pp. 69–70, PDF 71–72",
-          "summary": "Keep a peremptory refusal and the cosmic premise on which it rests.",
+          "summary": "Preserve the explicit cosmic condition. A conjecture about our place supports a peremptory refusal even to contemplate extinction, binding the agnostic on that same premise.",
           "role": "support",
           "targets": [
             "references/framework/decisions.md#The very short tenure of thought"
@@ -228,7 +228,7 @@
         },
         {
           "locator": "Lecture III, pp. 96–99, PDF 98–101",
-          "summary": "Bring a long ascent back to the duty incurred by this particular audience.",
+          "summary": "Let the observer look up at a possibly corrupting master. Return to the particular college and retain the speaker’s emphatic subordination of useful training to the claims of the university.",
           "role": "support",
           "targets": [
             "references/voice/architecture.md#Turn the obligation of a university round"
@@ -447,7 +447,7 @@
         },
         {
           "locator": "pp. 53–55, PDF 65–67",
-          "summary": "Preserve the nesting of plausibility, scientific value and originality, with their opposing pressures.",
+          "summary": "Distinguish plausibility, composite value and originality. Keep Polanyi’s preference for living subjects and his unflattering estimate of the systematic importance of Neptune beside admiration for the feat.",
           "role": "support",
           "targets": [
             "references/framework/lenses.md#Three estimates of merit, one of them composite"
@@ -463,15 +463,16 @@
         },
         {
           "locator": "pp. 58–59 and 62–64, PDF 70–71 and 74–76",
-          "summary": "Speak to a public patron on the genuine grounds of support, conceding the embarrassment of failed foresight.",
-          "role": "support",
+          "summary": "Name what the speakers on the BBC missed and concede their share of blame. Contrast the researcher's still earlier ignorance, then retain emergency service and the actual ground of public support.",
+          "role": "other speaker",
+          "cue": "Polanyi recalls a BBC appearance with Bertrand Russell",
           "targets": [
             "references/voice/stance.md#An honest appeal to those who pay"
           ]
         },
         {
           "locator": "pp. 60–63 and notes 4–5, PDF 72–75 and 83–84",
-          "summary": "Test a proposed balance among subjects against the appointments actually available, with allowance for exceptional needs.",
+          "summary": "Name the four appointments and keep the exception. The speaker helped to compile the list he was prepared to oppose, then heard nothing of its recommendation at his own university.",
           "role": "support",
           "targets": [
             "references/framework/decisions.md#Whom would Manchester have appointed"
@@ -550,15 +551,16 @@
       "items": [
         {
           "locator": "pp. 87–92, notes 1–4, PDF 99–104 and 107–108",
-          "summary": "Reopen a rejected theory by isolating what made its success impossible to the sceptic, while leaving genuine deviations visible.",
-          "role": "support",
+          "summary": "Isolate two assumptions. Haber took a concession on the equation of state for wholesale surrender. London’s calculation concerned screening. The early layers keep the other question alive.",
+          "role": "dissent",
+          "cue": "Haber’s objection, Polanyi’s reply and London’s calculation",
           "targets": [
             "references/framework/inquiry.md#Which forces would be screened"
           ]
         },
         {
           "locator": "pp. 89–94, PDF 101–106",
-          "summary": "Separate the first refusal, the persistence of a reputation and the practical effect of a common examination.",
+          "summary": "Separate the proper initial presumption from an unexplained delay after London. Allow for fresh objections and low importance. Show the restriction through the rights of junior colleagues.",
           "role": "support",
           "targets": [
             "references/framework/mechanisms.md#An objection survives the reason for it"
@@ -566,7 +568,7 @@
         },
         {
           "locator": "pp. 89, 91 and 93–95, PDF 101, 103 and 105–107",
-          "summary": "Turn ignorance into a temporary piece of good fortune, then restore the gravity of the methodological objection.",
+          "summary": "Distinguish the speaker, the referees and the examiner in the gradation of ignorance. Preserve the appeal for forgiveness and the refusal to dispense with discipline despite its danger.",
           "role": "support",
           "targets": [
             "references/voice/texture.md#The embarrassing advantage of ignorance"
@@ -587,15 +589,16 @@
       "items": [
         {
           "locator": "pp. 97–100 and 104, PDF 109–112 and 116",
-          "summary": "Enter a commemorative narrative through a minor practitioner, telescope the larger discovery, and return to the original challenge.",
-          "role": "support",
+          "summary": "Move from an unnamed writer’s carters through the different counsels of Haber and Neuberg, Herzog’s practical kindness and the assistants’ revolt. Complete the answer to Haber on the last page.",
+          "role": "other speaker",
+          "cue": "An unnamed poet and the advice of Haber and Neuberg as recalled by Polanyi",
           "targets": [
             "references/voice/architecture.md#What followed the flash of discovery"
           ]
         },
         {
           "locator": "pp. 99–100, PDF 111–112",
-          "summary": "Distinguish the cost of an unexplained discrepancy from the error of neglecting the more important question.",
+          "summary": "Keep the pleasure in provoking the chemists beside the neglected chain structure and the uncertainty passed to Brill. The two spots affected initiative and remained unexplained.",
           "role": "support",
           "targets": [
             "references/framework/inquiry.md#Two spots out of place"
@@ -611,7 +614,7 @@
         },
         {
           "locator": "pp. 100–104, PDF 112–116",
-          "summary": "Reverse the direction of a trial before treating a striking regularity as complete.",
+          "summary": "Let Schmid point back to the speaker’s own evidence. The direction of bending, omitted in a favoured paradox, reverses the effect and could have suggested a new explanation.",
           "role": "revision",
           "cue": "Polanyi credits Schmid’s retrospective criticism of the experiment with W. Ewald",
           "targets": [
@@ -620,8 +623,9 @@
         },
         {
           "locator": "pp. 100–102 and 104, PDF 112–114 and 116",
-          "summary": "Credit the particular contributions in a joint achievement and weigh a priority claim against a concurrent investigator’s constraints.",
-          "role": "support",
+          "summary": "Separate Weissenberg’s calculation, Mark’s skill and the three equal partners Mark, Schmid and Polanyi in the work on flow from Orowan’s concurrent claim. Carry the publication delay to the independent work of Taylor.",
+          "role": "other speaker",
+          "cue": "Orowan’s request and Taylor’s independent work in Polanyi’s recollection",
           "targets": [
             "references/framework/decisions.md#Two men ready to publish"
           ]
@@ -1225,7 +1229,7 @@
         },
         {
           "locator": "pp. 1–2, 12–17, PDF 9–10 and 20–25",
-          "summary": "Recognize the opponent’s public purpose and question a privilege which the objection itself grants the profession.",
+          "summary": "Begin where Bernal prints Huxley. Press the charge back by way of a scientist’s pleasures, the small public contribution and Bernal’s own testimony about the audience.",
           "role": "dissent",
           "cue": "Bernal’s objection to pure science as Polanyi reads it",
           "targets": [
@@ -1454,7 +1458,7 @@
       "items": [
         {
           "locator": "Preface, pp. v–vi, PDF 6–7",
-          "summary": "Make an idea common property while assuming responsibility for its recasting and sparing an adviser an involuntary endorsement.",
+          "summary": "Pursue elementary intelligibility, spare the advisers an involuntary endorsement, name the statistical and editorial work and turn back to the family who got the book started.",
           "role": "support",
           "targets": [
             "references/voice/stance.md#An explanation for which I answer"
@@ -1830,7 +1834,7 @@
         },
         {
           "locator": "Ch. 6, pp. 127–131, PDF 140–144",
-          "summary": "Translate an aggregate ratio into rooms, people, fuel, and a later bill. Let the last commonplace detail complete the objection.",
+          "summary": "Preserve the mismatch in each building and the turn to household crockery. Let the final charge for repairs stand apart from the subsequent twenty-five-year calculation about amortisation.",
           "role": "support",
           "targets": [
             "references/voice/texture.md#A little more room on the staircase"
@@ -1858,8 +1862,9 @@
       "items": [
         {
           "locator": "Ch. 7, pp. 139–141, PDF 152–154, with Ch. 6, p. 124",
-          "summary": "Give an inarticulate protest its due before exposing its inadequacy. Turn the warning against one’s own allies.",
-          "role": "support",
+          "summary": "Name Shaftesbury. Keep gratitude and derision in a single acknowledgment, turn back to Smith and Bentham, and confront the advocate of acting on the new theory in secret.",
+          "role": "dissent",
+          "cue": "Polanyi answers first the critics of theory and then the advocates of concealing it",
           "targets": [
             "references/voice/stance.md#A debt to the money crank"
           ]
@@ -1931,7 +1936,7 @@
       "items": [
         {
           "locator": "Appendix IV, pp. 153–154, PDF 166–167",
-          "summary": "Ask what the wait keeps out of circulation and what happens to voluntary restraint under a proposed substitute.",
+          "summary": "Defend the official’s delay under a stated constraint, turn on the policy that makes him delay, and carry the proposed surplus through its effect on voluntary savings.",
           "role": "revision",
           "cue": "The diagnosis of a persistent shortage is revised for 1947",
           "targets": [
@@ -1940,7 +1945,7 @@
         },
         {
           "locator": "Appendix IV, pp. 154–155, PDF 167–168",
-          "summary": "Address those who stand to lose power under a remedy. Return to the question of consent in the place where it will matter.",
+          "summary": "Date the proposed fiscal sacrifice and state whose gains must survive it. Distinguish a labourer’s security under management from the national count of unemployed and take the objection into the factory.",
           "role": "support",
           "targets": [
             "references/voice/stance.md#What a buyer’s market costs a workman"
@@ -2025,7 +2030,7 @@
       "scope": "full",
       "read": [
         "§§I, III, V and VIII, pp. 33–34, 36–37, 38–39 and 42–43",
-        "§VII, pp. 40–42, and §VIII, pp. 42–43",
+        "§VII, pp. 40–42, §VIII, pp. 42–43 and notes 1–3, pp. 44–45",
         "§§II–IV and VI–IX, pp. 34–44, with notes on p. 45"
       ],
       "items": [
@@ -2038,8 +2043,8 @@
           ]
         },
         {
-          "locator": "§VII, pp. 40–42, and §VIII, pp. 42–43",
-          "summary": "Give the adversary credit for naming the difficulty and distinguish a practical offer of relief from the common profession demanded in its name.",
+          "locator": "§VII, pp. 40–42, §VIII, pp. 42–43 and notes 1–3, pp. 44–45",
+          "summary": "Retain the Manchester setting, the tribute to Namier, the choice of rescue over grandeur and the barb about excellent English. The condition of actual freedom to move matters to the personal challenge.",
           "role": "other speaker",
           "cue": "Polanyi’s objection to Namier",
           "targets": [
@@ -2154,7 +2159,7 @@
       "items": [
         {
           "locator": "pp. 107–111 and 114–115",
-          "summary": "Start with the strongest obstacle to a thesis one accepts. Define the loss more exactly before trying the proposed cause a second time.",
+          "summary": "After the objection from the Budapest he knew, let the thought of Europe’s destruction pass slowly from impossibility to fact. Distinguish the moral and intellectual loss from a body count before returning to Eccles.",
           "role": "other speaker",
           "cue": "Reply to J. C. Eccles",
           "targets": [
@@ -2465,7 +2470,8 @@
       "scope": "full",
       "read": [
         "Powers of Anticipation, pp. 269–272 and notes 1–4",
-        "Personal Judgment in Science, pp. 275–278, notes 11–17",
+        "Personal Judgment in Science, pp. 275–278, notes 11–17, with Science and Reality I.iii, p. 31",
+        "Personal Judgment in Science, closing paragraphs, pp. 278–279, notes 18–19 on p. 281",
         "pp. 272–275, 278–281, notes 8–10 and 18–19"
       ],
       "items": [
@@ -2479,11 +2485,20 @@
           ]
         },
         {
-          "locator": "Personal Judgment in Science, pp. 275–278, notes 11–17",
-          "summary": "Begin as collector of professional scandals. Let the prosecutor admit the very practice and name what he may lose by continuing it.",
-          "role": "support",
+          "locator": "Personal Judgment in Science, pp. 275–278, notes 11–17, with Science and Reality I.iii, p. 31",
+          "summary": "Turn the collector in upon his own indispensable habit and continue past the confession to the reported rejoinder from Einstein. The authority for the rejoinder is Heisenberg.",
+          "role": "other speaker",
+          "cue": "Heisenberg’s account of Einstein, quoted by Polanyi in 1972",
           "targets": [
             "references/voice/stance.md#The scandal in my own laboratory"
+          ]
+        },
+        {
+          "locator": "Personal Judgment in Science, closing paragraphs, pp. 278–279, notes 18–19 on p. 281",
+          "summary": "Follow the enlargement of the claim from a chemist’s necessary latitude to the assault on Comte and the refusal to apologize for science. Distinguish the polemical ending from the account of merit.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#No apology for chemistry"
           ]
         },
         {
@@ -2736,9 +2751,9 @@
       "items": [
         {
           "locator": "pp. 7–10, PDF 9–12, with the close on pp. 18–19",
-          "summary": "Reverse the expectation at a dated meeting. Go back to the point where the strongest evidence against the opponent exposed the defender.",
+          "summary": "Move from unexpected public agreement to the prior embarrassment of Vavilov’s appeal. Keep the speaker’s own profession and the Communist witness whose later change of mind bears on it. Finish on the hope placed in that battle.",
           "role": "other speaker",
-          "cue": "Retrospective on the 1935 conversation and the 1945 meeting",
+          "cue": "Polanyi’s 1963 retrospect, including Gimes’s statement before the Hungarian rising of October 1956",
           "targets": [
             "references/voice/architecture.md#The weakness of the cause I defended"
           ]
@@ -2754,9 +2769,9 @@
         },
         {
           "locator": "pp. 7–9, PDF 9–11, compared with The Tacit Dimension, pp. 3–4",
-          "summary": "Date the encounter and preserve what the witness failed to see. Separate the earlier smile from the question that came to disturb the speaker and the resistance of colleagues.",
+          "summary": "Recover the rival explanation of the illusion of pure science. Let the retrospective smile give way to the already begun persecution and the dismissal of the witnesses’ published protest in Britain.",
           "role": "revision",
-          "cue": "A retrospective on the change between 1935 and the later defence of free inquiry",
+          "cue": "Polanyi in December 1963 on Bukharin’s 1935 argument, Vavilov and J. R. Baker",
           "targets": [
             "references/voice/stance.md#How little I foresaw in Moscow"
           ]
@@ -2827,7 +2842,7 @@
       "items": [
         {
           "locator": "II.i, pp. 42–47, PDF 44–49",
-          "summary": "Test the pupil’s insistence and the master’s insistence by their common duty to a reality outside the school.",
+          "summary": "Preserve the possible removal of the beginner and stronger opposition to pressure for a result. The aim of submitting to the example is independent contact with the subject.",
           "role": "support",
           "targets": [
             "references/framework/decisions.md#When to reprimand the master"
@@ -2898,7 +2913,7 @@
         },
         {
           "locator": "III.iii–iv, pp. 78–84, PDF 80–86",
-          "summary": "Press an apparent self-contradiction beyond logic to the transfer of allegiance. Break off at what a description of consequences cannot prove.",
+          "summary": "Carry the apparent contradiction to a transfer of allegiance and the opponent who might welcome the consequence. Preserve the inability to justify even the speaker’s survival, alongside his trust in a conversion.",
           "role": "support",
           "targets": [
             "references/voice/architecture.md#The last argument will not compel him"
@@ -2965,7 +2980,7 @@
       "items": [
         {
           "locator": "pp. 94–96, PDF 96–98",
-          "summary": "Change observer, time and apparatus. Record both what restored the result and what prevents naming the cause.",
+          "summary": "Recover the independent witness and disappearance of the tin lines. In Bacon’s account follow the shared supply through the successful substitution and the missing repetition, retaining the counterinstance to a general rubber effect.",
           "role": "other speaker",
           "cue": "R. G. R. Bacon’s report beside Polanyi’s earlier result with Mark",
           "targets": [
@@ -3035,7 +3050,7 @@
         },
         {
           "locator": "§VI, pp. 26–31, PDF 34–39",
-          "summary": "State the cost of one’s own conviction without pretending that a common power to exclude settles the merits.",
+          "summary": "Accept the disturbing part of the Marxist objection and take the hypothetical reversal to its unflattering conclusion. Separate latitude for an opinion from authority to teach it at public expense.",
           "role": "dissent",
           "cue": "Concedes part of the Marxist criticism of the Western case for academic freedom",
           "targets": [
@@ -3624,7 +3639,7 @@
         },
         {
           "locator": "§§5 and 8–9, PDF 74 and 76–80",
-          "summary": "Tell of an ignorance which would be cured by a defect. Bring the new achievement and its fallibility into view together.",
+          "summary": "Give the son’s one language before the father’s momentary ignorance. A spelling mistake would arrest his attention and spare him that embarrassment. Distinguish making sense of a letter from getting it right.",
           "role": "support",
           "targets": [
             "references/voice/stance.md#A letter at breakfast"
@@ -3907,6 +3922,7 @@
         "§3, PDF 200–201",
         "§3, PDF 201–202",
         "§§4–6, PDF 202–208",
+        "§4, PDF 202–203, between the walk and the small groups",
         "§7, PDF 208–214, with §6, PDF 207–208",
         "§7, PDF 208–212, n. 16, PDF 390, with §15, PDF 230",
         "§§8–10, PDF 215–218, nn. 22–25, PDF 390",
@@ -3953,8 +3969,16 @@
           ]
         },
         {
+          "locator": "§4, PDF 202–203, between the walk and the small groups",
+          "summary": "Let the greeting itself accomplish an act of companionship. Preserve the severity of solitary confinement as the comparison, without attributing it to the speaker.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#What a greeting imparts"
+          ]
+        },
+        {
           "locator": "§7, PDF 208–214, with §6, PDF 207–208",
-          "summary": "Declare a genuine second-hand estimate as such. Distinguish the organisation which it supports and the moral standing it cannot confer.",
+          "summary": "Name both limitations on appreciation without the slightest withdrawal of respect. Preserve the harsh verdict on supposed self-sufficiency and the freedom to change allegiance between schools.",
           "role": "support",
           "targets": [
             "references/voice/stance.md#My verdict on Dante"
@@ -4176,7 +4200,7 @@
         },
         {
           "locator": "§10, PDF 274–276 and nn. 29–36, PDF 394",
-          "summary": "Take one’s own former surprise seriously. Contrast a productive admission of trouble with a disappearance from interest short of disproof.",
+          "summary": "Name the unexplained electrolyte deviations without weakening the remembered shock of a proposed refutation. The period H. B. Baker allowed for drying at first protected the result. A changed outlook ended interest. Coherence accounts for stability.",
           "role": "support",
           "targets": [
             "references/voice/stance.md#My own astonishment at an anomaly"
@@ -4468,7 +4492,7 @@
       "items": [
         {
           "locator": "Introduction, pp. ix–xi, compared with Lecture III, pp. 75–80 and 87",
-          "summary": "Specify what taking stock cost and exactly which explanation can now do more. Preserve the unchosen grounds of the choice.",
+          "summary": "Recover the further embarrassment that the hard-won reply to Plato was in the earlier lectures. Say which demand on commitment has diminished and which consequence of originality has grown.",
           "role": "revision",
           "cue": "Less reliance on one argument for commitment",
           "targets": [
@@ -4619,7 +4643,7 @@
         },
         {
           "locator": "pp. 82–87 and 90–92",
-          "summary": "Commit to the scope of a reform and the means on which it depends. Let the strongest remaining objection speak after the apparent close.",
+          "summary": "Allow the great affirmative picture to stand before the complaint of a futile accumulation. Carry the conditional claim for truth and the unanswered religious possibility to the last lines.",
           "role": "support",
           "targets": [
             "references/framework/decisions.md#Where are all these explorers going?"
@@ -4918,7 +4942,7 @@
       "items": [
         {
           "locator": "PDF 125–131",
-          "summary": "Take the same act through alimentary, social, ceremonial and religious meanings. Reverse the analogy of stage action at the decisive point.",
+          "summary": "Pass from meal to Communion, then reverse the stage analogy. Intercession might appear to deny trust. Its very performance can be an act of trust, as the enacted murder cannot be a killing.",
           "role": "other speaker",
           "cue": "With Harry Prosch, on Communion and prayer",
           "targets": [
@@ -4966,7 +4990,7 @@
         },
         {
           "locator": "PDF 149–150, nn. 7–9",
-          "summary": "Stop where removing an intellectual obstacle ends. Identify the practice a general assent leaves unspecified and the sacrifice a test by advantage leaves out.",
+          "summary": "Mark James as the joint authors read him, distinguish a gift withheld from an experiment in personal benefit, and continue from the religious reservation into the two chapters on society.",
           "role": "other speaker",
           "cue": "With Harry Prosch on Santayana, James and Augustine",
           "targets": [

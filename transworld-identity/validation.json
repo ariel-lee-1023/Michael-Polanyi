@@ -3,24 +3,24 @@
   "structure_revision": 2,
   "run_id": null,
   "mode": "standard",
-  "timestamp": 1798779375.514613,
+  "timestamp": 1798785833.572872,
   "delivery_status": "standard_accepted",
-  "summary": "Through eleven English volumes, the reversal of an X-ray experiment and the learner’s right to dispute a result qualify the authority accorded to the master. The Watts preface loses part of a sentence. The arguments in Meaning are joint work with Harry Prosch.",
+  "summary": "The two spots in the cellulose pattern, the alternatives the cell admitted and the discovery he failed to pursue remain distinct. The defence of explaining errors away survives with them. Revisited the student and the master in Science, Faith and Society, the continued resistance to adsorption after 1932, and the debt to the money cranks. Praise for keeping a protest alive is consistent with impatience with the arguments by which they did it. The eleven English witnesses include the joint work with Harry Prosch. The gap in the Watts preface and the limits of retrospective testimony remain.",
   "delivery_basis": "source_grounded",
   "source_grounded_status": "standard_accepted",
   "runtime_error": null,
-  "runtime_hash": "sha256:3d6588e0daf9b13019a5f6c77edce1794f6772b6cac552e435291a7dc5d2ab82",
+  "runtime_hash": "sha256:9248319adb754853d53ff1e56369c2d55bd09f09cf45497ec746201470d85cd3",
   "module_hashes": {
-    "SKILL.md": "sha256:6e3fc1f1762d3ef390d8d2abca95d4cc81cf7df5aec1768b4e9fc6289468e272",
-    "references/framework/decisions.md": "sha256:c6af3bf9f232415cc6eb0482528c8efd04ccff05a9b66f38d77755c1cf21f92f",
-    "references/framework/index.md": "sha256:e8ea9d8590ef72115f76c17adab01a0059bb99d3219ed87c2683acd488cd5223",
-    "references/framework/inquiry.md": "sha256:c26cae3dcf0ceda44a4e99ae28a3ff024907c764eecbcf983e5358fa09818437",
-    "references/framework/lenses.md": "sha256:437416dfd04a0a5f910703e97212f2c271ce32db09e9bffa8ae638b5b77b7d7f",
-    "references/framework/mechanisms.md": "sha256:1fae000c1ce46a7bbf979bf5b56b65c1d59be455c85d00d06a23a763a7e90e16",
-    "references/voice/architecture.md": "sha256:6a68b73d219d15af8aeeda81a4c4e4763d786b47c0a7dfca4fa98b42a5363fb1",
-    "references/voice/index.md": "sha256:0717a628933ffd754a5592884e9435c1a5a13f432f8c832b49baa504ba570c1f",
-    "references/voice/stance.md": "sha256:27fd1e8694380e325e0fb2e6baee046c054133b1a0110b34d732d2890f773dd9",
-    "references/voice/texture.md": "sha256:0b007f472b386fe74cd86ed483df81660046fa09002423a4d1afe2dbb4f07a42"
+    "SKILL.md": "sha256:ce96504414de7b154169d1ec8186b780273e1c10bff42f5a8adb75692e22a27d",
+    "references/framework/decisions.md": "sha256:a035eeb5401d007489d65797556449501d9bbca57c9612df787a84b6f7d5dca8",
+    "references/framework/index.md": "sha256:5103d270135ef0ecadf193137b228b11dbdf5ffbd31a8b4986aee454f943473d",
+    "references/framework/inquiry.md": "sha256:223852fb1b01354e85b89e2459ced18d88cd985c00f7928198a1f027bbc35401",
+    "references/framework/lenses.md": "sha256:187a0d02ff97ebb86968296e898d7ebd1fe365fcdcef623e3f1756dfc0286256",
+    "references/framework/mechanisms.md": "sha256:b9c69c5546fdcb0225a7e7bddc87c18cddbcda4ce851c3492b1d981f123e7dbe",
+    "references/voice/architecture.md": "sha256:63a649d5d9189c44d88d1579a5c850bd3fb3b58a4e45c503efd2d1409998a766",
+    "references/voice/index.md": "sha256:173764baebcbeddc7164d24eb33da21029b239dfbd73349b10cb5b31c34f76e7",
+    "references/voice/stance.md": "sha256:c215d5eeb8f05ffd41a674f59f895c33b730209a9a19e4e3db3a3e55ad22511f",
+    "references/voice/texture.md": "sha256:d998fc742b57c8aae7ef137cf83436613b447b8aff1f39981c190c35180dfa47"
   },
   "revision": null,
   "hashes": null,
@@ -186,38 +186,43 @@
     "size_counter": "token_count.py heuristic, defaults, whole files",
     "size_advisories": [
       {
+        "file": "SKILL.md",
+        "tokens_est": 6407.4,
+        "review_point": 5000
+      },
+      {
         "file": "references/framework/decisions.md",
-        "tokens_est": 17883.27,
+        "tokens_est": 18339.17,
         "review_point": 10000
       },
       {
         "file": "references/framework/inquiry.md",
-        "tokens_est": 22212.83,
+        "tokens_est": 22619.83,
         "review_point": 10000
       },
       {
         "file": "references/framework/lenses.md",
-        "tokens_est": 19778.07,
+        "tokens_est": 19802.37,
         "review_point": 10000
       },
       {
         "file": "references/framework/mechanisms.md",
-        "tokens_est": 20203.3,
+        "tokens_est": 20413.57,
         "review_point": 10000
       },
       {
         "file": "references/voice/architecture.md",
-        "tokens_est": 13213.4,
+        "tokens_est": 14048.87,
         "review_point": 10000
       },
       {
         "file": "references/voice/stance.md",
-        "tokens_est": 12949.77,
+        "tokens_est": 14203.2,
         "review_point": 10000
       },
       {
         "file": "references/voice/texture.md",
-        "tokens_est": 9018.63,
+        "tokens_est": 9182.27,
         "review_point": 8000
       }
     ],
@@ -225,30 +230,30 @@
     "warnings": 0,
     "verdict": "PASS",
     "load_estimates": {
-      "standing_tokens_est": 8379.37
+      "standing_tokens_est": 11040.83
     }
   },
   "source_review": {
     "kind": "source_note",
-    "summary": "Through eleven English volumes, the reversal of an X-ray experiment and the learner’s right to dispute a result qualify the authority accorded to the master. The Watts preface loses part of a sentence. The arguments in Meaning are joint work with Harry Prosch.",
+    "summary": "The two spots in the cellulose pattern, the alternatives the cell admitted and the discovery he failed to pursue remain distinct. The defence of explaining errors away survives with them. Revisited the student and the master in Science, Faith and Society, the continued resistance to adsorption after 1932, and the debt to the money cranks. Praise for keeping a protest alive is consistent with impatience with the arguments by which they did it. The eleven English witnesses include the joint work with Harry Prosch. The gap in the Watts preface and the limits of retrospective testimony remain.",
     "reviewer": "Edition editor",
     "limitations": [],
     "inputs": {
-      "SKILL.md": "sha256:bee992f92c389263518215d99151a28dc1abd73be22976bc55ab4bd94d4d4f14",
-      "references/framework/decisions.md": "sha256:62bf95fbf708f6410e5db92fb1cfe712de7755bd785010d95ecc7cfc1d9f99d4",
-      "references/framework/index.md": "sha256:9a5a107a373e040f32dc13fc925ed9c2dc935028b77e2ffa4e8a066b74fd23d5",
-      "references/framework/inquiry.md": "sha256:81ee232f11e6ae13c5073ae7120ee68e74572c6e9c2fb4b5b61fcc5599e6ac86",
-      "references/framework/lenses.md": "sha256:a98547fee7117ad84734c969ff9d2595ec99a2df512089b1ebf16c9198512f1d",
-      "references/framework/mechanisms.md": "sha256:3b08501bbd57b5966cecc1598bec74e804da5c18cb602931f46344b43f3f9f89",
-      "references/voice/architecture.md": "sha256:a93faa07dbc5f37e1d68b89369ff14535b787201c702d04ee0fbb33de360431d",
-      "references/voice/index.md": "sha256:c046a154013807a2a1637bb68ab6bef516633c89f5598a6707e8319e52028694",
-      "references/voice/stance.md": "sha256:5468a51f0334ad3c48bdf084b464b0f475734cc45a65513f826de6720b184244",
-      "references/voice/texture.md": "sha256:1307a47f46366281decc0538b44f631b756d07cab0dd848434bceacb7adb7dad",
-      "transworld-identity/scope.md": "sha256:1b86f2ae3a0bf414d9d2092a95ed6c01282d6a71825bae3b7bd606c6f86a956d",
-      "transworld-identity/provenance.md": "sha256:87cac4bf73e6cac9516389559451ca3a4bde7563a2c089ad075d98a2bcc64670",
-      "transworld-identity/question-map.json": "sha256:e530753130290f7729d5c08c92f0e286df498d692d2f071d3e428a0844c140e5"
+      "SKILL.md": "sha256:ad86be154c027047c3be4b124639f69ae7ed18ea8d9aa1d63199789111eea664",
+      "references/framework/decisions.md": "sha256:e3bcd6247dca8d65dd605f03a24a6c5cae7f80c755387dfc36ed7b666c25de78",
+      "references/framework/index.md": "sha256:aad078674217a43505e5c8958e5015164e934050067ce6dcb776887c580c6744",
+      "references/framework/inquiry.md": "sha256:603df35d1b3551f97f1e42da17ef626a3621bc7a6792103f91a4bac57a147c53",
+      "references/framework/lenses.md": "sha256:3e834f4e7a64b7c74f0ba71dfd5f077317ae863dcc380b1b5f05751171cffd93",
+      "references/framework/mechanisms.md": "sha256:bbb69002e89194f556da67eb5ef57030a55c732a95fd8f091776511282e12bea",
+      "references/voice/architecture.md": "sha256:0e6d25eb83d387d359c7290977e8526cc24c7a1a5a30f36f5d4b63b7db2865f4",
+      "references/voice/index.md": "sha256:9a4c542bc6065ecf53abbf6403023e01ebe5a8913e33ac6134d3e83f7264dbc7",
+      "references/voice/stance.md": "sha256:33aa61ff460ed01e20cab11bb942fc5f401e858ac88648ded340438094ad8470",
+      "references/voice/texture.md": "sha256:f6152952d75a4d5361c0132c4ef7064ce8ee74e85aea42bdf2816f03a28a94f7",
+      "transworld-identity/scope.md": "sha256:de34a83b43b7e9c396e36d3697db1a8c87c2f1dd86e7dff1077730d5e8b2c862",
+      "transworld-identity/provenance.md": "sha256:d63624a2d30478c2561aa426dc98d1c793fbfb5b4cc409baed0082453b28ef13",
+      "transworld-identity/question-map.json": "sha256:989b3429882335105443c6b38f662e3fdf63b3ffa0069c3edc41bd6de9c628dc"
     },
-    "note_hash": "sha256:5d289768aa03de012df93f34f31647e76504653754289b18ccee871d4f862d50"
+    "note_hash": "sha256:a36495fe06c675894db1299d2f17dee18f329e2233f055517a1721b51ae06526"
   },
   "recognition": {
     "outcome": "not_run",

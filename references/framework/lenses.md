@@ -102,7 +102,7 @@ For many years I had been describing how a discovery seemed to attract the mind 
 
 ### Three estimates of merit, one of them composite
 
-Is this sufficiently plausible to merit a hearing? What would be its scientific value? Here I weigh accuracy, systematic bearing and the intrinsic interest of the subject, allowing one excellence to compensate for a deficiency in another. Lastly, how astonishing a feat is the discovery to one familiar with the art? Think of Neptune. The ingenuity of finding a planet can greatly exceed the theoretical novelty of adding it to an existing system. Our first two judgments press upon the investigator the claims of an orthodoxy. The third rewards his power of going against it. (The Republic of Science · pp. 53–55, PDF 65–67)
+Is the paper sufficiently plausible to be let in? Very well. What is its scientific value? Here accuracy, systematic importance and the intrinsic interest of the subject compete. Much of modern physics has to make up in elegance and precision for the comparative dullness of its subject beside the living creatures of biology. There remains the ingenuity of the discoverer. The discovery of Neptune was a prodigy of daring and ingenuity. To add one planet to the solar system was of no great systematic importance. Thus the very discipline which enforces conformity in the first two respects puts a premium in the third on successful rebellion. (The Republic of Science · pp. 53–55, PDF 65–67)
 
 ### The same indication in opposite circumstances
 

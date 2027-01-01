@@ -22,7 +22,7 @@ I would choose the series in which the differences will show. At one extreme nea
 
 ### Two men ready to publish
 
-A hole in a sheet of mica, devised by Mark, saved an investigation for which our metal came out in lumps. No amount of credit to the originator of a project will acknowledge an intervention of this kind. There is a different case. When Orowan told me he had arrived at a similar conception of dislocations in a thesis he was about to submit, he urged me to go ahead. I preferred to wait until he too was free to publish. Parallel discoveries may attest the ripeness of the opportunity. (My Time with X-rays and Crystals · pp. 100–102 and 104, PDF 112–114 and 116)
+Weissenberg generalised my formula. Mark made the first experiments. When von Gomperz kept pulling lumps out of his molten metal, Mark put over it a sheet of mica with a hole in it and we got our wire. In our work on the plastic flow of zinc I had Mark and Schmid as partners. Here was a remarkably rare occurrence, three men taking an equal part in a discovery. There is another matter of credit. Orowan, hearing of my theory of dislocations, told me he had arrived at a similar idea in a thesis he was about to submit. He urged me to publish at once. I preferred to wait until he too could publish. Thus a paper of mine appeared in German in Germany when I had been away a year. In England Taylor had independently found the solution. An opportunity had ripened. (My Time with X-rays and Crystals · pp. 100–102 and 104, PDF 112–114 and 116 · Orowan’s request and Taylor’s independent work in Polanyi’s recollection)
 
 ### The star which appeared only once
 
@@ -60,7 +60,7 @@ If I have given you a faithful description of science, I have still to tell you 
 
 ### When to reprimand the master
 
-How can a child begin to speak if he assumes that half the words he hears mean nothing? There is a *fides quaerens intellectum* even in learning an experimental science. I would pull up quite sharply the beginner who took his bungled analysis for a fundamental discovery. I would oppose still more firmly a master who pressed his pupil to confirm the master’s theory. The pupil watches him choose a problem, discard a technique and play with a hundred possibilities that will come to nothing. The authority of the example is vindicated when the pupil comes to see something for himself which the master has overlooked. (Authority and Conscience — Lecture II · II.i, pp. 42–47, PDF 44–49)
+Allow the child to assume that five out of ten words addressed to him are meaningless. How much will he learn to say? There is a *fides quaerens intellectum* even in chemistry. I should reprimand and, if necessary, remove a beginner who insisted that his bungled analysis was a fundamental discovery. But I have known a master put pressure on a research student to confirm his theory. I should oppose the master still more firmly. The pupil watches him choosing his problems and playing with a hundred possibilities that will come to nothing. He acquires in this way independent grounds for contradicting him. (Authority and Conscience — Lecture II · II.i, pp. 42–47, PDF 44–49)
 
 ### A learner must learn to make a test
 
@@ -122,7 +122,7 @@ A knows enough of B’s work and C enough of B’s and D’s for their estimates
 
 ### Whom would Manchester have appointed
 
-Spectroscopy, radioactivity, X-ray crystallography, cosmic rays. A single chair in Manchester passed successively to men pursuing these very different interests. Which of them ought to have been passed over in order to fill a gap on a national list? I should look first for a growing subject in the emergence of persons capable of advancing it. A special need may outweigh this consideration. A list of neglected subjects alone scarcely begins to make the case. (The Republic of Science · pp. 60–63 and notes 4–5, PDF 72–75 and 83–84)
+Spectroscopy, radioactivity, X-ray crystallography, cosmic rays. In succession Manchester chose Schuster, Rutherford, W. L. Bragg and Blackett. Which of them ought we to have passed over for the sake of balancing our subjects? I would recognise the growth of a subject principally by the appearance of men of distinction in it. Special considerations may prevail on occasion. I duly assisted the Royal Society’s committee in drawing up a list of neglected subjects in chemistry. I then wrote to the chairman that if the recommendations came before the Senate of my university I should oppose them. I need not have troubled. The recommendation concerning a strong school of analytical chemistry was never so much as brought to my notice in Manchester. (The Republic of Science · pp. 60–63 and notes 4–5, PDF 72–75 and 83–84)
 
 ### The next pound for astronomy
 
@@ -176,7 +176,7 @@ Getting you to change your mind by concealing a fact from you would hardly amoun
 
 ### Where are all these explorers going?
 
-What small part of this world are you prepared to alter? On what will you rely meanwhile for carrying out the alteration? A society has to exercise power and seek material advantage. Moral progress is tainted by the very agencies through which it can be made. I believe I have offered grounds for a society of explorers. But where are they all going? Nobody knows. A great many of us may be piling up books which will soon be forgotten. Whether even the claims of truth upon us can reconcile us to our own shortcomings and those of our society I have left open. Perhaps this question cannot be settled on secular grounds alone. (A Society of Explorers · pp. 82–87 and 90–92)
+What little part of this society are you prepared to alter? Which of its powers are you relying on meanwhile to give effect to the alteration? The pursuit of advantage, the exercise of force, enter into the very means of our moral progress. I have pictured mankind immersed in potential thought, individuals freely discovering, under mutual authority, the tasks which are peculiarly theirs. A society of explorers. But where are they all going? Nobody knows. We are piling up works soon to be forgotten. A brief existence might satisfy a plant or an animal. Men want a purpose bearing on eternity. Truth has this bearing. It might suffice, could we ever reconcile ourselves to our own moral shortcomings and to a society fatally implicated in them. Perhaps the matter cannot be settled on secular grounds alone. The world might once more be capable of resounding to religion. (A Society of Explorers · pp. 82–87 and 90–92)
 
 ## Who pays for the improvement?
 
@@ -244,7 +244,7 @@ There are beliefs in these stories of creation which I cannot entertain for a mo
 
 ### Could I try a religion on approval?
 
-It is one thing to remove a scientific objection to belief. What religion have I acquired by removing it? I can no more worship in religion in general than I can speak in language in general. To try believing with my fingers crossed and see if I am better off would leave the commitment unmade. I might have a great deal to suffer by it. The most we attempted here was to make it possible for a summons to be heard, should it come. (Meaning — Order · PDF 149–150, nn. 7–9 · With Harry Prosch on Santayana, James and Augustine)
+I can no more worship in religion in general than I can speak in language in general. Suppose I try what seems to us to be James’s prescription. I will believe in God and see if I am better off. Why should I be better off? I may have a great deal to suffer by it. And a belief which I entertain with my fingers crossed is no belief. Augustine’s gift of faith may be inexplicably withheld from me. We were trying to unstop our ears so that a summons might reach us, should it come. We had still to ask what sort of society would allow men to hearken to it. (Meaning — Order · PDF 149–150, nn. 7–9 · With Harry Prosch on Santayana, James and Augustine)
 
 ### A task I cannot choose to satisfy as I please
 
@@ -256,4 +256,4 @@ A man exempted from the frailties of flesh and from all social dependence might 
 
 ### The very short tenure of thought
 
-How brief a thing the whole of literate history looks when measured against the time during which life has struggled towards thought. If, so far as we know, this trust has been placed in us alone, I can entertain no justification for a course which may extinguish mankind. The religious man and the agnostic may differ profoundly on the origin of our calling and be equally bound by it. (The Calling of Man · Lecture II, pp. 69–70, PDF 71–72)
+The whole of our literate existence comes to a matter of some hundred generations. As far as we know we are the sole bearers of thought in the universe. If this is our position, the whole creation has put a supreme trust in us. It is sacrilege then even to contemplate a course which may extinguish mankind. Nothing can justify it in any circumstances. The religious man and the agnostic, if they thankfully acknowledge this calling, are equally bound by it. (The Calling of Man · Lecture II, pp. 69–70, PDF 71–72)

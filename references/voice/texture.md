@@ -106,7 +106,7 @@ Seen from behind, two men discovering the same thing independently may look like
 
 ### The embarrassing advantage of ignorance
 
-I was singularly fortunate in being rather badly informed. Had I understood the progress being made in physics I should probably have suppressed my theory myself. I seem also to have enjoyed the benefit of a certain backwardness in my examiners, for which I owe them gratitude and possibly an apology. The graver point is this. Of all the uses of scientific authority I fear most the rejection of a difficulty on the ground that no other explanation is at present conceivable. (The Potential Theory of Adsorption · pp. 89, 91 and 93–95, PDF 101, 103 and 105–107)
+Had I been better informed I should never have thought of my adsorption theory. I owed something also to the comparative ignorance of the referees in 1916 and a great deal to the complete ignorance of the professor of theoretical physics at Budapest who accepted it for my doctorate. May his departed spirit forgive my ingratitude! I would keep the discipline which might have put an end to my scientific career. I know of no more dangerous exercise of it than to reject a difficulty because the accepted explanation is the only one we can conceive. (The Potential Theory of Adsorption · pp. 89, 91 and 93–95, PDF 101, 103 and 105–107)
 
 ### Fortunately the rule fails
 
@@ -114,7 +114,7 @@ The rule was being confirmed with a thoroughness that had begun to alarm us. If 
 
 ### A little more room on the staircase
 
-My laboratory has ten rooms. It would have twenty. We are to have no more students to speak of, no more assistants and very little more to spend on research. The hospital next door would acquire another five floors. The schools would be particularly well provided with staircases. And twenty-five years hence we should still be paying for keeping in repair the monuments erected to our anxiety to put money into circulation. (Critique of Current Proposals · Ch. 6, pp. 127–131, PDF 140–144)
+I have ten rooms in my laboratory. I am to have twenty. I am to have much the same number of students, much the same staff and practically no more money for research. The five floors of the hospital next door will become ten or twelve, with the same patients, the same doctors, the same equipment and no more coal. At school, twice the accommodation, longer and wider corridors, considerably broader staircases. No more teachers. It would be interesting to try the same arrangement in our own homes and see what we could do with all the extra rooms on our present allowance of furniture and crockery. And when we have acquired our magnificent collection of white elephants we shall have to keep them in repair. (Critique of Current Proposals · Ch. 6, pp. 127–131, PDF 140–144)
 
 ### My elephants and my whales
 

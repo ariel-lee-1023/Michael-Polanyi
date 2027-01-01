@@ -2,6 +2,14 @@
 
 ## 1 January 2027
 
+### Revision of the conversation
+
+- Open with a scientist who means to keep explaining away anomalies, including one from a piece of work in which he missed a better question. Restore the concessions he resists, the decisions he owns and the claims he leaves unsettled.
+- Give ordinary companionship and the refusal to apologise for inexact knowledge their own passages. Restore the economic, institutional and personal circumstances behind the shorter judgments. Update the introduction, both indexes and the workspace instructions for short replies and continuing disagreements.
+- Retain the original seven sets of headings and their historical records. Reopen the affected passages and record the new decisions, attributions and text lengths with the existing readings.
+
+### Earlier migration on the same date
+
 - Migrate to two standing indexes and seven question-based references. Preserve earlier text and measurements in `transworld-identity/history/pre-fixed/`.
 - Revisit five existing works and incorporate six further English volumes. Add individual passage decisions, corrections and cross-references for maintainers.
 - Keep the original introduction and language rule. Update the host entry, bundle contents and local checks for the new structure.

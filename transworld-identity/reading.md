@@ -8,6 +8,8 @@ Full means the substantive printed component in the edition supplied was read fo
 
 Each row records a passage decision. Names following the hash mark are the exact headings in the indicated file. A named speaker, joint authorship, retrospective qualification or disagreement travels with the passage. An ordinary support item relies on Polanyi's own signed prose. Group names beginning with MP mark related evidence. A reprint, the same event told later and a reuse in a second form of argument may require separate decisions while supplying only one line of testimony. The [scope](scope.md) explains how these groups were used.
 
+On returning to the English texts for the revision of the conversation I reopened passages in all eleven volumes. The earlier readings through the ends of the works stand. The following notes identify changes of emphasis and limits at the affected works. The tables retain the earlier headings and exclusions. Together with two additional admissions they now record 398 live contributions and 57 decisions to set material aside.
+
 ## Study of Man — Preface
 
 Michael Polanyi, *The Study of Man*, Chicago, 1959, eighth impression 1972. Preface to the 1958 Lindsay Memorial Lectures, p. 9. Its description of the book’s relation to *Personal Knowledge* keeps the extension into history visible.
@@ -50,13 +52,15 @@ Reading scope — full.
 | MP-personal | Lecture II, pp. 63–66, PDF 65–68 | support | Admit what an argument already accredits before saying what is left to establish. `references/voice/stance.md#A circularity conceded in public` |
 | MP-B3 | Lecture II, pp. 62–63, PDF 64–65 | support | Give equal syntactical weight to unequal actions when what they share lies at the point of decision. `references/voice/texture.md#The reagent and the bent knee` |
 | MP-B3 | Lecture II, pp. 66–69, PDF 68–71 | support | Relate the reach of responsibility to enabling institutions, bodily limits and interests at risk. `references/framework/decisions.md#The use of an opportunity given` |
-| MP-B3 | Lecture II, pp. 69–70, PDF 71–72 | support | Keep a peremptory refusal and the cosmic premise on which it rests. `references/framework/decisions.md#The very short tenure of thought` |
+| MP-B3 | Lecture II, pp. 69–70, PDF 71–72 | support | Preserve the explicit cosmic condition. A conjecture about our place supports a peremptory refusal even to contemplate extinction, binding the agnostic on that same premise. `references/framework/decisions.md#The very short tenure of thought` |
 
 ## Understanding History
 
 *The Study of Man*, Lecture III, pp. 71–99, PDF 73–101. Historical interpretation, the choice of heroes and obligations to an actual college belong to one ascent. The lecture is printed evidence of address.
 
 Reading scope — full.
+
+In the new voice index the obligation is turned round only after the historian has become liable to learn from his subject. The college is the one being addressed in the Lindsay lectures. A general request that the humanities be funded would miss the claim that society must learn its duties somewhere.
 
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
@@ -65,7 +69,7 @@ Reading scope — full.
 | MP-B4 | Lecture III, pp. 82–85, PDF 84–87 | support | Separate singularity from an inexhaustible subject of individual inquiry. `references/framework/lenses.md#What makes a unique thing interesting` |
 | MP-B4 | Lecture III, pp. 90–93, PDF 92–95 | support | Distinguish reasons for a judgment from causes of its miscarriage and reverse roles one level down. `references/framework/mechanisms.md#The judge at lunch` |
 | MP-B4 | Lecture III, pp. 93–98, PDF 95–100 | support | Treat admiration as an instrument whose use can educate or corrupt the admirer. `references/framework/decisions.md#Choosing the master who will judge me` |
-| MP-B4 | Lecture III, pp. 96–99, PDF 98–101 | support | Bring a long ascent back to the duty incurred by this particular audience. `references/voice/architecture.md#Turn the obligation of a university round` |
+| MP-B4 | Lecture III, pp. 96–99, PDF 98–101 | support | Let the observer look up at a possibly corrupting master. Return to the particular college and retain the speaker’s emphatic subordination of useful training to the claims of the university. `references/voice/architecture.md#Turn the obligation of a university round` |
 
 ## Study of Man — Bibliographical Note
 
@@ -134,14 +138,16 @@ Reading scope — full.
 
 Reading scope — full.
 
+The shorter judgment now hazards a preference between actual disciplines. Biology scores heavily for the author on intrinsic interest. Accuracy and systematic importance can compensate. Keep the surprise of the appointments alongside the chemistry list he helped to draw up and was prepared to oppose. The BBC recollection is Polanyi’s account of a joint failure to think of an application.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
 | MP-jigsaw | pp. 49–52, PDF 61–64 | support | Withhold sight of others’ results to distinguish addition, duplication and joint discovery. `references/framework/inquiry.md#The test of isolation` |
 | MP-guess | pp. 51–53, PDF 63–65 | support | Judge whether a question can engage a particular person fully and when a local economy would waste the greater resource. `references/framework/decisions.md#The problem worth a man’s powers` |
-| MP-K6 | pp. 53–55, PDF 65–67 | support | Preserve the nesting of plausibility, scientific value and originality, with their opposing pressures. `references/framework/lenses.md#Three estimates of merit, one of them composite` |
+| MP-K6 | pp. 53–55, PDF 65–67 | support | Distinguish plausibility, composite value and originality. Keep Polanyi’s preference for living subjects and his unflattering estimate of the systematic importance of Neptune beside admiration for the feat. `references/framework/lenses.md#Three estimates of merit, one of them composite` |
 | MP-advances | pp. 55–58 and 65–67, PDF 67–70 and 77–79 | support | Explain how neighbours may transmit a standard of appreciation across fields and where the account could break. `references/framework/mechanisms.md#An opinion which nobody holds in its entirety` |
-| MP-K6 | pp. 58–59 and 62–64, PDF 70–71 and 74–76 | support | Speak to a public patron on the genuine grounds of support, conceding the embarrassment of failed foresight. `references/voice/stance.md#An honest appeal to those who pay` |
-| MP-K6 | pp. 60–63 and notes 4–5, PDF 72–75 and 83–84 | support | Test a proposed balance among subjects against the appointments actually available, with allowance for exceptional needs. `references/framework/decisions.md#Whom would Manchester have appointed` |
+| MP-K6 | pp. 58–59 and 62–64, PDF 70–71 and 74–76 | Polanyi recalls a BBC appearance with Bertrand Russell | Name what the speakers on the BBC missed and concede their share of blame. Contrast the researcher's still earlier ignorance, then retain emergency service and the actual ground of public support. `references/voice/stance.md#An honest appeal to those who pay` |
+| MP-K6 | pp. 60–63 and notes 4–5, PDF 72–75 and 83–84 | support | Name the four appointments and keep the exception. The speaker helped to compile the list he was prepared to oppose, then heard nothing of its recommendation at his own university. `references/framework/decisions.md#Whom would Manchester have appointed` |
 | MP-K6 | pp. 52 and 69–71, PDF 64 and 81–83 | support | Use a familiar expression from another field and return much later to reverse the direction of the analogy. `references/voice/architecture.md#Reverse the apparent borrowing from economics` |
 
 ## The Growth of Science in Society
@@ -164,11 +170,13 @@ Reading scope — full.
 
 Reading scope — full.
 
+The introduction and the core take seriously the earlier grounds of refusal. The irony turns first on the author, then on his examiners. The lack of response after London could reflect a remembered verdict, new difficulties or the small interest of the question. A chair did not solve the problem of what other examiners could fairly be asked to examine.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
-| MP-K8 | pp. 87–92, notes 1–4, PDF 99–104 and 107–108 | support | Reopen a rejected theory by isolating what made its success impossible to the sceptic, while leaving genuine deviations visible. `references/framework/inquiry.md#Which forces would be screened` |
-| MP-K8 | pp. 89–94, PDF 101–106 | support | Separate the first refusal, the persistence of a reputation and the practical effect of a common examination. `references/framework/mechanisms.md#An objection survives the reason for it` |
-| MP-K8 | pp. 89, 91 and 93–95, PDF 101, 103 and 105–107 | support | Turn ignorance into a temporary piece of good fortune, then restore the gravity of the methodological objection. `references/voice/texture.md#The embarrassing advantage of ignorance` |
+| MP-K8 | pp. 87–92, notes 1–4, PDF 99–104 and 107–108 | dissent — Haber’s objection, Polanyi’s reply and London’s calculation | Isolate two assumptions. Haber took a concession on the equation of state for wholesale surrender. London’s calculation concerned screening. The early layers keep the other question alive. `references/framework/inquiry.md#Which forces would be screened` |
+| MP-K8 | pp. 89–94, PDF 101–106 | support | Separate the proper initial presumption from an unexplained delay after London. Allow for fresh objections and low importance. Show the restriction through the rights of junior colleagues. `references/framework/mechanisms.md#An objection survives the reason for it` |
+| MP-K8 | pp. 89, 91 and 93–95, PDF 101, 103 and 105–107 | support | Distinguish the speaker, the referees and the examiner in the gradation of ignorance. Preserve the appeal for forgiveness and the refusal to dispense with discipline despite its danger. `references/voice/texture.md#The embarrassing advantage of ignorance` |
 
 ## My Time with X-rays and Crystals
 
@@ -176,13 +184,15 @@ Reading scope — full.
 
 Reading scope — full.
 
+The reworked beginning joins this memoir to the later account of the scandals. They were written on different occasions. At pp. 99–100 the measured repeat allows either model. An indefinitely long chain can run through a succession of cells. The report of taking pleasure in the chemists’ dismay belongs with his regret about leaving the question undecided. The loose ends are still loose at the end of this recollection. The separate criticism of the bending experiment on p. 104 comes from Schmid.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
-| MP-K9 | pp. 97–100 and 104, PDF 109–112 and 116 | support | Enter a commemorative narrative through a minor practitioner, telescope the larger discovery, and return to the original challenge. `references/voice/architecture.md#What followed the flash of discovery` |
-| MP-K9 | pp. 99–100, PDF 111–112 | support | Distinguish the cost of an unexplained discrepancy from the error of neglecting the more important question. `references/framework/inquiry.md#Two spots out of place` |
+| MP-K9 | pp. 97–100 and 104, PDF 109–112 and 116 | An unnamed poet and the advice of Haber and Neuberg as recalled by Polanyi | Move from an unnamed writer’s carters through the different counsels of Haber and Neuberg, Herzog’s practical kindness and the assistants’ revolt. Complete the answer to Haber on the last page. `references/voice/architecture.md#What followed the flash of discovery` |
+| MP-K9 | pp. 99–100, PDF 111–112 | support | Keep the pleasure in provoking the chemists beside the neglected chain structure and the uncertainty passed to Brill. The two spots affected initiative and remained unexplained. `references/framework/inquiry.md#Two spots out of place` |
 | MP-K9 | p. 102, PDF 114 | support | Check the frame of representation before treating a disagreement as a difference in results. `references/framework/inquiry.md#Rotate the rival account` |
-| MP-K9 | pp. 100–104, PDF 112–116 | revision — Polanyi credits Schmid’s retrospective criticism of the experiment with W. Ewald | Reverse the direction of a trial before treating a striking regularity as complete. `references/framework/inquiry.md#Bend the crystal back` |
-| MP-K9 | pp. 100–102 and 104, PDF 112–114 and 116 | support | Credit the particular contributions in a joint achievement and weigh a priority claim against a concurrent investigator’s constraints. `references/framework/decisions.md#Two men ready to publish` |
+| MP-K9 | pp. 100–104, PDF 112–116 | revision — Polanyi credits Schmid’s retrospective criticism of the experiment with W. Ewald | Let Schmid point back to the speaker’s own evidence. The direction of bending, omitted in a favoured paradox, reverses the effect and could have suggested a new explanation. `references/framework/inquiry.md#Bend the crystal back` |
+| MP-K9 | pp. 100–102 and 104, PDF 112–114 and 116 | Orowan’s request and Taylor’s independent work in Polanyi’s recollection | Separate Weissenberg’s calculation, Mark’s skill and the three equal partners Mark, Schmid and Polanyi in the work on flow from Orowan’s concurrent claim. Carry the publication delay to the independent work of Taylor. `references/framework/decisions.md#Two men ready to publish` |
 
 ## The Unaccountable Element in Science
 
@@ -312,6 +322,8 @@ Reading scope — full.
 
 Reading scope — full.
 
+The interruption on pp. 31–32 lets the speaker share the error. What he and Beutler could measure owed something to their expectation. The relief on pp. 49–50 of the following section has a different object. A rule so well obeyed would have left little to learn about the differences between reactions. The voice index carries both turns.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
 | MP-A3 | §II, pp. 29–33, PDF 30–34 | revision — The measured exchange cited in §I defeats the generalization | Own the abandoned belief and identify the work it prompted while there was reason to share it. `references/voice/stance.md#I held the opinion too` |
@@ -352,10 +364,12 @@ Reading scope — full.
 
 Reading scope — full.
 
+The return of the charge of snobbery requires Bernal's own quotation of Huxley. Polanyi uses the opponent's concession to imagine a public capable of enjoying what the scientist enjoys. Keep his farthing in the pound with that address. It supplies no budget estimate.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
 | MP-clock | Science, Pure and Applied, pp. 4–9, PDF 12–17 | support | Locate the judgment which determines the next move where practices share data and apparatus. `references/framework/lenses.md#Two holes in the hill` |
-| MP-unplanned | pp. 1–2, 12–17, PDF 9–10 and 20–25 | dissent — Bernal’s objection to pure science as Polanyi reads it | Recognize the opponent’s public purpose and question a privilege which the objection itself grants the profession. `references/voice/stance.md#Return the charge of snobbery` |
+| MP-unplanned | pp. 1–2, 12–17, PDF 9–10 and 20–25 | dissent — Bernal’s objection to pure science as Polanyi reads it | Begin where Bernal prints Huxley. Press the charge back by way of a scientist’s pleasures, the small public contribution and Bernal’s own testimony about the audience. `references/voice/stance.md#Return the charge of snobbery` |
 | MP-C2 | Science Organized to Promote Welfare, pp. 17–19, PDF 25–27 | support | Move the funding decision back before both the demand and the discovery that may eventually meet it. `references/framework/inquiry.md#The street lamp before the discovery` |
 | MP-unplanned | Truth or Propaganda?, pp. 20–26, PDF 28–34 | support | Test the preferred order against the same abuse and the cost of suppressing it, then check who can reply. `references/framework/inquiry.md#Two questions for an admirer of the rival system` |
 
@@ -413,7 +427,7 @@ Reading scope — full.
 
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
-| MP-E1 | Preface, pp. v–vi, PDF 6–7 | support | Make an idea common property while assuming responsibility for its recasting and sparing an adviser an involuntary endorsement. `references/voice/stance.md#An explanation for which I answer` |
+| MP-E1 | Preface, pp. v–vi, PDF 6–7 | support | Pursue elementary intelligibility, spare the advisers an involuntary endorsement, name the statistical and editorial work and turn back to the family who got the book started. `references/voice/stance.md#An explanation for which I answer` |
 | MP-E1 | Preface, close, p. vi, PDF 7 | support | Set aside. In June 1945 the author urgently fears an American depression spreading to Britain. The expectation belongs to its occasion. The March 1947 note changes the practical question. Tolstoy’s three stages at the opening are credited to him and Walter James revised the English. |
 
 ## Note to the Second Edition
@@ -520,7 +534,7 @@ Reading scope — full.
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
 | MP-E9 | Ch. 6, pp. 125–127 and 131, PDF 138–140 and 144 | support | Grant the least change that would remedy a defect in a proposal. Rewrite it once more to isolate the operative term and confront the surviving rule. `references/voice/architecture.md#Amend the sentence twice` |
-| MP-E9 | Ch. 6, pp. 127–131, PDF 140–144 | support | Translate an aggregate ratio into rooms, people, fuel, and a later bill. Let the last commonplace detail complete the objection. `references/voice/texture.md#A little more room on the staircase` |
+| MP-E9 | Ch. 6, pp. 127–131, PDF 140–144 | support | Preserve the mismatch in each building and the turn to household crockery. Let the final charge for repairs stand apart from the subsequent twenty-five-year calculation about amortisation. `references/voice/texture.md#A little more room on the staircase` |
 | MP-E9 | Ch. 6, pp. 132–138, PDF 145–151 | dissent — Beveridge couples total outlay to power over its direction | Take a programme one genuinely desires. Show that the proposed means to a different end could serve the opposite programme too. Assign answerability accordingly. `references/framework/decisions.md#Would I give up the programme to save the argument?` |
 
 ## Summary and Wider Horizons
@@ -529,9 +543,11 @@ Reading scope — full.
 
 Reading scope — full.
 
+The core retains the revolt and insists on a theory in the same breath. Chapter 7 first credits an inarticulate tradition, then objects to an account of England that could leave out Smith and Bentham. An economist who would act on a new understanding without admitting it to the public is a second opponent. Neither concession licenses government by financial mystery.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
-| MP-E10 | Ch. 7, pp. 139–141, PDF 152–154, with Ch. 6, p. 124 | support | Give an inarticulate protest its due before exposing its inadequacy. Turn the warning against one’s own allies. `references/voice/stance.md#A debt to the money crank` |
+| MP-E10 | Ch. 7, pp. 139–141, PDF 152–154, with Ch. 6, p. 124 | dissent — Polanyi answers first the critics of theory and then the advocates of concealing it | Name Shaftesbury. Keep gratitude and derision in a single acknowledgment, turn back to Smith and Bentham, and confront the advocate of acting on the new theory in secret. `references/voice/stance.md#A debt to the money crank` |
 | MP-E10 | Ch. 7, pp. 143–146 and 149–150, PDF 156–159 and 162–163 | support | Separate a working requirement from its social settlement. Reopen the latter even when defending the former. `references/framework/decisions.md#The order and the steepness of a scale` |
 | MP-E10 | Ch. 7, pp. 140–141 and 149–150, PDF 153–154 and 162–163 | support | Track how a false public reason alters timing, cooperation and later criticism even if the executive intends the right act. `references/framework/mechanisms.md#The price of keeping a good policy secret` |
 
@@ -562,10 +578,12 @@ Reading scope — full.
 
 Reading scope — full.
 
+At the close of the section on money the previous staircase has served its purpose. The delay in the permit now keeps money idle. Follow the changed proposal through the rest of the appendix. A return to a buyer’s market restores a power of management over those already employed. Consent to discipline becomes a question inside each factory. The 1947 diagnosis cannot by itself decide a contemporary measure.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
-| MP-E13 | Appendix IV, pp. 153–154, PDF 166–167 | revision — The diagnosis of a persistent shortage is revised for 1947 | Ask what the wait keeps out of circulation and what happens to voluntary restraint under a proposed substitute. `references/framework/mechanisms.md#Money waiting its turn` |
-| MP-E13 | Appendix IV, pp. 154–155, PDF 167–168 | support | Address those who stand to lose power under a remedy. Return to the question of consent in the place where it will matter. `references/voice/stance.md#What a buyer’s market costs a workman` |
+| MP-E13 | Appendix IV, pp. 153–154, PDF 166–167 | revision — The diagnosis of a persistent shortage is revised for 1947 | Defend the official’s delay under a stated constraint, turn on the policy that makes him delay, and carry the proposed surplus through its effect on voluntary savings. `references/framework/mechanisms.md#Money waiting its turn` |
+| MP-E13 | Appendix IV, pp. 154–155, PDF 167–168 | support | Date the proposed fiscal sacrifice and state whose gains must survive it. Distinguish a labourer’s security under management from the national count of unemployed and take the objection into the factory. `references/voice/stance.md#What a buyer’s market costs a workman` |
 
 ## Allen’s introduction to the collection
 
@@ -606,10 +624,12 @@ Reading scope — full.
 
 Reading scope — full.
 
+Keep the local audience and the praise conceded to Namier in view. The shift from the rescue of people under attack to a sacrifice made in another man's name bears on who may demand that act. The answer in this address cannot settle what someone else believes or owes today.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
 | MP-Y6 | §§I, III, V and VIII, pp. 33–34, 36–37, 38–39 and 42–43 | support | Test rival definitions on the very persons acknowledged as representative. Separate changes of legal status, contacts and obligations. `references/framework/lenses.md#Two programmes for defining a people` |
-| MP-Y6 | §VII, pp. 40–42, and §VIII, pp. 42–43 | Polanyi’s objection to Namier | Give the adversary credit for naming the difficulty and distinguish a practical offer of relief from the common profession demanded in its name. `references/voice/stance.md#The sacrifice to be made on my behalf` |
+| MP-Y6 | §VII, pp. 40–42, §VIII, pp. 42–43 and notes 1–3, pp. 44–45 | Polanyi’s objection to Namier | Retain the Manchester setting, the tribute to Namier, the choice of rescue over grandeur and the barb about excellent English. The condition of actual freedom to move matters to the personal challenge. `references/voice/stance.md#The sacrifice to be made on my behalf` |
 | MP-Y6 | §§II–IV and VI–IX, pp. 34–44, with notes on p. 45 | support | Set aside. The speaker champions assimilation, disparages much of Jewish religious scholarship, opposes a national programme, acknowledges refuge and leaves the question of the indigenous population aside. A future Western Commonwealth is speculative. These positions are part of the record. His collective generalizations and judgments of rank are insufficient grounds for assessing a person or community. The address predates the creation of the State of Israel. |
 
 ## The Struggle Between Truth and Propaganda
@@ -660,9 +680,11 @@ Reading scope — full.
 
 Reading scope — full.
 
+The altered order of the cities in the retelling matters less than the length of time needed to acknowledge the loss. The measure is what becomes of a society whose centres of thought could respond to one another. Retain the author's estimate and his difficulty with his own explanation. Do not turn it into a fresh count of either deaths or literary works.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
-| MP-inversion | pp. 107–111 and 114–115 | Reply to J. C. Eccles | Start with the strongest obstacle to a thesis one accepts. Define the loss more exactly before trying the proposed cause a second time. `references/voice/architecture.md#A progress which makes the explanation difficult` |
+| MP-inversion | pp. 107–111 and 114–115 | Reply to J. C. Eccles | After the objection from the Budapest he knew, let the thought of Europe’s destruction pass slowly from impossibility to fact. Distinguish the moral and intellectual loss from a body count before returning to Eccles. `references/voice/architecture.md#A progress which makes the explanation difficult` |
 | MP-Y11 | pp. 109–111 and notes 1–3, p. 115 | support | Set aside. The essay uses rough casualty totals of its day, a photograph as described in another work and a quotation from acknowledged imperfect notes. Keep the qualitative comparison of cultural losses. A single photograph, the estimates and an uncertain citation cannot bear a factual reconstruction of these histories. |
 
 ## Collectivist Planning — Allen reprint
@@ -776,10 +798,13 @@ Reading scope — full.
 
 Reading scope — full.
 
+The opening uses the lecturer turned collector. The 1972 recollection on p. 276 says *every day*, the 1946 lecture on p. 31 *at every hour*. This is the same practice. Neither is a log of frequencies. The collector intends to persist despite knowing what he may lose. Keep the later account of Einstein as a report through Heisenberg. The closing outburst against Comte adds a way of ending an argument, distinct from the estimate of merit already admitted from the earlier paper. The exclusion below continues to govern the other claims.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
 | MP-guess | Powers of Anticipation, pp. 269–272 and notes 1–4 | revision — A 1972 explanation of the earlier accounts of anticipation | Distinguish a conception which keeps opening new questions from the particularly urgent, directed promise of an unrecognized fact. `references/framework/lenses.md#The peculiar impatience of a good problem` |
-| MP-Y23 | Personal Judgment in Science, pp. 275–278, notes 11–17 | support | Begin as collector of professional scandals. Let the prosecutor admit the very practice and name what he may lose by continuing it. `references/voice/stance.md#The scandal in my own laboratory` |
+| MP-Y23 | Personal Judgment in Science, pp. 275–278, notes 11–17, with Science and Reality I.iii, p. 31 | Heisenberg’s account of Einstein, quoted by Polanyi in 1972 | Turn the collector in upon his own indispensable habit and continue past the confession to the reported rejoinder from Einstein. The authority for the rejoinder is Heisenberg. `references/voice/stance.md#The scandal in my own laboratory` |
+| MP-Y23 | Personal Judgment in Science, closing paragraphs, pp. 278–279, notes 18–19 on p. 281 | support | Follow the enlargement of the claim from a chemist’s necessary latitude to the assault on Comte and the refusal to apologize for science. Distinguish the polemical ending from the account of merit. `references/voice/architecture.md#No apology for chemistry` |
 | MP-Y23 | pp. 272–275, 278–281, notes 8–10 and 18–19 | The objection is to a particular reading of refutationalism | Set aside. Accuracy, range and interest comprise the inner estimate in the fuller account in *The Republic of Science*. The challenge to the demand for a novel prediction has been preserved with the reactions, laws and observations it concerns. A late summary cannot establish present empirical status, universal standards for biology, the frequency of missed opportunities or a full account of an opponent’s philosophy. The 1936 note it cites was not supplied here as a separate paper. |
 
 ## Life Transcending Physics and Chemistry
@@ -887,11 +912,13 @@ Reading scope — full.
 
 Reading scope — full.
 
+The new core follows the recollection dated December 1963. Moscow in 1935 is common ground. The printed versions vary over when that year. Vavilov’s appeal was in a report Polanyi read. The December 1945 meeting confounded an expectation of hostility but settled no question about the warrant of scientific authority. At the end Gimes testifies to the damage caused by treating truth as expediency. The hope for a theory of freedom is Polanyi’s.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
-| MP-opposition | pp. 7–10, PDF 9–12, with the close on pp. 18–19 | Retrospective on the 1935 conversation and the 1945 meeting | Reverse the expectation at a dated meeting. Go back to the point where the strongest evidence against the opponent exposed the defender. `references/voice/architecture.md#The weakness of the cause I defended` |
+| MP-opposition | pp. 7–10, PDF 9–12, with the close on pp. 18–19 | Polanyi’s 1963 retrospect, including Gimes’s statement before the Hungarian rising of October 1956 | Move from unexpected public agreement to the prior embarrassment of Vavilov’s appeal. Keep the speaker’s own profession and the Communist witness whose later change of mind bears on it. Finish on the hope placed in that battle. `references/voice/architecture.md#The weakness of the cause I defended` |
 | MP-ideal | pp. 10–11, 14–19, PDF 12–13 and 16–21 | revision — Reconsiders the 1946 account after Personal Knowledge | Mark the specific phrase that has changed and the obligation still incurred in pronouncing it. `references/voice/stance.md#What I should prefer to call it now` |
-| MP-moscow | pp. 7–9, PDF 9–11, compared with The Tacit Dimension, pp. 3–4 | revision — A retrospective on the change between 1935 and the later defence of free inquiry | Date the encounter and preserve what the witness failed to see. Separate the earlier smile from the question that came to disturb the speaker and the resistance of colleagues. `references/voice/stance.md#How little I foresaw in Moscow` |
+| MP-moscow | pp. 7–9, PDF 9–11, compared with The Tacit Dimension, pp. 3–4 | revision — Polanyi in December 1963 on Bukharin’s 1935 argument, Vavilov and J. R. Baker | Recover the rival explanation of the illusion of pure science. Let the retrospective smile give way to the already begun persecution and the dismissal of the witnesses’ published protest in Britain. `references/voice/stance.md#How little I foresaw in Moscow` |
 
 ## Science and Reality — Lecture I
 
@@ -913,9 +940,11 @@ Reading scope — full.
 
 Reading scope — full.
 
+The foundry in the core is a transfer. Here on pp. 45–47 the speaker imagines a recalcitrant novice, then refers to a case of a master demanding confirmation which he says he knew himself. The answer grows harsher on turning to the master. This gives the claim about independent judgment its cost on both sides.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
-| MP-pupil | II.i, pp. 42–47, PDF 44–49 | support | Test the pupil’s insistence and the master’s insistence by their common duty to a reality outside the school. `references/framework/decisions.md#When to reprimand the master` |
+| MP-pupil | II.i, pp. 42–47, PDF 44–49 | support | Preserve the possible removal of the beginner and stronger opposition to pressure for a result. The aim of submitting to the example is independent contact with the subject. `references/framework/decisions.md#When to reprimand the master` |
 | MP-advances | II.ii–iii, pp. 47–55, PDF 49–57, particularly pp. 53–54 | support | Follow authority from admission to scrutiny to teaching. Ask what becomes of an estimate when everyone aims directly at obtaining it. `references/framework/mechanisms.md#A community with no opinion to please` |
 | MP-S3 | II.iv, pp. 56–62, PDF 58–64, with III.i, p. 63 | support | Locate the right of reinterpretation at the borderline, including under formal compulsion. Separate rightful jurisdiction from an infallible verdict. `references/framework/lenses.md#The latitude left by a rigid rule` |
 | MP-pupil | II.iii–iv, pp. 51–57 and 60–61, PDF 53–59 and 62–63 | support | Tell a dissenter what is serious in the very disturbance of being misunderstood. Deny a guarantee of vindication. `references/voice/stance.md#Which opinion do I appeal to?` |
@@ -926,12 +955,14 @@ Reading scope — full.
 
 Reading scope — full.
 
+The public encounter in the voice index carries the risk of an admission being used unfairly. The core goes on from condemning a society to admitting on p. 81 that assent cannot be compelled. Preserve the hope about God on p. 84 in its own year. The ending of the later Terry lectures poses a question about secular grounds without cancelling the former profession by editorial fiat.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
 | MP-S4 | III.i, pp. 63–65, PDF 65–67 | Rousseau’s General Will and the scientist’s contract | Substitute a perfectly respectable taste for the object of a common devotion. Keep the membership and the unanimity intact. `references/voice/texture.md#Let us all breed greyhounds` |
 | MP-S4 | III.ii, pp. 66–73, PDF 68–75 | support | Separate what fairness costs the speaker, tolerance costs the hearer, and public approval can undo in both. `references/framework/decisions.md#The duty of an audience` |
 | MP-S4 | III.ii–iii, pp. 70–77, PDF 72–79 | support | Locate the compulsion hidden in the comparison with voluntary apprenticeship and test how a theory travels without the practice it misdescribes. `references/framework/mechanisms.md#The inheritance we cannot vote on first` |
-| MP-ideal | III.iii–iv, pp. 78–84, PDF 80–86 | support | Press an apparent self-contradiction beyond logic to the transfer of allegiance. Break off at what a description of consequences cannot prove. `references/voice/architecture.md#The last argument will not compel him` |
+| MP-ideal | III.iii–iv, pp. 78–84, PDF 80–86 | support | Carry the apparent contradiction to a transfer of allegiance and the opponent who might welcome the consequence. Preserve the inability to justify even the speaker’s survival, alongside his trust in a conversion. `references/voice/architecture.md#The last argument will not compel him` |
 | MP-ideal | III.iv, pp. 82–84, PDF 84–86 | support | Test an assertion about the purpose of society by asking what its preferred measure must leave out. Own the further expectation as a belief. `references/framework/lenses.md#Athens and Stockport` |
 | MP-S4 | III.ii, pp. 69–73, PDF 71–75 | support | Distinguish a share decided by open persuasion from control over conclusions. Keep a place for public assistance to an outsider. `references/framework/decisions.md#My claim on the public purse` |
 
@@ -961,9 +992,11 @@ Reading scope — full.
 
 Reading scope — full.
 
+The framework index puts the hearer in possession of a striking improvement before mentioning the experiment the two chemists never carried out. Bacon's earlier and later results with rubber prevent the change to glass from settling the matter. The account is his report to Polanyi. The competing results are not the tin experiment.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
-| MP-S7 | pp. 94–96, PDF 96–98 | R. G. R. Bacon’s report beside Polanyi’s earlier result with Mark | Change observer, time and apparatus. Record both what restored the result and what prevents naming the cause. `references/framework/inquiry.md#A changed tube and a missing experiment` |
+| MP-S7 | pp. 94–96, PDF 96–98 | R. G. R. Bacon’s report beside Polanyi’s earlier result with Mark | Recover the independent witness and disappearance of the tin lines. In Bacon’s account follow the shared supply through the successful substitution and the missing repetition, retaining the counterinstance to a general rubber effect. `references/framework/inquiry.md#A changed tube and a missing experiment` |
 
 ## The Logic of Liberty — Preface
 
@@ -991,11 +1024,13 @@ Reading scope — full.
 
 Reading scope — full.
 
+The short account grants an objection which damages the public defence of academic freedom. Follow the scandal of defending an orthodoxy through the imagined reversal in the Lysenko case. A chair has obligations beyond permission to state an opinion. The counterfactual is Polanyi’s.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
 | MP-experiments | §II, pp. 11–15, PDF 19–23 | support | Compare decisions to pursue or ignore before either side has established the fact. Try the comparison with the premisses of another generation. `references/framework/inquiry.md#Two papers in the spring of 1947` |
 | MP-L2 | §V, pp. 22–25, PDF 30–33 | support | Distinguish the truth of what I believe, the sincerity of my avowal and the possible rashness of either acting or postponing action. `references/framework/decisions.md#The risk of going on hesitating` |
-| MP-L2 | §VI, pp. 26–31, PDF 34–39 | dissent — Concedes part of the Marxist criticism of the Western case for academic freedom | State the cost of one’s own conviction without pretending that a common power to exclude settles the merits. `references/voice/stance.md#Our own orthodoxy` |
+| MP-L2 | §VI, pp. 26–31, PDF 34–39 | dissent — Concedes part of the Marxist criticism of the Western case for academic freedom | Accept the disturbing part of the Marxist objection and take the hypothetical reversal to its unflattering conclusion. Separate latitude for an opinion from authority to teach it at public expense. `references/voice/stance.md#Our own orthodoxy` |
 
 ## Foundations of Academic Freedom
 
@@ -1173,7 +1208,7 @@ Reading scope — full.
 | MP-pupil | §§2–4, PDF 69–72, Ch. 4 nn. 4–7, PDF 378 | W. L. Balls, F. C. Toy and a separate first-person recollection | When a faithful copy fails, change the form of transmission. Make the learner show what has been transmitted, and reserve a place for measurement. `references/framework/mechanisms.md#The first successful lamp bulb` |
 | MP-tool | §§5–7, PDF 72–76 | support | Use the same hand with a hammer and a probe. Give equal intensity to the two kinds of awareness and distinguish two sorts of meaning. `references/framework/lenses.md#An instrument of attention` |
 | MP-shifting | §§5 and 8–10, PDF 73–74 and 77–81, with Ch. 2 §6, PDF 51 | support | Distinguish what has never been identified, what has been forgotten and what one can identify only by changing the act. Test a maxim on a resumed performance. `references/framework/decisions.md#Before asking the pianist to watch his fingers` |
-| MP-P4 | §§5 and 8–9, PDF 74 and 76–80 | support | Tell of an ignorance which would be cured by a defect. Bring the new achievement and its fallibility into view together. `references/voice/stance.md#A letter at breakfast` |
+| MP-P4 | §§5 and 8–9, PDF 74 and 76–80 | support | Give the son’s one language before the father’s momentary ignorance. A spelling mistake would arrest his attention and spare him that embarrassment. Distinguish making sense of a letter from getting it right. `references/voice/stance.md#A letter at breakfast` |
 | MP-P4 | §3, PDF 70–71, Ch. 4 n. 6, PDF 378, with Logic of Liberty, pp. 162–163 | Goodhart’s example, qualified for Scotland by reference to T. B. Smith | Compare the action with the actor’s account. Carry the distinction from judicial precedent to a political doctrine without generalizing a local rule. `references/framework/inquiry.md#The deed which interprets its own rule` |
 
 ## Articulation
@@ -1226,13 +1261,16 @@ Reading scope — full.
 
 Reading scope — full.
 
+The older contribution asks how different purposes are combined in an institution. The new one returns to the two walkers for a reason to be glad of an uninformative exchange. It lets a greeting suffice. The deprivation of company is a comparison. No imprisonment is claimed by the speaker. At §7 the tribute to Dante and Beethoven survives his admissions in full force.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
 | MP-P7 | §§1–3, PDF 197–202 and nn. 1, 5–7, PDF 389 | Reports of Köhler and Piaget | Recognise the double wager on intelligibility. Make room for an answer by which the listener may correct both the expression and the understanding. `references/voice/stance.md#The confession in a finished sentence` |
 | MP-P7 | §3, PDF 200–201 | support | Add one class of passenger after an inventory of what a culture has managed to store. `references/voice/texture.md#A place on the ark` |
 | MP-P7 | §3, PDF 201–202 | support | Progress from involuntary amendment to deliberate dissent, then transpose passive and active. Include the statement itself in the result. `references/voice/architecture.md#A revolutionary’s first act of conformity` |
 | MP-P7 | §§4–6, PDF 202–208 | Stevenson’s pair on their walks, distinguished from scientific fellowship | Distinguish companionship, ritual and professional purpose. Identify all four coefficients in an institution, then ask which predominates. `references/framework/lenses.md#The walk on which no information is exchanged` |
-| MP-P7 | §7, PDF 208–214, with §6, PDF 207–208 | support | Declare a genuine second-hand estimate as such. Distinguish the organisation which it supports and the moral standing it cannot confer. `references/voice/stance.md#My verdict on Dante` |
+| MP-P7 | §4, PDF 202–203, between the walk and the small groups | support | Let the greeting itself accomplish an act of companionship. Preserve the severity of solitary confinement as the comparison, without attributing it to the speaker. `references/voice/stance.md#What a greeting imparts` |
+| MP-P7 | §7, PDF 208–214, with §6, PDF 207–208 | support | Name both limitations on appreciation without the slightest withdrawal of respect. Preserve the harsh verdict on supposed self-sufficiency and the freedom to change allegiance between schools. `references/voice/stance.md#My verdict on Dante` |
 | MP-advances | §7, PDF 208–212, n. 16, PDF 390, with §15, PDF 230 | support | Trace where judgments overlap, the strength of cross-checks and the independent grounds for accepting these judges. Preserve the challenge of co-option. `references/framework/decisions.md#The authority of a chain of rogues` |
 | MP-P7 | §§8–10, PDF 215–218, nn. 22–25, PDF 390 | A challenge to the necessity of voluntary support, then a challenge to its adequacy | Permit coercion to maintain itself on suppositions. Reintroduce legitimacy with a cost for the ruler. Keep the remaining obstacle to the control of power by morality. `references/framework/mechanisms.md#The man who obeys because I do` |
 | MP-inversion | §§11–12, PDF 219–225 and nn. 26–31, PDF 390–391 | The current ideology specified in note 27, with Berlin, Arendt and earlier self-reference | Distinguish a concealed condemnation from a concealed programme. Test each with the objection to which its partner answers. Preserve the change from expediency to an obligation to be ruthless. `references/framework/mechanisms.md#The two directions of an unmasking` |
@@ -1265,6 +1303,8 @@ Reading scope — full.
 
 Reading scope — full.
 
+H. B. Baker conducted the prolonged drying. J. R. Baker took part in a different public argument about scientific freedom. The writer still finds the change in his own interest worth reporting when he cannot offer a disproof. The section on assertion admits how near the means of protecting his convictions come to those of a superstition.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
 | MP-P9 | §§1–3, PDF 254–259 | support | Separate a denial, a judgment on proof and a judgment of credibility. Identify the facts or practices on which each purported suspension relies. `references/framework/lenses.md#The second half of a doubt` |
@@ -1273,7 +1313,7 @@ Reading scope — full.
 | MP-P9 | §6, PDF 261–263, with §3 and n. 7, PDF 393 | support | Separate a matter excluded from consideration from a matter requiring disposition in the absence of conclusive evidence. Identify the kind of responsibility served by each. `references/framework/inquiry.md#Two matters in the same trial` |
 | MP-P9 | §7, PDF 263–269 and nn. 14–17, PDF 393 | A limited affinity with Tillich | Reconsider the opening distinction in light of the dependence of a faith on factual clues. Allow a genuine loss, a gain and a remaining question. `references/framework/lenses.md#A prayer, a doctrine and an occurrence` |
 | MP-P9 | §§8–10, PDF 269–276 and nn. 19–28, PDF 393–394 | Evans-Pritchard’s account of the Azande, followed by contemporary comparisons | Track the circular support of familiar meanings, the supply of auxiliary explanations and the prevention of a rival idea from taking shape. Require the symmetry to reach the speaker. `references/framework/mechanisms.md#Three ways of having an answer ready` |
-| MP-P9 | §10, PDF 274–276 and nn. 29–36, PDF 394 | support | Take one’s own former surprise seriously. Contrast a productive admission of trouble with a disappearance from interest short of disproof. `references/voice/stance.md#My own astonishment at an anomaly` |
+| MP-P9 | §10, PDF 274–276 and nn. 29–36, PDF 394 | support | Name the unexplained electrolyte deviations without weakening the remembered shock of a proposed refutation. The period H. B. Baker allowed for drying at first protected the result. A changed outlook ended interest. Coherence accounts for stability. `references/voice/stance.md#My own astonishment at an anomaly` |
 | MP-P9 | §11, PDF 276–279 and n. 38, PDF 394 | A reply to Russell | Permit the abandonment of whole systems. Continue the imagined purification through perception and ask which doubts the advocate actually recommends. `references/voice/architecture.md#The dinner jacket at noon` |
 
 ## Commitment
@@ -1344,9 +1384,11 @@ Peter Smith 1983 reprint, ISBN 0-8446-5999-1, copyright 1966. Acknowledgments, i
 
 Reading scope — full.
 
+Keep the three years spent recovering an answer he had already given. What the author needs less is one argument for the indispensability of commitment. At the moment of making a discovery, the discoverer is if anything more deeply committed.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
-| MP-T0 | Introduction, pp. ix–xi, compared with Lecture III, pp. 75–80 and 87 | revision — Less reliance on one argument for commitment | Specify what taking stock cost and exactly which explanation can now do more. Preserve the unchosen grounds of the choice. `references/voice/stance.md#Hope and fear at the next bend` |
+| MP-T0 | Introduction, pp. ix–xi, compared with Lecture III, pp. 75–80 and 87 | revision — Less reliance on one argument for commitment | Recover the further embarrassment that the hard-won reply to Plato was in the earlier lectures. Say which demand on commitment has diminished and which consequence of originality has grown. `references/voice/stance.md#Hope and fear at the next bend` |
 
 ## Tacit Knowing
 
@@ -1387,7 +1429,7 @@ Reading scope — full.
 | MP-inversion | pp. 55–63 and 80–82 | support | Begin by conceding a successful rebellion. Let two motives prosper together before asking when they became mutually destructive. Save a reform by an unexpected ally. `references/voice/architecture.md#Paine needs his opponent` |
 | MP-career | pp. 63–74 and 82–84, especially p. 73 and its note, and nn. 8–9, p. 98 | support | Distinguish the direction of work from control of standards. Challenge the continuity of judgments at a boundary between fields and specify what is extrapolated. `references/framework/inquiry.md#One more test for a society of explorers` |
 | MP-T3 | pp. 75–81 and n. 10, pp. 98–99 | Reply to Popper | Turn the retrospective view round. Attach an ordinary cost to the freedom claimed, then measure the surrounding area of trust. `references/voice/texture.md#The geography of a calling` |
-| MP-privilege | pp. 82–87 and 90–92 | support | Commit to the scope of a reform and the means on which it depends. Let the strongest remaining objection speak after the apparent close. `references/framework/decisions.md#Where are all these explorers going?` |
+| MP-privilege | pp. 82–87 and 90–92 | support | Allow the great affirmative picture to stand before the complaint of a futile accumulation. Carry the conditional claim for truth and the unanswered religious possibility to the last lines. `references/framework/decisions.md#Where are all these explorers going?` |
 
 ## Prosch’s preface and the Bibliographical Note
 
@@ -1506,9 +1548,11 @@ Polanyi and Prosch, *Meaning*, Ch. 10, PDF 125–134, with corresponding endnote
 
 Reading scope — full.
 
+The analogy with the theatre turns back on itself. In a play a killing would ruin the performance. In a prayer the trust which appears impossible can be exercised in the act. This remains a claim of both authors. In the following chapter, PDF 149–150, their refusal of a trial on approval leads into the conditions under which people could listen at all.
+
 | Entry | Passage | Attribution | Decision and exact destination |
 | --- | --- | --- | --- |
-| MP-M10 | PDF 125–131 | With Harry Prosch, on Communion and prayer | Take the same act through alimentary, social, ceremonial and religious meanings. Reverse the analogy of stage action at the decisive point. `references/framework/mechanisms.md#What is actually being done here?` |
+| MP-M10 | PDF 125–131 | With Harry Prosch, on Communion and prayer | Pass from meal to Communion, then reverse the stage analogy. Intercession might appear to deny trust. Its very performance can be an act of trust, as the enacted murder cannot be a killing. `references/framework/mechanisms.md#What is actually being done here?` |
 | MP-M10 | PDF 131–134 and n. 3 | With Harry Prosch on a difficulty raised through William James | Separate a logically conceivable event from a credible import. Identify what would bar the entire practice even if details of a story could be treated imaginatively. `references/framework/lenses.md#What must seem possible?` |
 
 ## Meaning — Order
@@ -1521,7 +1565,7 @@ Reading scope — full.
 | --- | --- | --- | --- |
 | MP-boundary | PDF 135–142 | With Harry Prosch, on the builder and the old tool | Locate the unaccounted operator in an analogy, then separate the present absence of an explanation from the claim that one principle could never suffice. `references/framework/inquiry.md#What is the builder doing in this comparison?` |
 | MP-emergence | PDF 144–150, especially PDF 146–147 | With Harry Prosch, developing an analogy also qualified in The Tacit Dimension III | Disentangle what invites, what releases and what selects. Preserve the limits of an analogy between physical stability, conjectured emergence and creative work. `references/framework/mechanisms.md#A tendency, a release and a responsible effort` |
-| MP-M11 | PDF 149–150, nn. 7–9 | With Harry Prosch on Santayana, James and Augustine | Stop where removing an intellectual obstacle ends. Identify the practice a general assent leaves unspecified and the sacrifice a test by advantage leaves out. `references/framework/decisions.md#Could I try a religion on approval?` |
+| MP-M11 | PDF 149–150, nn. 7–9 | With Harry Prosch on Santayana, James and Augustine | Mark James as the joint authors read him, distinguish a gift withheld from an experiment in personal benefit, and continue from the religious reservation into the two chapters on society. `references/framework/decisions.md#Could I try a religion on approval?` |
 | MP-emergence | PDF 137–148, nn. 3–6 | Polanyi and Prosch | Set aside. The account itself distinguishes the present lack of an explanation, a claim of principle about explanation and a directional extrapolation. The numerical illustration on PDF 138 is arithmetically inconsistent. The molecular and evolutionary claims are historical conjectures. Neither the analogy nor the numerical comparison can serve as current experimental evidence. No scientific instruction is inferred. |
 
 ## Mutual Authority

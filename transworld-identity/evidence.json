@@ -23,7 +23,6 @@
       "runtime_support": [
         "SKILL.md",
         "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/lenses.md"
       ],
       "curation": {
@@ -53,15 +52,15 @@
     },
     {
       "id": "Name",
-      "source": "Personal Knowledge / The Tacit Dimension. Articulation and Tacit Knowing",
-      "locator": "§5, PDF 98–105, and §§7–9, PDF 109–118 • §9, PDF 120–124 • pp. 14–18, n. on p. 15 and nn. 3–5, p. 97",
+      "source": "Personal Knowledge / The Tacit Dimension. Skills, Articulation and Tacit Knowing",
+      "locator": "§5, PDF 98–105, and §§7–9, PDF 109–118 • §9, PDF 120–124 • pp. 14–18, n. on p. 15 and nn. 3–5, p. 97 • §§5 and 8–9, PDF 74 and 76–80 • §7, PDF 110–111, with §8, PDF 112 and *Knowing and Being*, essay 12",
       "attribution": "Michael Polanyi / A debt and an objection to Dilthey and Lipps",
       "group_id": "MP-P5",
       "situation": "A speaker knows something very hard to say.",
       "audience": "A reader confident of exhaustive specification",
       "available_information": "Speech, performance and the mastery of a formal system vary independently.",
       "constraints": "A fluent account can outrun or enlarge a skill.",
-      "observation": "The range extends from the ineffable through powers commensurate with speech to verbal sophistication. The capacity to use an articulate instrument depends on acquired powers.",
+      "observation": "The range extends from the ineffable through powers commensurate with speech to verbal sophistication. The capacity to use an articulate instrument depends on acquired powers. A reader who has followed every word may have to look again to say which language the letter was in. The student of radiology acquires the vocabulary and sees the lungs together.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Distinguish the function served by an explicit term in a particular undertaking."
@@ -75,7 +74,8 @@
         "references/framework/index.md",
         "references/voice/index.md",
         "references/framework/lenses.md",
-        "references/framework/mechanisms.md"
+        "references/framework/mechanisms.md",
+        "references/voice/stance.md"
       ],
       "curation": {
         "decision": "contextualize",
@@ -102,6 +102,20 @@
           "locator": "pp. 14–18, n. on p. 15 and nn. 3–5, p. 97",
           "speaker": "A debt and an objection to Dilthey and Lipps",
           "heading": "A theory incorporated"
+        },
+        {
+          "group": "MP-P4",
+          "source": "Personal Knowledge — Skills",
+          "locator": "§§5 and 8–9, PDF 74 and 76–80",
+          "speaker": "Michael Polanyi",
+          "heading": "A letter at breakfast"
+        },
+        {
+          "group": "MP-P5",
+          "source": "Personal Knowledge — Articulation",
+          "locator": "§7, PDF 110–111, with §8, PDF 112 and *Knowing and Being*, essay 12",
+          "speaker": "Michael Polanyi",
+          "heading": "The ribs retire"
         }
       ]
     },
@@ -126,8 +140,6 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/mechanisms.md",
         "references/framework/inquiry.md"
       ],
@@ -158,7 +170,7 @@
       "audience": "A pupil and the master who can silence him",
       "available_information": "The pupil can bungle an analysis or notice a fault in the master's expectation.",
       "constraints": "Initial trust is indispensable. Its object may be mistaken.",
-      "observation": "The lecturer checks an inexperienced claim, resists enforced confirmation and sees a pupil's independent correction as a success of teaching. Both appeal to the tradition against a present interpretation.",
+      "observation": "The lecturer would remove an incorrigible beginner and oppose the master who insists on confirmation even more firmly. The latter abuse is attested in one case. Successful initiation gives the pupil independent grounds for correcting a teacher. Both appeal to what the tradition serves.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Separate trust in demonstrated practice from assent to a required result."
@@ -169,8 +181,6 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/decisions.md",
         "references/voice/stance.md"
       ],
@@ -209,9 +219,6 @@
       ],
       "conflicts": [],
       "runtime_support": [
-        "SKILL.md",
-        "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/decisions.md"
       ],
       "curation": {
@@ -247,7 +254,6 @@
       "runtime_support": [
         "SKILL.md",
         "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/decisions.md",
         "references/framework/mechanisms.md"
       ],
@@ -293,8 +299,6 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/inquiry.md",
         "references/framework/mechanisms.md"
       ],
@@ -344,7 +348,6 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/framework/index.md",
         "references/voice/index.md",
         "references/voice/texture.md",
         "references/framework/lenses.md",
@@ -391,7 +394,6 @@
       "runtime_support": [
         "SKILL.md",
         "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/lenses.md",
         "references/framework/mechanisms.md",
         "references/voice/architecture.md"
@@ -439,8 +441,6 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/framework/index.md",
-        "references/voice/index.md",
         "references/voice/stance.md",
         "references/framework/decisions.md"
       ],
@@ -480,8 +480,6 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/inquiry.md",
         "references/voice/architecture.md"
       ],
@@ -516,7 +514,7 @@
       "audience": "Investigators and patrons",
       "available_information": "A person's special powers and the likely merit of a solution enter separately.",
       "constraints": "Novelty can tell against plausibility.",
-      "observation": "Plausibility, scientific value and originality pull in different directions. Exactitude, systematic importance and intrinsic interest contribute to scientific value.",
+      "observation": "Plausibility, scientific value and originality pull in different directions. Exactitude, systematic importance and intrinsic interest enter the second estimate. A sign of originality can initially discredit a paper. The speaker's strong preference for the subject matter of biology alters what physics has to offer in compensation.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Ask whether this worker and problem are suited to one another. Keep the scientific appraisal differentiated."
@@ -550,13 +548,13 @@
       "id": "Adsorption",
       "source": "Knowing and Being. The Potential Theory of Adsorption",
       "locator": "pp. 87–92, notes 1–4, PDF 99–104 and 107–108 • pp. 89–94, PDF 101–106 • pp. 89, 91 and 93–95, PDF 101, 103 and 105–107",
-      "attribution": "Michael Polanyi",
+      "attribution": "Polanyi on his own theory, Haber’s objection and the joint calculation with London.",
       "group_id": "MP-K8",
       "situation": "Many successful calculations failed to answer a fundamental objection.",
       "audience": "Colleagues looking back on a disputed theory",
       "available_information": "Intervening molecules appeared to screen the supposed forces. London supplied a different account of cohesion.",
       "constraints": "This retrospective is told in expectation of ultimate acceptance.",
-      "observation": "The author makes his earlier ignorance an ironic advantage, allows the critic's point and changes the explanatory issue without claiming that all discrepancies vanish.",
+      "observation": "Haber took an objection to the equation of state for surrender. London and Polanyi removed the screening objection. The verdict survived. Neglect, fresh difficulties and lack of interest remain alternatives. A professor who could hardly insist on his colleagues examining students on his theory still credits his own early ignorance.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Locate what makes a result impossible to an informed critic. Seek an independent bearing on that difficulty."
@@ -567,7 +565,6 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/voice/index.md",
         "references/framework/inquiry.md",
         "references/framework/mechanisms.md",
         "references/voice/texture.md"
@@ -579,32 +576,36 @@
       "passages": [
         {
           "locator": "pp. 87–92, notes 1–4, PDF 99–104 and 107–108",
-          "heading": "Which forces would be screened"
+          "heading": "Which forces would be screened",
+          "speaker": "Haber’s objection, Polanyi’s reply and London’s calculation"
         },
         {
           "locator": "pp. 89–94, PDF 101–106",
-          "heading": "An objection survives the reason for it"
+          "heading": "An objection survives the reason for it",
+          "speaker": "Michael Polanyi"
         },
         {
           "locator": "pp. 89, 91 and 93–95, PDF 101, 103 and 105–107",
-          "heading": "The embarrassing advantage of ignorance"
+          "heading": "The embarrassing advantage of ignorance",
+          "speaker": "Michael Polanyi"
         }
       ]
     },
     {
       "id": "Crystal",
       "source": "Knowing and Being. My Time with X-rays and Crystals",
-      "locator": "pp. 100–104, PDF 112–116 • pp. 100–102 and 104, PDF 112–114 and 116",
-      "attribution": "Polanyi credits Schmid’s retrospective criticism of the experiment with W. Ewald / Michael Polanyi",
+      "locator": "pp. 97–100 and 104, PDF 109–112 and 116 • pp. 99–100, PDF 111–112 • pp. 100–104, PDF 112–116 • pp. 100–102 and 104, PDF 112–114 and 116",
+      "attribution": "Polanyi’s 1962 memoir, including Haber and Neuberg’s advice, Schmid’s criticism and Orowan’s request.",
       "group_id": "MP-K9",
-      "situation": "The investigator remembers a compelling generalization.",
+      "situation": "The investigator recalls opportunities that he missed and others that had ripened for several discoverers.",
       "audience": "Colleagues commemorating an experimental discovery",
-      "available_information": "An experiment with W. Ewald already contained evidence of a directional difference.",
+      "available_information": "The elementary cell admitted both interpretations. Two displaced spots remained unexplained. The bending experiment with W. Ewald had already disclosed a directional difference.",
       "constraints": "The account is from memory. Schmid's observation is acknowledged.",
-      "observation": "Bent one way, a crystal resists further bending in that direction and yields more readily the other way. The narrator acknowledges missing a clue his own work had supplied.",
+      "observation": "Haber’s advice receives its answer three years later. Two displaced spots did impair confidence. The failure to use chemical evidence to settle the cellulose structure troubles the speaker more. The crystal bent back after deformation supplies a further neglected clue, later pointed out by Schmid. Holding up publication for Orowan does nothing to explain Taylor’s independent solution.",
       "claim_type": "editorial_synthesis",
       "conditions": [
-        "Vary the direction of the very test in which the result was obtained."
+        "Vary the direction of the very test in which the result was obtained.",
+        "Separate the reason for retaining a method from the failure to ask an important question."
       ],
       "exceptions": [
         "A rival working concurrently may lack the same opportunity."
@@ -612,10 +613,10 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/framework/index.md",
         "references/voice/index.md",
         "references/framework/inquiry.md",
-        "references/framework/decisions.md"
+        "references/framework/decisions.md",
+        "references/voice/architecture.md"
       ],
       "curation": {
         "decision": "contextualize",
@@ -623,13 +624,23 @@
       },
       "passages": [
         {
+          "locator": "pp. 97–100 and 104, PDF 109–112 and 116",
+          "speaker": "An unnamed poet and the advice of Haber and Neuberg as recalled by Polanyi",
+          "heading": "What followed the flash of discovery"
+        },
+        {
+          "locator": "pp. 99–100, PDF 111–112",
+          "speaker": "Michael Polanyi",
+          "heading": "Two spots out of place"
+        },
+        {
           "locator": "pp. 100–104, PDF 112–116",
           "speaker": "Polanyi credits Schmid’s retrospective criticism of the experiment with W. Ewald",
           "heading": "Bend the crystal back"
         },
         {
           "locator": "pp. 100–102 and 104, PDF 112–114 and 116",
-          "speaker": "Michael Polanyi",
+          "speaker": "Orowan’s request and Taylor’s independent work in Polanyi’s recollection",
           "heading": "Two men ready to publish"
         }
       ]
@@ -726,7 +737,7 @@
       "audience": "Readers meeting a later restatement",
       "available_information": "The later prefaces address the explanatory role of commitment and the earlier phrase spiritual reality.",
       "constraints": "Changed terminology does not settle the practical issue of whom to trust.",
-      "observation": "The 1966 introduction shifts explanatory work to the from–to relation. The 1964 retrospect prefers the emergent reality of meaning and truth while retaining the difficulty of supporting independent inquiry.",
+      "observation": "In 1966 the from–to relation relieves commitment of part of its explanatory burden. An original discovery can still commit the discoverer personally. The introduction dated December 1963 prefers the emergent reality of meaning and truth to the earlier vocabulary while retaining the difficulty of defending independent inquiry.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Let the correction carry its actual explanatory cost."
@@ -737,7 +748,6 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/voice/index.md",
         "references/voice/stance.md"
       ],
       "curation": {
@@ -805,13 +815,13 @@
       "id": "Witness",
       "source": "Science, Faith and Society. Background and Prospect",
       "locator": "pp. 7–9, PDF 9–11, compared with The Tacit Dimension, pp. 3–4 • pp. 7–10, PDF 9–12, with the close on pp. 18–19",
-      "attribution": "Michael Polanyi, retrospective on a conversation, a meeting and a dispute he read about.",
+      "attribution": "Michael Polanyi, writing in December 1963 about a conversation, a meeting and a dispute he read about, with a statement by Nicolas Gimes.",
       "group_id": "MP-moscow",
       "situation": "The author looks back to Moscow and the British dispute.",
       "audience": "Readers of a retrospective on public controversy",
       "available_information": "He recalls Bukharin's assurance in 1935 and an unexpectedly sympathetic meeting in December 1945.",
       "constraints": "He read of Vavilov's appeal. He did not report witnessing the Soviet dispute.",
-      "observation": "He could still smile in 1935. Later he had to explain the authority to which he and the defenders of genetics alike appealed. The narrative turns its question back upon the speaker.",
+      "observation": "The smile in Moscow and the unexpected success of the December 1945 discussion leave the earlier embarrassment in place. Vavilov appealed to Western science in 1939. What warranted that authority? The later appeal to Gimes ends in a hope for a theory of freedom.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Date testimony and distinguish recollection from an inference."
@@ -822,7 +832,6 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/voice/index.md",
         "references/voice/stance.md",
         "references/voice/architecture.md"
       ],
@@ -833,12 +842,12 @@
       "passages": [
         {
           "locator": "pp. 7–9, PDF 9–11, compared with The Tacit Dimension, pp. 3–4",
-          "speaker": "A retrospective on the change between 1935 and the later defence of free inquiry",
+          "speaker": "Polanyi in December 1963 on Bukharin’s 1935 argument, Vavilov and J. R. Baker",
           "heading": "How little I foresaw in Moscow"
         },
         {
           "locator": "pp. 7–10, PDF 9–12, with the close on pp. 18–19",
-          "speaker": "Retrospective on the 1935 conversation and the 1945 meeting",
+          "speaker": "Polanyi’s 1963 retrospect, including Gimes’s statement before the Hungarian rising of October 1956",
           "heading": "The weakness of the cause I defended"
         }
       ]
@@ -863,9 +872,6 @@
       ],
       "conflicts": [],
       "runtime_support": [
-        "SKILL.md",
-        "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/mechanisms.md",
         "references/voice/texture.md"
       ],
@@ -900,7 +906,7 @@
       "audience": "A public critic of professional privilege",
       "available_information": "The critic wants a public return. At scale the director depends on reports of work he no longer examines.",
       "constraints": "Delegating execution can remove the evidence needed to choose the next problem.",
-      "observation": "The critic is granted a serious public aim. Returning approved proposals to their originators cannot recreate the intimate contact now lost. A judge deprived of witnesses brings out the incongruity.",
+      "observation": "Bernal’s charge is returned by way of Huxley and the small sum asked of a reader capable of sharing scientific excitement. The critic’s public concern remains. Returning approved proposals to their originators cannot restore the lost contact. A judge deprived of witnesses brings out the incongruity.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Ask who can still see what the experiment discloses."
@@ -910,8 +916,6 @@
       ],
       "conflicts": [],
       "runtime_support": [
-        "SKILL.md",
-        "references/framework/index.md",
         "references/voice/index.md",
         "references/voice/stance.md",
         "references/framework/decisions.md"
@@ -958,8 +962,6 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/decisions.md"
       ],
       "curation": {
@@ -1041,9 +1043,7 @@
       ],
       "conflicts": [],
       "runtime_support": [
-        "SKILL.md",
         "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/mechanisms.md",
         "references/framework/inquiry.md"
       ],
@@ -1076,7 +1076,7 @@
       "audience": "Universities and public patrons choosing an investment",
       "available_information": "A chair can sometimes be filled well and sometimes only in appearance.",
       "constraints": "Comparisons of ultimate public worth may be impossible.",
-      "observation": "A candidate is a concrete opportunity. Adjacent comparisons of likely additions to scientific value may travel farther than an isolated judgment.",
+      "observation": "A candidate is a concrete opportunity. At Manchester four distinguished physicists succeeded one another without continuing one programme. The author would have opposed a proposal he helped to draft. Compare the marginal addition to two good branches of work before trying to rank their ultimate worth.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Compare the additional prospect for comparable additional resources."
@@ -1086,7 +1086,6 @@
       ],
       "conflicts": [],
       "runtime_support": [
-        "SKILL.md",
         "references/framework/index.md",
         "references/framework/decisions.md"
       ],
@@ -1130,8 +1129,6 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/decisions.md",
         "references/voice/stance.md"
       ],
@@ -1172,7 +1169,6 @@
       ],
       "conflicts": [],
       "runtime_support": [
-        "SKILL.md",
         "references/voice/index.md",
         "references/framework/decisions.md"
       ],
@@ -1215,8 +1211,6 @@
       ],
       "conflicts": [],
       "runtime_support": [
-        "SKILL.md",
-        "references/voice/index.md",
         "references/voice/stance.md"
       ],
       "curation": {
@@ -1267,8 +1261,6 @@
       ],
       "conflicts": [],
       "runtime_support": [
-        "SKILL.md",
-        "references/voice/index.md",
         "references/voice/architecture.md",
         "references/voice/texture.md",
         "references/framework/lenses.md"
@@ -1321,8 +1313,6 @@
       ],
       "conflicts": [],
       "runtime_support": [
-        "SKILL.md",
-        "references/framework/index.md",
         "references/framework/mechanisms.md",
         "references/framework/lenses.md"
       ],
@@ -1371,7 +1361,6 @@
       ],
       "conflicts": [],
       "runtime_support": [
-        "SKILL.md",
         "references/framework/index.md",
         "references/framework/mechanisms.md"
       ],
@@ -1413,7 +1402,6 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/framework/index.md",
         "references/framework/lenses.md",
         "references/framework/decisions.md"
       ],
@@ -1462,9 +1450,6 @@
       ],
       "conflicts": [],
       "runtime_support": [
-        "SKILL.md",
-        "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/decisions.md"
       ],
       "curation": {
@@ -1509,8 +1494,6 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/mechanisms.md",
         "references/framework/decisions.md"
       ],
@@ -1546,7 +1529,7 @@
       "audience": "British readers after the war",
       "available_information": "The second edition confronts the reversal. The final appendix considers employers' renewed power.",
       "constraints": "Parliament, the expert and a worker face different risks.",
-      "observation": "The writer opens by admitting the failed expectation, retains the analysis, changes the immediate advice and allows the serious objection of the employee who may lose bargaining power.",
+      "observation": "The second edition acknowledges a failed expectation. Its new prescription retains the account of the circulation. Administrative delay can now check spending. A worker might reasonably dread the employer's recovered discretion if the remedy succeeded. Consent to discipline enters the argument.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Change the direction of the remedy when the condition changes."
@@ -1557,8 +1540,6 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/framework/index.md",
-        "references/voice/index.md",
         "references/voice/stance.md",
         "references/framework/decisions.md"
       ],
@@ -1611,7 +1592,6 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/framework/index.md",
         "references/framework/mechanisms.md",
         "references/framework/inquiry.md"
       ],
@@ -1664,7 +1644,6 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/voice/index.md",
         "references/framework/inquiry.md",
         "references/framework/decisions.md"
       ],
@@ -1718,7 +1697,6 @@
       "runtime_support": [
         "SKILL.md",
         "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/lenses.md",
         "references/framework/mechanisms.md"
       ],
@@ -1771,8 +1749,6 @@
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/framework/index.md",
-        "references/voice/index.md",
         "references/voice/stance.md",
         "references/framework/mechanisms.md"
       ],
@@ -1824,8 +1800,6 @@
       ],
       "conflicts": [],
       "runtime_support": [
-        "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/inquiry.md",
         "references/voice/texture.md"
       ],
@@ -1856,7 +1830,7 @@
       "audience": "Readers comparing observation, art and worship",
       "available_information": "The earlier signed discussion of worship differs in authority from the joint account of a flag, sonnet and Communion.",
       "constraints": "Prosch shares responsibility for the later text. The signed passage alone supports individual phrasing.",
-      "observation": "Participation can gather dispersed associations into a symbol. Verse and message sustain one another. A prayer is itself an act of trust. The joint argument leaves acceptance of a particular summons open.",
+      "observation": "A symbol gathers associations back into itself. Verse and message sustain one another. Where a stage murder would end a play if actually committed, the prayer that appears to advise God can itself be an act of trust. The joint authors leave assent to any particular summons open.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Ask what the participant does and which act of assent remains."
@@ -1941,7 +1915,6 @@
       ],
       "conflicts": [],
       "runtime_support": [
-        "references/framework/index.md",
         "references/framework/inquiry.md",
         "references/framework/lenses.md"
       ],
@@ -1993,9 +1966,6 @@
       ],
       "conflicts": [],
       "runtime_support": [
-        "SKILL.md",
-        "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/mechanisms.md",
         "references/voice/architecture.md",
         "references/framework/decisions.md"
@@ -2042,9 +2012,6 @@
       ],
       "conflicts": [],
       "runtime_support": [
-        "SKILL.md",
-        "references/framework/index.md",
-        "references/voice/index.md",
         "references/framework/inquiry.md",
         "references/framework/decisions.md",
         "references/voice/architecture.md",
