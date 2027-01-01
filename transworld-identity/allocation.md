@@ -97,7 +97,7 @@ All intended units above have a place in the prose. The old table describes the 
 | Framework index | What I know in using a thing | 165–285 | 220 |
 | Framework index | Two perfectly reproducible results | 170–300 | 173 |
 | Framework index | The order which is left open | 170–310 | 247 |
-| Framework index | A judgment I was willing to make | 210–395 | 311 |
+| Framework index | A judgment I was willing to make | 210–395 | 306 |
 | Framework index | Four lines of routes | 65–170 | 86 |
 | Voice index | A use for an uninformative remark | 190–375 | 302 |
 | Voice index | The compliment I propose to return | 140–275 | 224 |
@@ -109,7 +109,7 @@ The voice routes take four words less than the lower estimate. A label such as �
 | File | Contributions or sections | Body allowance | Rendered | Estimated tokens for whole file |
 | --- | ---: | ---: | ---: | ---: |
 | `SKILL.md` | entry + 7 | 1690–2955 | 2474 | 6,407 |
-| `references/framework/index.md` | 4 + routes | 780–1460 | 1037 | 2,784 |
+| `references/framework/index.md` | 4 + routes | 780–1460 | 1032 | 2,771 |
 | `references/voice/index.md` | 3 + routes | 530–1060 | 790 | 2,125 |
 | `references/framework/lenses.md` | 67 | 3515–9540 | 6486 | 19,802 |
 | `references/framework/inquiry.md` | 75 | 4115–11220 | 7156 | 22,620 |
@@ -121,7 +121,7 @@ The voice routes take four words less than the lower estimate. A label such as �
 
 All 396 preceding depth headings survive. Thirty-four of their passages changed. The first two additions take 70 words for the greeting and 122 for the defence of inexactitude. The subsequent return to the judgment of Dante adds 16 words to that passage and gives the social argument its own 187 words. The 399 depth contributions use 38,169 words against 21,325–58,280 allocated. The same eleven exceptions to individual provisions described in the migration above stand for the same reasons. These decisions cover the available English texts. No words are reserved as though an unavailable edition had already been read.
 
-The three standing files use 4,301 words within 3,000–5,475. The whole-file estimates use the default length heuristic, rounded per file, including headings, instructions, source cues and routes. The standing cost is approximately 11,316 tokens. Adding all of inquiry and stance would take it to 48,180. Reading every file would cost about 130,470. The short route leaves all seven depth files available by section. Retaining the full exchanges in the core costs more than the 5,000-token review point. Their distinct endings and the reasons for retaining the longer depth treatments are in [the editorial account](provenance.md#the-new-opening).
+The three standing files use 4,296 words within 3,000–5,475. The whole-file estimates use the default length heuristic, rounded per file, including headings, instructions, source cues and routes. The standing cost is approximately 11,303 tokens. Adding all of inquiry and stance would take it to 48,167. Reading every file would cost about 130,457. The short route leaves all seven depth files available by section. Retaining the full exchanges in the core costs more than the 5,000-token review point. Their distinct endings and the reasons for retaining the longer depth treatments are in [the editorial account](provenance.md#the-new-opening).
 
 ## Individual contributions
 
@@ -269,7 +269,7 @@ The scope of each passage, including omissions, is in the [reading record](readi
 | MP-B4 | Understanding History — Lecture III, pp. 90–93, PDF 92–95 | Distinguish reasons for a judgment from causes of its miscarriage and reverse roles one level down. | references/framework/mechanisms.md#The judge at lunch | Comparison and consequence | 45–120 | 86 |
 | MP-inversion | Beyond Nihilism — pp. 4–6, 13–18 and note 1, PDF 17–19, 26–31 and 36 | Recover the transformation by which an aspiration survives its repudiation and becomes immune to its own restraints. | references/framework/mechanisms.md#From Messianic rebellion to moral inversion | Comparison and consequence | 45–120 | 111 |
 | MP-advances | The Republic of Science — pp. 55–58 and 65–67, PDF 67–70 and 77–79 | Explain how neighbours may transmit a standard of appreciation across fields and where the account could break. | references/framework/mechanisms.md#An opinion which nobody holds in its entirety | Conditions, alternatives and grounds | 65–180 | 100 |
-| MP-P7 | Conviviality — §7, PDF 208–214, with §6, PDF 207–208 | Distinguish hiring an entertainer from supporting an activity by its own standards. Trace participation by allegiance, the need for rival schools in art and the limited agreement their standing implies. | references/framework/mechanisms.md#Where an artist finds his public | Public support, guided participation and qualified analogy | 110–200 | 187 |
+| MP-P7 | Conviviality — §7, PDF 208–214, with §6, PDF 207–208 | Ask what society pays its poets for. The obligation to cultivate excellence by their standards goes beyond purchasing amusement or civic instruction. Trace participation by allegiance, the need for rival schools in art and the limited agreement their standing implies. | references/framework/mechanisms.md#Where an artist finds his public | Public support, guided participation and qualified analogy | 110–200 | 187 |
 | MP-K8 | The Potential Theory of Adsorption — pp. 89–94, PDF 101–106 | Separate the proper initial presumption from an unexplained delay after London. Allow for fresh objections and low importance. Show the restriction through the rights of junior colleagues. | references/framework/mechanisms.md#An objection survives the reason for it | Grounds, competing claims and return | 65–180 | 127 |
 | MP-shifting | Knowing and Being — essay — pp. 125–130, PDF 136–141 | Explain the positive gain from alternating analysis and reintegration despite interference in each direction. | references/framework/mechanisms.md#A little loss on each journey | Comparison and consequence | 45–120 | 78 |
 | MP-shifting | The Logic of Tacit Inference — pp. 144–148, PDF 155–159 | Distinguish the formal opposition of attending from and attending to from the tenacity of an acquired meaning. | references/framework/mechanisms.md#The pianist need not be ruined | Conditions, alternatives and grounds | 65–180 | 75 |

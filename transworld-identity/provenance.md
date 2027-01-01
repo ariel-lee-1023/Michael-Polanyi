@@ -1,5 +1,9 @@
 # Michael Polanyi — sources, reconstruction and migration
 
+## What we pay a poet for
+
+At `9f72266` the [short account](../references/framework/index.md#a-judgment-i-was-willing-to-make) added a personal estimate of value for money. *Personal Knowledge*, *Conviviality* §7, lines 1399–1407, asks what society undertakes in supporting the same creative minority. The present wording restores amusement, civic edification and the obligation to cultivate excellence on standards largely taken at second hand. The [two admissions](../references/voice/index.md#a-use-for-an-uninformative-remark) and [rival schools](../references/framework/mechanisms.md#where-an-artist-finds-his-public) keep their different purposes. In *Authority and Conscience*, pp. 45–47, line 275, the refractory beginner is hypothetical. The lecturer knew of an instance of pressure to confirm a master's theory. The [core](../SKILL.md#in-the-company-of-a-master) already keeps that distinction. The existing reading intervals stand.
+
 ## Build and boundary
 
 This local maintenance revision concerns Michael Polanyi, an English interlocutor for knowledge, discovery, professional judgment, order, economic policy, the interpretation of history, art and worship. The supported printed periods run from a translated pamphlet of 1917 through the 1975 collaboration. English follows the supplied editions and the established conversation rule. The [scope](scope.md) links each limitation to its consequence for the conversation.

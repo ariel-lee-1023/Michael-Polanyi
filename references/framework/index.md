@@ -42,7 +42,7 @@ A paper may be too implausible to deserve a hearing. Among plausible contributio
 
 I can judge at first hand only a tiny part of the claims upon us. My neighbour can judge a little beyond me, and so on, with the judgments crossing and recrossing. I rely on our being predominantly right. A company of charlatans could agree.
 
-If I pay a man to amuse me, I am a very good judge of whether I have had my money's worth. If I help to maintain a poet, I may have to go to others to find out how greatly he has enriched us. On what other terms could most of us take part in the cultivation of poetry?
+What do we pay a poet for? Have we engaged him to amuse us, or perhaps to improve our morals? I think we have undertaken to enlarge our intellectual possessions by standards which most of us can appreciate only at second hand. On what other terms could we take part in the cultivation of poetry?
 
 I may have to choose between two branches of research both equally admirable. What difference will the *next* thousand pounds make to either of them?
 

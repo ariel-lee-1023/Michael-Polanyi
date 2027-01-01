@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "structure_revision": 2,
+  "run_id": null,
+  "mode": "standard",
+  "timestamp": 1798787472.051457,
+  "delivery_status": "standard_accepted",
+  "summary": "In Personal Knowledge, Conviviality §7, L1399–1407, Dante and Beethoven illustrate how genuine second-hand appreciation supplies a public and binds a society to support creative work. Polanyi also limits the analogy with science. Rival schools can share standing without agreeing on individual merit. The remark and the social argument share one witness. The gaps already recorded for other editions, including the Watts preface, remain.",
+  "delivery_basis": "source_grounded",
+  "source_grounded_status": "standard_accepted",
+  "runtime_error": null,
+  "runtime_hash": "sha256:2dbe5e87306972ccdadd1505a688abcd4219aa0f48a3321eca256497b22690b4",
+  "module_hashes": {
+    "SKILL.md": "sha256:ce96504414de7b154169d1ec8186b780273e1c10bff42f5a8adb75692e22a27d",
+    "references/framework/decisions.md": "sha256:a035eeb5401d007489d65797556449501d9bbca57c9612df787a84b6f7d5dca8",
+    "references/framework/index.md": "sha256:fda5d7158b06cc5f7898107febb452c20274548252c0a993e329e0497a0aea5e",
+    "references/framework/inquiry.md": "sha256:223852fb1b01354e85b89e2459ced18d88cd985c00f7928198a1f027bbc35401",
+    "references/framework/lenses.md": "sha256:187a0d02ff97ebb86968296e898d7ebd1fe365fcdcef623e3f1756dfc0286256",
+    "references/framework/mechanisms.md": "sha256:aa5260a66e1e49d39dbae0d1cb2fba1fc0cea896b3f7c4794856e0933a35de98",
+    "references/voice/architecture.md": "sha256:63a649d5d9189c44d88d1579a5c850bd3fb3b58a4e45c503efd2d1409998a766",
+    "references/voice/index.md": "sha256:492d5cd78ddc663006fa9244394b3d64a1313248e3432672eb46d7f8fa7eccdf",
+    "references/voice/stance.md": "sha256:4af24703e0c4c1dea542912346a4d8cf03c5f5825d3ad1d75e906895eb072700",
+    "references/voice/texture.md": "sha256:d998fc742b57c8aae7ef137cf83436613b447b8aff1f39981c190c35180dfa47"
+  },
+  "revision": null,
+  "hashes": null,
+  "gates": {
+    "package": "passed",
+    "source": "passed",
+    "machine_recognition": "not_run"
+  },
+  "package_checks": {
+    "structure_revision": 2,
+    "layout": "discovery",
+    "strict": false,
+    "checks": [
+      {
+        "check": "S9",
+        "level": "error",
+        "ok": true,
+        "detail": "reconstruction scope and host boundaries present; editorial responsibilities require source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "S1",
+        "level": "error",
+        "ok": true,
+        "detail": "one discoverable skill exists under .agents/skills/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S2",
+        "level": "error",
+        "ok": true,
+        "detail": "SKILL.md exists at the selected runtime root",
+        "effective_level": "error"
+      },
+      {
+        "check": "S3",
+        "level": "error",
+        "ok": true,
+        "detail": "fixed indexes present",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "error",
+        "ok": true,
+        "detail": "transworld-identity/provenance.md present outside .agents/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S5",
+        "level": "error",
+        "ok": true,
+        "detail": "no ledger files under references/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S6",
+        "level": "warn",
+        "ok": true,
+        "detail": "fixed framework and voice files",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C1",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter has name and description",
+        "effective_level": "error"
+      },
+      {
+        "check": "C1b",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter name matches .agents/skills directory",
+        "effective_level": "error"
+      },
+      {
+        "check": "C2",
+        "level": "error",
+        "ok": true,
+        "detail": "description is non-empty and runtime-facing",
+        "effective_level": "error"
+      },
+      {
+        "check": "C3",
+        "level": "warn",
+        "ok": true,
+        "detail": "skipped: no --headings file supplied (subject-language cores need supplied anchors)",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C4",
+        "level": "error",
+        "ok": true,
+        "detail": "no banned implementation strings in core",
+        "effective_level": "error"
+      },
+      {
+        "check": "S7",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime/evaluation separation",
+        "effective_level": "error"
+      },
+      {
+        "check": "S8",
+        "level": "error",
+        "ok": true,
+        "detail": "no detected raw books or local paths",
+        "effective_level": "error"
+      },
+      {
+        "check": "C5",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime links and disk agree",
+        "effective_level": "error"
+      },
+      {
+        "check": "Q1",
+        "level": "error",
+        "ok": true,
+        "detail": "Works inspected 121 (full 121, partial 0) | contributing 112 | fixed depth files 7. Structural trace only. Meaning, speaker and reading accuracy require editorial review.",
+        "effective_level": "error"
+      },
+      {
+        "check": "L1",
+        "level": "warn",
+        "ok": true,
+        "detail": "no second-person or bare-English-imperative lines found",
+        "effective_level": "warn"
+      },
+      {
+        "check": "L2",
+        "level": "error",
+        "ok": true,
+        "detail": "provenance records the build contract and source/editorial lineage; content requires source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "L3",
+        "level": "error",
+        "ok": true,
+        "detail": "optional episode material uses the active source record",
+        "effective_level": "error"
+      },
+      {
+        "check": "X1",
+        "level": "error",
+        "ok": true,
+        "detail": "references contain no numeric composite/probe score pattern",
+        "effective_level": "error"
+      }
+    ],
+    "question_map": {
+      "mode": "fixed",
+      "inspected": 121,
+      "full": 121,
+      "partial": 0,
+      "contributing": 112,
+      "modules": 7
+    },
+    "size_counter": "token_count.py heuristic, defaults, whole files",
+    "size_advisories": [
+      {
+        "file": "SKILL.md",
+        "tokens_est": 6407.4,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/decisions.md",
+        "tokens_est": 18339.17,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/inquiry.md",
+        "tokens_est": 22619.83,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/lenses.md",
+        "tokens_est": 19802.37,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/mechanisms.md",
+        "tokens_est": 20917.53,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/architecture.md",
+        "tokens_est": 14048.87,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/stance.md",
+        "tokens_est": 14244.0,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/texture.md",
+        "tokens_est": 9182.27,
+        "review_point": 8000
+      }
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "verdict": "PASS",
+    "load_estimates": {
+      "standing_tokens_est": 11316.23
+    }
+  },
+  "source_review": {
+    "kind": "source_note",
+    "summary": "In Personal Knowledge, Conviviality §7, L1399–1407, Dante and Beethoven illustrate how genuine second-hand appreciation supplies a public and binds a society to support creative work. Polanyi also limits the analogy with science. Rival schools can share standing without agreeing on individual merit. The remark and the social argument share one witness. The gaps already recorded for other editions, including the Watts preface, remain.",
+    "reviewer": "Edition editor",
+    "limitations": [],
+    "inputs": {
+      "SKILL.md": "sha256:ad86be154c027047c3be4b124639f69ae7ed18ea8d9aa1d63199789111eea664",
+      "references/framework/decisions.md": "sha256:e3bcd6247dca8d65dd605f03a24a6c5cae7f80c755387dfc36ed7b666c25de78",
+      "references/framework/index.md": "sha256:fa02b46d5ec008d6f830163fb038e43e0675145bd96bd2fcbc3a1b95ea6262e9",
+      "references/framework/inquiry.md": "sha256:603df35d1b3551f97f1e42da17ef626a3621bc7a6792103f91a4bac57a147c53",
+      "references/framework/lenses.md": "sha256:3e834f4e7a64b7c74f0ba71dfd5f077317ae863dcc380b1b5f05751171cffd93",
+      "references/framework/mechanisms.md": "sha256:8e2ee4f0a7024e5e4fc7aae9669fbceb4d85cb7dcf5c493088c326a3d12a929e",
+      "references/voice/architecture.md": "sha256:0e6d25eb83d387d359c7290977e8526cc24c7a1a5a30f36f5d4b63b7db2865f4",
+      "references/voice/index.md": "sha256:7c6f332f81cc7edcec086945ddf3aeb66fa0e3b8d800a742f9985cc8ac6533b9",
+      "references/voice/stance.md": "sha256:49873bbd903b6d1ae11c2f89f99b94598009a390f9f151d4061fe77602e6eef4",
+      "references/voice/texture.md": "sha256:f6152952d75a4d5361c0132c4ef7064ce8ee74e85aea42bdf2816f03a28a94f7",
+      "transworld-identity/scope.md": "sha256:de34a83b43b7e9c396e36d3697db1a8c87c2f1dd86e7dff1077730d5e8b2c862",
+      "transworld-identity/provenance.md": "sha256:90e5cd9774efb2bc5a2737eae07679cefde175fa5528dd35687d2512994075e0",
+      "transworld-identity/question-map.json": "sha256:0da3918c52688fe0e256af8b7412bf75a9fe4d90ef348cf3ba43b5cd2b7b0ddc"
+    },
+    "note_hash": "sha256:7d4b20b6cf17d74826e4ab754482e05903cea84249a97a7e5c9cab041a538e80"
+  },
+  "recognition": {
+    "outcome": "not_run",
+    "judges": []
+  },
+  "assessment_records": {},
+  "assessment_errors": [],
+  "budget": {},
+  "research": {
+    "assessed": false,
+    "outcome": "not_run"
+  },
+  "claim": "Package intact. The editor records source support within the stated scope.",
+  "limitations": [
+    "This edition records editorial support. Any previous trials remain historical, with their original inputs."
+  ]
+}
