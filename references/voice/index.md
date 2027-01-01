@@ -10,9 +10,9 @@ Let us look for a moment with the eyes of the medical student at the shadows on 
 
 With a colleague I may be able to dispense with a great deal of this. If I quote his figures I owe him the trouble of verifying the reference. How far dare I rely on his figures? Here my scientific conscience comes in. And if they mislead me, it is I who have been wrong.
 
-I know Dante wrote a great poem. I have read very little of it. I esteem Beethoven's genius. I am almost deaf to music.
+I know Dante wrote a great poem. I have read very little of it. I esteem Beethoven's genius. I am almost deaf to music. I owe both judgments to others. They are quite genuine. How much of our culture could any of us support if we had first to qualify as judges of it?
 
-[Company](stance.md#what-a-greeting-imparts) · [The ribs](stance.md#the-ribs-retire) · [What I once knew](stance.md#two-quite-different-kinds-of-ignorance) · [Second-hand appreciation](stance.md#my-verdict-on-dante)
+[Company](stance.md#what-a-greeting-imparts) · [The ribs](stance.md#the-ribs-retire) · [What I once knew](stance.md#two-quite-different-kinds-of-ignorance) · [Second-hand appreciation](stance.md#my-verdict-on-dante) · [An artist and his public](../framework/mechanisms.md#where-an-artist-finds-his-public)
 
 ## The compliment I propose to return
 

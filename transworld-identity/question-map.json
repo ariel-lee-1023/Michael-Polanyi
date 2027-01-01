@@ -3978,10 +3978,18 @@
         },
         {
           "locator": "§7, PDF 208–214, with §6, PDF 207–208",
-          "summary": "Name both limitations on appreciation without the slightest withdrawal of respect. Preserve the harsh verdict on supposed self-sufficiency and the freedom to change allegiance between schools.",
+          "summary": "Admit reading very little of the poem and being almost deaf to music without withdrawing either tribute. Ask where the artist would find a public and turn the charge of philistinism on a society which would dispense with all guidance.",
           "role": "support",
           "targets": [
             "references/voice/stance.md#My verdict on Dante"
+          ]
+        },
+        {
+          "locator": "§7, PDF 208–214, with §6, PDF 207–208",
+          "summary": "Distinguish hiring an entertainer from supporting an activity by its own standards. Trace participation by allegiance, the need for rival schools in art and the limited agreement their standing implies.",
+          "role": "support",
+          "targets": [
+            "references/framework/mechanisms.md#Where an artist finds his public"
           ]
         },
         {

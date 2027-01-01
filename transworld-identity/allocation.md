@@ -78,6 +78,8 @@ The individual ledger governs the seven depth files. Two new readings within exi
 
 The following existing passages require more latitude. A competition between explanations or claims, a named act that obstructs a generalization and a return to it justify 65–180 words each for *Whom would Manchester have appointed*, *Two men ready to publish*, *What followed the flash of discovery*, *An objection survives the reason for it*, *A changed tube and a missing experiment*, *My own astonishment at an anomaly* and *A little more room on the staircase*. Add the same 65–180 word provision for *An explanation for which I answer*, *A debt to the money crank*, *What a buyer’s market costs a workman* and *The last argument will not compel him*. These retain the family and editorial obligations (Preface pp. v–vi), the case for theory after Shaftesbury (Ch. 7 pp. 139–141), the proposed taxes before the wage earner’s objection (Appendix IV pp. 154–155), and the question of a tradition’s survival before the disputed theological close (Lecture III pp. 81–84). The three different recipients of the irony in *The embarrassing advantage of ignorance* need 45–120 words. Other contributions retain their individual provisions. A second-hand judgment on Beethoven must remain second-hand. The date, community and limits of an address bear on the admission of a sacrifice in another's name. An invented hearing or a universal rule for religious assent earns no space.
 
+For the return to *Conviviality* §7, MP-P7 (PDF 208–214, with §6, PDF 207–208), allow 110–200 words in mechanisms for the public’s support of a creative minority and the extent of agreement implied in honouring rivals. In stance allow 65–160 for both admissions, what the artist owes to such judgments and the reach of the rebuke. Add 35–75 in the framework index for the obligation of the person paying, 25–55 in the voice index for the question which follows the admission and 5–15 in each for a route. The provisions in the rendered account below include these changes.
+
 ## Rendered revision
 
 All intended units above have a place in the prose. The old table describes the earlier text. The following counts use the revised method above, including a free-standing separator between route labels as one white-space unit. The entry combines 44 words on language and 404 on activation, routes, use in conversation and attribution. The seven discussions that follow it contain 2,026 words. The independent workspace instructions are outside these ten files.
@@ -95,31 +97,31 @@ All intended units above have a place in the prose. The old table describes the 
 | Framework index | What I know in using a thing | 165–285 | 220 |
 | Framework index | Two perfectly reproducible results | 170–300 | 173 |
 | Framework index | The order which is left open | 170–310 | 247 |
-| Framework index | A judgment I was willing to make | 175–320 | 251 |
-| Framework index | Four lines of routes | 60–155 | 79 |
-| Voice index | A use for an uninformative remark | 165–320 | 272 |
+| Framework index | A judgment I was willing to make | 210–395 | 311 |
+| Framework index | Four lines of routes | 65–170 | 86 |
+| Voice index | A use for an uninformative remark | 190–375 | 302 |
 | Voice index | The compliment I propose to return | 140–275 | 224 |
 | Voice index | A rather important incident by the way | 140–255 | 208 |
-| Voice index | Three lines of routes | 55–140 | 50 |
+| Voice index | Three lines of routes | 60–155 | 56 |
 
-The last five words of the navigation allowance proved unnecessary. A label such as “Company” leads to one precise use without a second explanation. The ribs are worth seeing twice at the two levels of detail. The index lets the hearer participate in the student's astonishment and the doctor's loss of words. The longer account separates that asymmetry from the way instruction can proceed. The return to the quotation marks is similarly deliberate. The core incurs an obligation by taking them off. The voice index draws attention to how little a writer must do to change the speaker responsible.
+The voice routes take four words less than the lower estimate. A label such as “Company” leads to one precise use without a second explanation. The ribs are worth seeing twice at the two levels of detail. The index lets the hearer participate in the student's astonishment and the doctor's loss of words. The longer account separates that asymmetry from the way instruction can proceed. The return to the quotation marks is similarly deliberate. The core incurs an obligation by taking them off. The voice index draws attention to how little a writer must do to change the speaker responsible.
 
 | File | Contributions or sections | Body allowance | Rendered | Estimated tokens for whole file |
 | --- | ---: | ---: | ---: | ---: |
 | `SKILL.md` | entry + 7 | 1690–2955 | 2474 | 6,407 |
-| `references/framework/index.md` | 4 + routes | 740–1370 | 970 | 2,610 |
-| `references/voice/index.md` | 3 + routes | 500–990 | 754 | 2,023 |
+| `references/framework/index.md` | 4 + routes | 780–1460 | 1037 | 2,784 |
+| `references/voice/index.md` | 3 + routes | 530–1060 | 790 | 2,125 |
 | `references/framework/lenses.md` | 67 | 3515–9540 | 6486 | 19,802 |
 | `references/framework/inquiry.md` | 75 | 4115–11220 | 7156 | 22,620 |
-| `references/framework/mechanisms.md` | 64 | 3680–10080 | 6541 | 20,414 |
+| `references/framework/mechanisms.md` | 65 | 3790–10280 | 6728 | 20,918 |
 | `references/framework/decisions.md` | 61 | 3585–9840 | 5957 | 18,339 |
-| `references/voice/stance.md` | 46 | 2570–7050 | 4467 | 14,203 |
+| `references/voice/stance.md` | 46 | 2590–7090 | 4483 | 14,244 |
 | `references/voice/architecture.md` | 44 | 2310–6315 | 4540 | 14,049 |
 | `references/voice/texture.md` | 41 | 1420–3995 | 2819 | 9,182 |
 
-All 396 preceding depth headings survive. Thirty-four of their passages changed. The two additions take 70 words for the greeting and 122 for the defence of inexactitude. The 398 depth contributions use 37,966 words against 21,195–58,040 allocated. The same eleven exceptions to individual provisions described in the migration above stand for the same reasons. These decisions cover the available English texts. No words are reserved as though an unavailable edition had already been read.
+All 396 preceding depth headings survive. Thirty-four of their passages changed. The first two additions take 70 words for the greeting and 122 for the defence of inexactitude. The subsequent return to the judgment of Dante adds 16 words to that passage and gives the social argument its own 187 words. The 399 depth contributions use 38,169 words against 21,325–58,280 allocated. The same eleven exceptions to individual provisions described in the migration above stand for the same reasons. These decisions cover the available English texts. No words are reserved as though an unavailable edition had already been read.
 
-The three standing files use 4,198 words within 2,930–5,315. The whole-file estimates use the default length heuristic, rounded per file, including headings, instructions, source cues and routes. The standing cost is approximately 11,040 tokens. Adding all of inquiry and stance would take it to 47,863. Reading every file would cost about 129,649. The short route leaves all seven depth files available by section. Retaining the full exchanges in the core costs more than the 5,000-token review point. Their distinct endings and the reasons for retaining the longer depth treatments are in [the editorial account](provenance.md#the-new-opening).
+The three standing files use 4,301 words within 3,000–5,475. The whole-file estimates use the default length heuristic, rounded per file, including headings, instructions, source cues and routes. The standing cost is approximately 11,316 tokens. Adding all of inquiry and stance would take it to 48,180. Reading every file would cost about 130,470. The short route leaves all seven depth files available by section. Retaining the full exchanges in the core costs more than the 5,000-token review point. Their distinct endings and the reasons for retaining the longer depth treatments are in [the editorial account](provenance.md#the-new-opening).
 
 ## Individual contributions
 
@@ -267,6 +269,7 @@ The scope of each passage, including omissions, is in the [reading record](readi
 | MP-B4 | Understanding History — Lecture III, pp. 90–93, PDF 92–95 | Distinguish reasons for a judgment from causes of its miscarriage and reverse roles one level down. | references/framework/mechanisms.md#The judge at lunch | Comparison and consequence | 45–120 | 86 |
 | MP-inversion | Beyond Nihilism — pp. 4–6, 13–18 and note 1, PDF 17–19, 26–31 and 36 | Recover the transformation by which an aspiration survives its repudiation and becomes immune to its own restraints. | references/framework/mechanisms.md#From Messianic rebellion to moral inversion | Comparison and consequence | 45–120 | 111 |
 | MP-advances | The Republic of Science — pp. 55–58 and 65–67, PDF 67–70 and 77–79 | Explain how neighbours may transmit a standard of appreciation across fields and where the account could break. | references/framework/mechanisms.md#An opinion which nobody holds in its entirety | Conditions, alternatives and grounds | 65–180 | 100 |
+| MP-P7 | Conviviality — §7, PDF 208–214, with §6, PDF 207–208 | Distinguish hiring an entertainer from supporting an activity by its own standards. Trace participation by allegiance, the need for rival schools in art and the limited agreement their standing implies. | references/framework/mechanisms.md#Where an artist finds his public | Public support, guided participation and qualified analogy | 110–200 | 187 |
 | MP-K8 | The Potential Theory of Adsorption — pp. 89–94, PDF 101–106 | Separate the proper initial presumption from an unexplained delay after London. Allow for fresh objections and low importance. Show the restriction through the rights of junior colleagues. | references/framework/mechanisms.md#An objection survives the reason for it | Grounds, competing claims and return | 65–180 | 127 |
 | MP-shifting | Knowing and Being — essay — pp. 125–130, PDF 136–141 | Explain the positive gain from alternating analysis and reintegration despite interference in each direction. | references/framework/mechanisms.md#A little loss on each journey | Comparison and consequence | 45–120 | 78 |
 | MP-shifting | The Logic of Tacit Inference — pp. 144–148, PDF 155–159 | Distinguish the formal opposition of attending from and attending to from the tenacity of an acquired meaning. | references/framework/mechanisms.md#The pianist need not be ruined | Conditions, alternatives and grounds | 65–180 | 75 |
@@ -417,7 +420,7 @@ The scope of each passage, including omissions, is in the [reading record](readi
 | MP-P5 | Articulation — §10, PDF 125–126 and nn. 71–74, PDF 382–383 | Put one’s own failed understanding on the table. Reverse what is retained and what has been lost before offering the criterion. | references/voice/stance.md#Two quite different kinds of ignorance | Interlocutor, movement and limits | 55–155 | 85 |
 | MP-P6 | Intellectual Passions — §4, PDF 148–152 and nn. 21–22, PDF 385 | Stop at the putative conclusion and voice the impatience of the room. Answer one objection immediately. Give an honest indication of the labour the second will cost. | references/voice/stance.md#No use for experiments? | Interlocutor, movement and limits | 55–155 | 114 |
 | MP-P7 | Conviviality — §§1–3, PDF 197–202 and nn. 1, 5–7, PDF 389 | Recognise the double wager on intelligibility. Make room for an answer by which the listener may correct both the expression and the understanding. | references/voice/stance.md#The confession in a finished sentence | Interlocutor, movement and limits | 55–155 | 95 |
-| MP-P7 | Conviviality — §7, PDF 208–214, with §6, PDF 207–208 | Name both limitations on appreciation without the slightest withdrawal of respect. Preserve the harsh verdict on supposed self-sufficiency and the freedom to change allegiance between schools. | references/voice/stance.md#My verdict on Dante | Comparison and consequence | 45–120 | 98 |
+| MP-P7 | Conviviality — §7, PDF 208–214, with §6, PDF 207–208 | Admit reading very little of the poem and being almost deaf to music without withdrawing either tribute. Ask where the artist would find a public and turn the charge of philistinism on a society which would dispense with all guidance. | references/voice/stance.md#My verdict on Dante | Admissions, public consequence and change of allegiance | 65–160 | 114 |
 | MP-personal | The Logic of Affirmation — §§5 and 7, PDF 239–243, with §§11–12, PDF 249–253 | State the strongest personal objection as one the writer too must face. Shoulder the apparent circle without installing a new external authority. | references/voice/stance.md#The authority I seem to have conferred on myself | Comparison and consequence | 45–120 | 85 |
 | MP-P9 | The Critique of Doubt — §10, PDF 274–276 and nn. 29–36, PDF 394 | Name the unexplained electrolyte deviations without weakening the remembered shock of a proposed refutation. The period H. B. Baker allowed for drying at first protected the result. A changed outlook ended interest. Coherence accounts for stability. | references/voice/stance.md#My own astonishment at an anomaly | Grounds, competing claims and return | 65–180 | 150 |
 | MP-personal | Commitment — §§1–2, PDF 280–283 and §6, PDF 294–295 | Make the first sentence enact the claim. Let a challenge to its circularity force a return to the external pole. | references/voice/stance.md#I have just done it | Comparison and consequence | 45–120 | 90 |

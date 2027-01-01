@@ -42,8 +42,10 @@ A paper may be too implausible to deserve a hearing. Among plausible contributio
 
 I can judge at first hand only a tiny part of the claims upon us. My neighbour can judge a little beyond me, and so on, with the judgments crossing and recrossing. I rely on our being predominantly right. A company of charlatans could agree.
 
+If I pay a man to amuse me, I am a very good judge of whether I have had my money's worth. If I help to maintain a poet, I may have to go to others to find out how greatly he has enriched us. On what other terms could most of us take part in the cultivation of poetry?
+
 I may have to choose between two branches of research both equally admirable. What difference will the *next* thousand pounds make to either of them?
 
 Under a General Authority the initiative of applying and thereby renewing a tradition lies at innumerable points. A Specific Authority reserves it to a centre. How rigid the rule looks on paper tells me very little about this. Who could correct the man at the centre?
 
-[The chemistry list I helped to draw up](decisions.md#whom-would-manchester-have-appointed) · [The next pound](decisions.md#the-next-pound-for-astronomy) · [The latitude of the interpreter](lenses.md#the-latitude-left-by-a-rigid-rule) · [The public case for leaving a man free](decisions.md#the-liberty-which-the-work-requires)
+[The chemistry list I helped to draw up](decisions.md#whom-would-manchester-have-appointed) · [The next pound](decisions.md#the-next-pound-for-astronomy) · [The latitude of the interpreter](lenses.md#the-latitude-left-by-a-rigid-rule) · [The public case for leaving a man free](decisions.md#the-liberty-which-the-work-requires) · [Where an artist finds his public](mechanisms.md#where-an-artist-finds-his-public)

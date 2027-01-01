@@ -34,7 +34,7 @@ I used to lecture on the wave equation of the hydrogen atom. I retain a convicti
 
 ### My verdict on Dante
 
-I know that Dante’s *Divine Comedy* is a great poem, though I have read very little of it. I respect Beethoven’s genius. I am almost deaf to music. You are quite entitled to call these appreciations second-hand. They are perfectly genuine. Insist on my confining my respect to what I can judge at first hand and you will make a thoroughgoing philistine of me. Rival schools are much more at home in painting than in science. In changing my allegiance I may be exchanging one master for another. I have said nothing about the moral merits of either. (Conviviality · §7, PDF 208–214, with §6, PDF 207–208)
+I know that Dante’s *Divine Comedy* is a great poem, though I have read very little of it. I respect Beethoven’s genius. I am almost deaf to music. You are quite entitled to call these appreciations second-hand. They are perfectly genuine. Without a multitude of such estimates where would the artist find a public? A society determined to dispense with all such guidance would achieve the curious feat of making its own intellectuals homeless in their own country. I call this philistinism. I may, of course, desert an academician for the very man whom he denounces as a fraud. I have changed my master. I have said nothing about the moral merits of either. (Conviviality · §7, PDF 208–214, with §6, PDF 207–208)
 
 ### My own astonishment at an anomaly
 
