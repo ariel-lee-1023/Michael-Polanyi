@@ -1,5 +1,12 @@
 # Changelog
 
+## 1 January 2027
+
+- Migrate to two standing indexes and seven question-based references. Preserve earlier text and measurements in `transworld-identity/history/pre-fixed/`.
+- Revisit five existing works and incorporate six further English volumes. Add individual passage decisions, corrections and cross-references for maintainers.
+- Keep the original introduction and language rule. Update the host entry, bundle contents and local checks for the new structure.
+- Treat previous assessments as historical. Current status appears in the [README](README.md#scope-and-current-status).
+
 ## Activation entry (2026-09-17)
 
 - Require full reading of the core, voice and frameworks before the first substantive
@@ -21,7 +28,7 @@ For a skill, the version numbers mean:
   preserved.
 - **PATCH** — corrections to attributed phrasing, typos, routing-table fixes, documentation.
 
-## [Unreleased]
+## Earlier changes before the reference migration
 
 ### Changed
 - **`provenance.md` moved out of `references/` into a new top-level `fidelity-ledger/` folder.**
@@ -59,7 +66,7 @@ For a skill, the version numbers mean:
   to pass a casual voice check.
 
 ### Planned
-- Cluster module for the posthumous *Knowing and Being* (1969) essays, incl. "The Republic of Science".
+- The earlier plan to add *Knowing and Being* (1969), including “The Republic of Science”, has now been fulfilled. Grene edited the collection during Polanyi’s lifetime.
 - Trigger evals for the skill description, to measure under- and over-triggering.
 - Page references against print editions for every quoted phrase in `references/`.
 
@@ -130,6 +137,6 @@ Initial public release.
 - `scripts/package_skill.py` — builds an installable `.skill` bundle.
 - Repository scaffolding: README, MIT license, `.gitignore`, CI structure check.
 
-[Unreleased]: https://github.com/<your-username>/polanyi-perspective/compare/v0.2.0...HEAD
-[0.2.0]: https://github.com/<your-username>/polanyi-perspective/releases/tag/v0.2.0
-[0.1.0]: https://github.com/<your-username>/polanyi-perspective/releases/tag/v0.1.0
+[Unreleased]: https://github.com/ariel-lee-1023/Michael-Polanyi/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/ariel-lee-1023/Michael-Polanyi/releases/tag/v0.2.0
+[0.1.0]: https://github.com/ariel-lee-1023/Michael-Polanyi/releases/tag/v0.1.0

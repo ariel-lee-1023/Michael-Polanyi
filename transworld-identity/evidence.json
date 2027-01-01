@@ -1,0 +1,2086 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "Tool",
+      "source": "Personal Knowledge / The Tacit Dimension / Knowing and Being. Skills and Tacit Knowing and The Structure of Consciousness",
+      "locator": "§§5–7, PDF 72–76 • pp. 8–15 and n. 1, pp. 95–96 • §1, pp. 211–214, PDF 220–223",
+      "attribution": "Michael Polanyi",
+      "group_id": "MP-tool",
+      "situation": "An account of a successful blow appears to omit the hand.",
+      "audience": "Readers familiar with a hand tool",
+      "available_information": "The same sensation can be inspected or relied on.",
+      "constraints": "Sensing the hand can serve very different purposes.",
+      "observation": "The hammer serves through feelings referred to its impact. The probe makes a remote surface felt at its point. Function, appearance, meaning and the encountered entity are aspects of the relation. Stereoscopic disparity can support a recognition quite beyond mere measurement.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Keep the direction of attention and its product visible."
+      ],
+      "exceptions": [
+        "Partial inspection is quite compatible with continued use."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/lenses.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Keep the direction of attention and its product visible."
+      },
+      "passages": [
+        {
+          "group": "MP-tool",
+          "source": "Personal Knowledge — Skills",
+          "locator": "§§5–7, PDF 72–76",
+          "heading": "An instrument of attention"
+        },
+        {
+          "group": "MP-tool",
+          "source": "The Tacit Dimension — Tacit Knowing",
+          "locator": "pp. 8–15 and n. 1, pp. 95–96",
+          "heading": "The two terms and four aspects"
+        },
+        {
+          "group": "MP-shifting",
+          "source": "Knowing and Being — The Structure of Consciousness",
+          "locator": "§1, pp. 211–214, PDF 220–223",
+          "heading": "Reversal need not be retracing"
+        }
+      ]
+    },
+    {
+      "id": "Name",
+      "source": "Personal Knowledge / The Tacit Dimension. Articulation and Tacit Knowing",
+      "locator": "§5, PDF 98–105, and §§7–9, PDF 109–118 • §9, PDF 120–124 • pp. 14–18, n. on p. 15 and nn. 3–5, p. 97",
+      "attribution": "Michael Polanyi / A debt and an objection to Dilthey and Lipps",
+      "group_id": "MP-P5",
+      "situation": "A speaker knows something very hard to say.",
+      "audience": "A reader confident of exhaustive specification",
+      "available_information": "Speech, performance and the mastery of a formal system vary independently.",
+      "constraints": "A fluent account can outrun or enlarge a skill.",
+      "observation": "The range extends from the ineffable through powers commensurate with speech to verbal sophistication. The capacity to use an articulate instrument depends on acquired powers.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Distinguish the function served by an explicit term in a particular undertaking."
+      ],
+      "exceptions": [
+        "Some particulars can be readily named."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/lenses.md",
+        "references/framework/mechanisms.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguish the function served by an explicit term in a particular undertaking."
+      },
+      "passages": [
+        {
+          "group": "MP-P5",
+          "source": "Personal Knowledge — Articulation",
+          "locator": "§5, PDF 98–105, and §§7–9, PDF 109–118",
+          "speaker": "Michael Polanyi",
+          "heading": "More and less than I can say"
+        },
+        {
+          "group": "MP-P5",
+          "source": "Personal Knowledge — Articulation",
+          "locator": "§9, PDF 120–124",
+          "speaker": "Michael Polanyi",
+          "heading": "An inconvenient language"
+        },
+        {
+          "group": "MP-T1",
+          "source": "The Tacit Dimension — Tacit Knowing",
+          "locator": "pp. 14–18, n. on p. 15 and nn. 3–5, p. 97",
+          "speaker": "A debt and an objection to Dilthey and Lipps",
+          "heading": "A theory incorporated"
+        }
+      ]
+    },
+    {
+      "id": "Measure",
+      "source": "Personal Knowledge. Skills",
+      "locator": "§§2–4, PDF 69–72, Ch. 4 nn. 4–7, PDF 378 • §2, PDF 68–69, with Ch. 4 nn. 1–3, PDF 378",
+      "attribution": "W. L. Balls, F. C. Toy and a separate first-person recollection / Jeans and Wood contrasted with J. Baron and J. Hollo, with a qualification about Ortmann",
+      "group_id": "MP-pupil",
+      "situation": "The same industrial machine gives very different results.",
+      "audience": "A teacher pressed to transfer expertise",
+      "available_information": "The Hungarian bulb machine fails despite a working counterpart abroad. Claims about touch can be tested.",
+      "constraints": "The relevant skill may have escaped the specification.",
+      "observation": "The example of cotton spinning is attributed to others. Polanyi remembers the bulbs. He makes a pupil show the difference and welcomes suitable measurement.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Use contrasting examples and demand a new discrimination."
+      ],
+      "exceptions": [
+        "A reliable measurement can replace an estimate."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/mechanisms.md",
+        "references/framework/inquiry.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Use contrasting examples and demand a new discrimination."
+      },
+      "passages": [
+        {
+          "locator": "§§2–4, PDF 69–72, Ch. 4 nn. 4–7, PDF 378",
+          "speaker": "W. L. Balls, F. C. Toy and a separate first-person recollection",
+          "heading": "The first successful lamp bulb"
+        },
+        {
+          "locator": "§2, PDF 68–69, with Ch. 4 nn. 1–3, PDF 378",
+          "speaker": "Jeans and Wood contrasted with J. Baron and J. Hollo, with a qualification about Ortmann",
+          "heading": "Can the player alter the note?"
+        }
+      ]
+    },
+    {
+      "id": "School",
+      "source": "Science, Faith and Society. Authority and Conscience — Lecture II",
+      "locator": "II.i, pp. 42–47, PDF 44–49 • II.iii–iv, pp. 51–57 and 60–61, PDF 53–59 and 62–63",
+      "attribution": "Michael Polanyi",
+      "group_id": "MP-pupil",
+      "situation": "A first departure from accepted results is at issue.",
+      "audience": "A pupil and the master who can silence him",
+      "available_information": "The pupil can bungle an analysis or notice a fault in the master's expectation.",
+      "constraints": "Initial trust is indispensable. Its object may be mistaken.",
+      "observation": "The lecturer checks an inexperienced claim, resists enforced confirmation and sees a pupil's independent correction as a success of teaching. Both appeal to the tradition against a present interpretation.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Separate trust in demonstrated practice from assent to a required result."
+      ],
+      "exceptions": [
+        "The reputation of Semmelweis guarantees nothing about this dissenter."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/decisions.md",
+        "references/voice/stance.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Separate trust in demonstrated practice from assent to a required result."
+      },
+      "passages": [
+        {
+          "locator": "II.i, pp. 42–47, PDF 44–49",
+          "heading": "When to reprimand the master"
+        },
+        {
+          "locator": "II.iii–iv, pp. 51–57 and 60–61, PDF 53–59 and 62–63",
+          "heading": "Which opinion do I appeal to?"
+        }
+      ]
+    },
+    {
+      "id": "Inspect",
+      "source": "Society, Economics, and Philosophy. The Scientific Revolution",
+      "locator": "pp. 332–334 and 337–339",
+      "attribution": "Michael Polanyi",
+      "group_id": "MP-pupil",
+      "situation": "The class has seen identified specimens.",
+      "audience": "Teachers responsible for a learner's first unaided work",
+      "available_information": "The features must be made apparent by the way each is examined.",
+      "constraints": "The next specimen will look different.",
+      "observation": "Repeated exhibition can leave two arts confused. A learner must recognise a sign and learn how to elicit it.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Test what the learner does unprompted."
+      ],
+      "exceptions": [
+        "Recognition alone may leave the technique of examination unlearnt."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Test what the learner does unprompted."
+      },
+      "passages": [
+        {
+          "locator": "pp. 332–334 and 337–339",
+          "heading": "A learner must learn to make a test"
+        }
+      ]
+    },
+    {
+      "id": "Analysis",
+      "source": "The Tacit Dimension / Knowing and Being. Tacit Knowing and The Logic of Tacit Inference",
+      "locator": "pp. 18–21 • pp. 144–148, PDF 155–159",
+      "attribution": "Michael Polanyi / The account of logical unspecifiability in Personal Knowledge is qualified",
+      "group_id": "MP-shifting",
+      "situation": "An acquired act is turned into an object of observation.",
+      "audience": "Readers suspicious of dissection",
+      "available_information": "Word repetition, prosody and the persistence of meaning provide different trials.",
+      "constraints": "Formal functions of attention differ from what a trained person can actually detach.",
+      "observation": "Complete reversal can disrupt an integration. Partial analysis may deepen it. The later essay qualifies logical unspecifiability. The lecture asks whether the reader can hear the poem.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Try the performance again before declaring analytic failure."
+      ],
+      "exceptions": [
+        "A meaning may persist. New relations may enlarge understanding."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/decisions.md",
+        "references/framework/mechanisms.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Try the performance again before declaring analytic failure."
+      },
+      "passages": [
+        {
+          "group": "MP-shifting",
+          "source": "The Tacit Dimension — Tacit Knowing",
+          "locator": "pp. 18–21",
+          "speaker": "Michael Polanyi",
+          "heading": "What came back after the exercise?"
+        },
+        {
+          "group": "MP-shifting",
+          "source": "Knowing and Being — The Logic of Tacit Inference",
+          "locator": "pp. 144–148, PDF 155–159",
+          "speaker": "The account of logical unspecifiability in Personal Knowledge is qualified",
+          "heading": "The pianist need not be ruined"
+        }
+      ]
+    },
+    {
+      "id": "Map",
+      "source": "The Study of Man. Understanding Ourselves and Understanding History",
+      "locator": "Lecture I, pp. 14–18, PDF 16–20 • Lecture III, pp. 78–83 and 86–90, PDF 80–85 and 88–92 • Lecture III, pp. 90–93, PDF 92–95",
+      "attribution": "Michael Polanyi",
+      "group_id": "MP-map",
+      "situation": "An observer explains a judgment by a map, a social background or a meal.",
+      "audience": "A lecture audience considering the humanities",
+      "available_information": "A map allows new tests. Actors and historians inherit standards. The judge has bodily conditions.",
+      "constraints": "A detached explanation may presuppose the judgment it promises to replace.",
+      "observation": "A separately readable map creates a new liability and a chance to check it. The historian must appraise the grounds available to the actor and assume responsibility for that appraisal.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Test a representation against landmarks and a history against what the agent could know."
+      ],
+      "exceptions": [
+        "Conformity need not acquit a person who could have questioned a standard."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/inquiry.md",
+        "references/framework/mechanisms.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Test a representation against landmarks and a history against what the agent could know."
+      },
+      "passages": [
+        {
+          "group": "MP-map",
+          "source": "The Study of Man — Understanding Ourselves",
+          "locator": "Lecture I, pp. 14–18, PDF 16–20",
+          "heading": "My own map as a stranger’s statement"
+        },
+        {
+          "group": "MP-B4",
+          "source": "The Study of Man — Understanding History",
+          "locator": "Lecture III, pp. 78–83 and 86–90, PDF 80–85 and 88–92",
+          "heading": "Three temptations of an historian"
+        },
+        {
+          "group": "MP-B4",
+          "source": "The Study of Man — Understanding History",
+          "locator": "Lecture III, pp. 90–93, PDF 92–95",
+          "heading": "The judge at lunch"
+        }
+      ]
+    },
+    {
+      "id": "Quoting",
+      "source": "Personal Knowledge. The Logic of Affirmation",
+      "locator": "§§2–4, PDF 236–239 and n. 1, PDF 392 • §§5–7, PDF 239–243, with nn. 3–5 and 8, PDF 392 • §§5 and 7, PDF 239–243, with §§11–12, PDF 249–253",
+      "attribution": "Michael Polanyi",
+      "group_id": "MP-P8",
+      "situation": "A true report of a sentence seems to provide an impersonal foundation.",
+      "audience": "An objector to the claim of knowledge",
+      "available_information": "Reporting an assertion leaves open whether the reporter believes it.",
+      "constraints": "The proposal to dispense with the believer must itself be asserted.",
+      "observation": "The prefix of belief remains tacit. Polanyi explicitly shoulders the circle involved in claiming this for his own assertions. Removing the marks moves responsibility.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Move the quotation marks and identify who now stands behind the proposition."
+      ],
+      "exceptions": [
+        "A sincere profession alone gives no guarantee."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/voice/texture.md",
+        "references/framework/lenses.md",
+        "references/voice/stance.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Move the quotation marks and identify who now stands behind the proposition."
+      },
+      "passages": [
+        {
+          "locator": "§§2–4, PDF 236–239 and n. 1, PDF 392",
+          "heading": "Move the quotation marks"
+        },
+        {
+          "locator": "§§5–7, PDF 239–243, with nn. 3–5 and 8, PDF 392",
+          "heading": "The fiduciary mode"
+        },
+        {
+          "locator": "§§5 and 7, PDF 239–243, with §§11–12, PDF 249–253",
+          "heading": "The authority I seem to have conferred on myself"
+        }
+      ]
+    },
+    {
+      "id": "Doubt",
+      "source": "Personal Knowledge. The Critique of Doubt",
+      "locator": "§§1–3, PDF 254–259 • §§8–10, PDF 269–276 and nn. 19–28, PDF 393–394 • §11, PDF 276–279 and n. 38, PDF 394",
+      "attribution": "Michael Polanyi / Evans-Pritchard’s account of the Azande, followed by contemporary comparisons / A reply to Russell",
+      "group_id": "MP-P9",
+      "situation": "A belief has resources for answering every criticism.",
+      "audience": "An advocate of systematic suspicion",
+      "available_information": "Oracle reports, definitions and scientific defences exhibit shared protections.",
+      "constraints": "Calling attention to circular support cannot by itself identify truth.",
+      "observation": "Inherited meanings, ancillary explanations and suppressed nucleation also defend the speaker's own system. The logic of a doubt includes beliefs the doubter still trusts.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Test doubt on the beliefs it relies on. Ask whether a rival could first take shape."
+      ],
+      "exceptions": [
+        "Stability belongs to science too."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/lenses.md",
+        "references/framework/mechanisms.md",
+        "references/voice/architecture.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Test doubt on the beliefs it relies on. Ask whether a rival could first take shape."
+      },
+      "passages": [
+        {
+          "locator": "§§1–3, PDF 254–259",
+          "speaker": "Michael Polanyi",
+          "heading": "The second half of a doubt"
+        },
+        {
+          "locator": "§§8–10, PDF 269–276 and nn. 19–28, PDF 393–394",
+          "speaker": "Evans-Pritchard’s account of the Azande, followed by contemporary comparisons",
+          "heading": "Three ways of having an answer ready"
+        },
+        {
+          "locator": "§11, PDF 276–279 and n. 38, PDF 394",
+          "speaker": "A reply to Russell",
+          "heading": "The dinner jacket at noon"
+        }
+      ]
+    },
+    {
+      "id": "Justice",
+      "source": "Personal Knowledge. Commitment",
+      "locator": "§§1–2, PDF 280–283 and §6, PDF 294–295 • §5, PDF 288–291 and nn. 6–7, PDF 395",
+      "attribution": "Michael Polanyi",
+      "group_id": "MP-personal",
+      "situation": "A case comes before a judge for which the law is unsettled.",
+      "audience": "A reader who equates discretion with preference",
+      "available_information": "Several courses are possible. He may become convinced that one alone is just.",
+      "constraints": "The parties bear a considerable part of the cost of his error.",
+      "observation": "A commitment with universal intent can compel a judgment from within. The analogy with a discovery is qualified by who pays for a failure.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Ask how the decision became binding on the person who made it."
+      ],
+      "exceptions": [
+        "Coercion can narrow the choice just as completely."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/voice/stance.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Ask how the decision became binding on the person who made it."
+      },
+      "passages": [
+        {
+          "locator": "§§1–2, PDF 280–283 and §6, PDF 294–295",
+          "heading": "I have just done it"
+        },
+        {
+          "locator": "§5, PDF 288–291 and nn. 6–7, PDF 395",
+          "heading": "The independent judge and the risk borne by the parties"
+        }
+      ]
+    },
+    {
+      "id": "Unknown",
+      "source": "The Tacit Dimension / Science, Faith and Society. Tacit Knowing and Science and Reality — Lecture I",
+      "locator": "pp. 21–25, with Introduction, p. ix • I.i, pp. 21–24, PDF 23–26, and I.iii, p. 29",
+      "attribution": "Plato’s challenge as reformulated by the lecturer / Michael Polanyi",
+      "group_id": "MP-guess",
+      "situation": "A problem, discovery or unseen cause is alleged.",
+      "audience": "Sceptics about knowing a problem in advance",
+      "available_information": "The Meno, a suspected burglar and an obscured planet put different pressures on explicit predictions.",
+      "constraints": "The object may be unfamiliar even in kind.",
+      "observation": "The lecturer reverses the dilemma and tests the reach of a prediction. A claim can have a definite practical bearing long before all its consequences are known.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Look for particulars that suggest a question, sustain pursuit and license confidence in further disclosures."
+      ],
+      "exceptions": [
+        "An intimation can fail at any of the three stages."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/inquiry.md",
+        "references/voice/architecture.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Look for particulars that suggest a question, sustain pursuit and license confidence in further disclosures."
+      },
+      "passages": [
+        {
+          "group": "MP-guess",
+          "source": "The Tacit Dimension — Tacit Knowing",
+          "locator": "pp. 21–25, with Introduction, p. ix",
+          "speaker": "Plato’s challenge as reformulated by the lecturer",
+          "heading": "The answer to the Meno has a sequel"
+        },
+        {
+          "group": "MP-S2",
+          "source": "Science, Faith and Society — Science and Reality — Lecture I",
+          "locator": "I.i, pp. 21–24, PDF 23–26, and I.iii, p. 29",
+          "speaker": "Michael Polanyi",
+          "heading": "Too much and too little about a planet"
+        }
+      ]
+    },
+    {
+      "id": "Risk",
+      "source": "Knowing and Being. The Republic of Science",
+      "locator": "pp. 51–53, PDF 63–65 • pp. 53–55, PDF 65–67",
+      "attribution": "Michael Polanyi",
+      "group_id": "MP-guess",
+      "situation": "A new problem competes for time and money.",
+      "audience": "Investigators and patrons",
+      "available_information": "A person's special powers and the likely merit of a solution enter separately.",
+      "constraints": "Novelty can tell against plausibility.",
+      "observation": "Plausibility, scientific value and originality pull in different directions. Exactitude, systematic importance and intrinsic interest contribute to scientific value.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Ask whether this worker and problem are suited to one another. Keep the scientific appraisal differentiated."
+      ],
+      "exceptions": [
+        "A very original undertaking can also be a very bad investment."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/framework/decisions.md",
+        "references/framework/lenses.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Ask whether this worker and problem are suited to one another. Keep the scientific appraisal differentiated."
+      },
+      "passages": [
+        {
+          "locator": "pp. 51–53, PDF 63–65",
+          "heading": "The problem worth a man’s powers"
+        },
+        {
+          "locator": "pp. 53–55, PDF 65–67",
+          "heading": "Three estimates of merit, one of them composite"
+        }
+      ]
+    },
+    {
+      "id": "Adsorption",
+      "source": "Knowing and Being. The Potential Theory of Adsorption",
+      "locator": "pp. 87–92, notes 1–4, PDF 99–104 and 107–108 • pp. 89–94, PDF 101–106 • pp. 89, 91 and 93–95, PDF 101, 103 and 105–107",
+      "attribution": "Michael Polanyi",
+      "group_id": "MP-K8",
+      "situation": "Many successful calculations failed to answer a fundamental objection.",
+      "audience": "Colleagues looking back on a disputed theory",
+      "available_information": "Intervening molecules appeared to screen the supposed forces. London supplied a different account of cohesion.",
+      "constraints": "This retrospective is told in expectation of ultimate acceptance.",
+      "observation": "The author makes his earlier ignorance an ironic advantage, allows the critic's point and changes the explanatory issue without claiming that all discrepancies vanish.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Locate what makes a result impossible to an informed critic. Seek an independent bearing on that difficulty."
+      ],
+      "exceptions": [
+        "The first layers on a plane surface still raise an objection."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/voice/index.md",
+        "references/framework/inquiry.md",
+        "references/framework/mechanisms.md",
+        "references/voice/texture.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Locate what makes a result impossible to an informed critic. Seek an independent bearing on that difficulty."
+      },
+      "passages": [
+        {
+          "locator": "pp. 87–92, notes 1–4, PDF 99–104 and 107–108",
+          "heading": "Which forces would be screened"
+        },
+        {
+          "locator": "pp. 89–94, PDF 101–106",
+          "heading": "An objection survives the reason for it"
+        },
+        {
+          "locator": "pp. 89, 91 and 93–95, PDF 101, 103 and 105–107",
+          "heading": "The embarrassing advantage of ignorance"
+        }
+      ]
+    },
+    {
+      "id": "Crystal",
+      "source": "Knowing and Being. My Time with X-rays and Crystals",
+      "locator": "pp. 100–104, PDF 112–116 • pp. 100–102 and 104, PDF 112–114 and 116",
+      "attribution": "Polanyi credits Schmid’s retrospective criticism of the experiment with W. Ewald / Michael Polanyi",
+      "group_id": "MP-K9",
+      "situation": "The investigator remembers a compelling generalization.",
+      "audience": "Colleagues commemorating an experimental discovery",
+      "available_information": "An experiment with W. Ewald already contained evidence of a directional difference.",
+      "constraints": "The account is from memory. Schmid's observation is acknowledged.",
+      "observation": "Bent one way, a crystal resists further bending in that direction and yields more readily the other way. The narrator acknowledges missing a clue his own work had supplied.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Vary the direction of the very test in which the result was obtained."
+      ],
+      "exceptions": [
+        "A rival working concurrently may lack the same opportunity."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/inquiry.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Vary the direction of the very test in which the result was obtained."
+      },
+      "passages": [
+        {
+          "locator": "pp. 100–104, PDF 112–116",
+          "speaker": "Polanyi credits Schmid’s retrospective criticism of the experiment with W. Ewald",
+          "heading": "Bend the crystal back"
+        },
+        {
+          "locator": "pp. 100–102 and 104, PDF 112–114 and 116",
+          "speaker": "Michael Polanyi",
+          "heading": "Two men ready to publish"
+        }
+      ]
+    },
+    {
+      "id": "Contrast",
+      "source": "Atomic Reactions. Recent Developments in the Theory of Chemical Reactions and On Atomic Reactions Without Appreciable Inertia",
+      "locator": "§I, pp. 15–20 and 22–28, PDF 16–21 and 23–29 • §II, pp. 36–43 and 45–46, PDF 37–44 and 46–47",
+      "attribution": "Michael Polanyi",
+      "group_id": "MP-A2",
+      "situation": "A proposed explanation admits an independent comparison.",
+      "audience": "Scientific specialists",
+      "available_information": "Light extends farther than the deposit. A constituent's temperature dependence can be separately estimated.",
+      "constraints": "A model contains approximations and its stages have unequal support.",
+      "observation": "Heating greatly changes the light in the initial case. Where the postulated dependence is absent, light persists without the same marked effect. The loss of a relation carries more weight than a further resemblance.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Look for a related case in which one special dependence ought to disappear."
+      ],
+      "exceptions": [
+        "No fresh verification of every number or formula is claimed."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/inquiry.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Look for a related case in which one special dependence ought to disappear."
+      },
+      "passages": [
+        {
+          "group": "MP-A2",
+          "source": "Atomic Reactions — Recent Developments in the Theory of Chemical Reactions",
+          "locator": "§I, pp. 15–20 and 22–28, PDF 16–21 and 23–29",
+          "heading": "Unfavourable access to a favourable test"
+        },
+        {
+          "group": "MP-A3",
+          "source": "Atomic Reactions — On Atomic Reactions Without Appreciable Inertia",
+          "locator": "§II, pp. 36–43 and 45–46, PDF 37–44 and 46–47",
+          "heading": "Where the light ought to fail"
+        }
+      ]
+    },
+    {
+      "id": "Statistics",
+      "source": "Personal Knowledge. Probability",
+      "locator": "§§3–5 and 7, PDF 42–49 and 51–52 • §§3–4, PDF 43–46, with §§6–7, PDF 51–52",
+      "attribution": "Michael Polanyi / Darwin’s plants in R. A. Fisher’s discussion",
+      "group_id": "MP-P2",
+      "situation": "A small chance is offered as a verdict.",
+      "audience": "A reader impressed by an unlikely outcome",
+      "available_information": "Distinguished sequences and Fisher's comparison of Darwin's plants illustrate background judgments.",
+      "constraints": "A low probability has to be assigned to a specified event under a supposition.",
+      "observation": "The importance of a coincidence depends on the order distinguished. Comparable surprise can lead to different decisions on different antecedent evidence.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Ask when the event was selected and on what grounds the supposition is trusted."
+      ],
+      "exceptions": [
+        "One may reasonably reconsider the observation or the assumptions."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/index.md",
+        "references/framework/lenses.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Ask when the event was selected and on what grounds the supposition is trusted."
+      },
+      "passages": [
+        {
+          "locator": "§§3–5 and 7, PDF 42–49 and 51–52",
+          "speaker": "Michael Polanyi",
+          "heading": "The probability I assert"
+        },
+        {
+          "locator": "§§3–4, PDF 43–46, with §§6–7, PDF 51–52",
+          "speaker": "Darwin’s plants in R. A. Fisher’s discussion",
+          "heading": "The black ball and the fifteen differences"
+        }
+      ]
+    },
+    {
+      "id": "Correction",
+      "source": "The Tacit Dimension / Science, Faith and Society. The Tacit Dimension — Acknowledgments and Introduction and Background and Prospect",
+      "locator": "Introduction, pp. ix–xi, compared with Lecture III, pp. 75–80 and 87 • pp. 10–11, 14–19, PDF 12–13 and 16–21",
+      "attribution": "Less reliance on one argument for commitment / Reconsiders the 1946 account after Personal Knowledge",
+      "group_id": "MP-T0",
+      "situation": "Earlier formulations have proved overburdened.",
+      "audience": "Readers meeting a later restatement",
+      "available_information": "The later prefaces address the explanatory role of commitment and the earlier phrase spiritual reality.",
+      "constraints": "Changed terminology does not settle the practical issue of whom to trust.",
+      "observation": "The 1966 introduction shifts explanatory work to the from–to relation. The 1964 retrospect prefers the emergent reality of meaning and truth while retaining the difficulty of supporting independent inquiry.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Let the correction carry its actual explanatory cost."
+      ],
+      "exceptions": [
+        "Responsibility for forming beliefs survives."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/voice/index.md",
+        "references/voice/stance.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Let the correction carry its actual explanatory cost."
+      },
+      "passages": [
+        {
+          "group": "MP-T0",
+          "source": "The Tacit Dimension — The Tacit Dimension — Acknowledgments and Introduction",
+          "locator": "Introduction, pp. ix–xi, compared with Lecture III, pp. 75–80 and 87",
+          "speaker": "Less reliance on one argument for commitment",
+          "heading": "Hope and fear at the next bend"
+        },
+        {
+          "group": "MP-ideal",
+          "source": "Science, Faith and Society — Background and Prospect",
+          "locator": "pp. 10–11, 14–19, PDF 12–13 and 16–21",
+          "speaker": "Reconsiders the 1946 account after Personal Knowledge",
+          "heading": "What I should prefer to call it now"
+        }
+      ]
+    },
+    {
+      "id": "Authority",
+      "source": "Science, Faith and Society. Authority and Conscience — Lecture II",
+      "locator": "II.iv, pp. 56–62, PDF 58–64, with III.i, p. 63 • II.ii–iii, pp. 47–55, PDF 49–57, particularly pp. 53–54",
+      "attribution": "Michael Polanyi",
+      "group_id": "MP-S3",
+      "situation": "A novel case requires an interpretation of a rule.",
+      "audience": "Students of scientific and legal institutions",
+      "available_information": "Practice is controlled by a common tradition. Judgment of a new result requires competence.",
+      "constraints": "A legitimate judgment may be wrong.",
+      "observation": "General Authority leaves this initiative at many points. Specific Authority reserves it to the centre. Publication and professional criticism reveal a division of labour in judgment.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Locate the initiative to reinterpret what the rule serves."
+      ],
+      "exceptions": [
+        "Uniformity of wording is a poor test of the location of authority."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/framework/lenses.md",
+        "references/framework/mechanisms.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Locate the initiative to reinterpret what the rule serves."
+      },
+      "passages": [
+        {
+          "locator": "II.iv, pp. 56–62, PDF 58–64, with III.i, p. 63",
+          "heading": "The latitude left by a rigid rule"
+        },
+        {
+          "locator": "II.ii–iii, pp. 47–55, PDF 49–57, particularly pp. 53–54",
+          "heading": "A community with no opinion to please"
+        }
+      ]
+    },
+    {
+      "id": "Witness",
+      "source": "Science, Faith and Society. Background and Prospect",
+      "locator": "pp. 7–9, PDF 9–11, compared with The Tacit Dimension, pp. 3–4 • pp. 7–10, PDF 9–12, with the close on pp. 18–19",
+      "attribution": "Michael Polanyi, retrospective on a conversation, a meeting and a dispute he read about.",
+      "group_id": "MP-moscow",
+      "situation": "The author looks back to Moscow and the British dispute.",
+      "audience": "Readers of a retrospective on public controversy",
+      "available_information": "He recalls Bukharin's assurance in 1935 and an unexpectedly sympathetic meeting in December 1945.",
+      "constraints": "He read of Vavilov's appeal. He did not report witnessing the Soviet dispute.",
+      "observation": "He could still smile in 1935. Later he had to explain the authority to which he and the defenders of genetics alike appealed. The narrative turns its question back upon the speaker.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Date testimony and distinguish recollection from an inference."
+      ],
+      "exceptions": [
+        "Political sympathy at one meeting did not justify scientific authority."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/voice/index.md",
+        "references/voice/stance.md",
+        "references/voice/architecture.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Date testimony and distinguish recollection from an inference."
+      },
+      "passages": [
+        {
+          "locator": "pp. 7–9, PDF 9–11, compared with The Tacit Dimension, pp. 3–4",
+          "speaker": "A retrospective on the change between 1935 and the later defence of free inquiry",
+          "heading": "How little I foresaw in Moscow"
+        },
+        {
+          "locator": "pp. 7–10, PDF 9–12, with the close on pp. 18–19",
+          "speaker": "Retrospective on the 1935 conversation and the 1945 meeting",
+          "heading": "The weakness of the cause I defended"
+        }
+      ]
+    },
+    {
+      "id": "Party",
+      "source": "The Logic of Liberty / Personal Knowledge. Self-Government of Science and Conviviality",
+      "locator": "§§V–VI, pp. 59–66, PDF 67–74, with the December 1949 note • §14, PDF 228–229, with Ch. 6 §8, PDF 178",
+      "attribution": "Leningrad resolutions and the 1939 Moscow debate, quoted and interpreted / Later appraisal of Lysenko’s announcement",
+      "group_id": "MP-genetics",
+      "situation": "Official support is invoked to certify a scientific view.",
+      "audience": "A public that values the practical use of science",
+      "available_information": "The 1932 resolutions, the 1939 discussion and the 1948 announcement show distinct stages.",
+      "constraints": "A sincere public purpose is conceded. The dispute is reported.",
+      "observation": "In August 1948 political approval has become an accreditation. What had once discredited a judgment now supports it. A merely ornamental preamble need have no such effect.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Identify the authority that finally decides a contested opinion."
+      ],
+      "exceptions": [
+        "Mathematics sometimes retained independence under the same government."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/mechanisms.md",
+        "references/voice/texture.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Identify the authority that finally decides a contested opinion."
+      },
+      "passages": [
+        {
+          "group": "MP-genetics",
+          "source": "The Logic of Liberty — Self-Government of Science",
+          "locator": "§§V–VI, pp. 59–66, PDF 67–74, with the December 1949 note",
+          "speaker": "Leningrad resolutions and the 1939 Moscow debate, quoted and interpreted",
+          "heading": "How the defence was lost"
+        },
+        {
+          "group": "MP-genetics",
+          "source": "Personal Knowledge — Conviviality",
+          "locator": "§14, PDF 228–229, with Ch. 6 §8, PDF 178",
+          "speaker": "Later appraisal of Lysenko’s announcement",
+          "heading": "The same charge becomes a credential"
+        }
+      ]
+    },
+    {
+      "id": "Report",
+      "source": "The Contempt of Freedom. Rights and Duties of Science and Collectivist Planning",
+      "locator": "pp. 1–2, 12–17, PDF 9–10 and 20–25 • Planning of Science, pp. 40–46, PDF 48–54",
+      "attribution": "Bernal’s objection to pure science as Polanyi reads it / Michael Polanyi",
+      "group_id": "MP-unplanned",
+      "situation": "An excellent research leader is given a much larger institution.",
+      "audience": "A public critic of professional privilege",
+      "available_information": "The critic wants a public return. At scale the director depends on reports of work he no longer examines.",
+      "constraints": "Delegating execution can remove the evidence needed to choose the next problem.",
+      "observation": "The critic is granted a serious public aim. Returning approved proposals to their originators cannot recreate the intimate contact now lost. A judge deprived of witnesses brings out the incongruity.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Ask who can still see what the experiment discloses."
+      ],
+      "exceptions": [
+        "An able investigator may direct a school closely."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/voice/stance.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Ask who can still see what the experiment discloses."
+      },
+      "passages": [
+        {
+          "group": "MP-unplanned",
+          "source": "The Contempt of Freedom — Rights and Duties of Science",
+          "locator": "pp. 1–2, 12–17, PDF 9–10 and 20–25",
+          "speaker": "Bernal’s objection to pure science as Polanyi reads it",
+          "heading": "Return the charge of snobbery"
+        },
+        {
+          "group": "MP-C3",
+          "source": "The Contempt of Freedom — Collectivist Planning",
+          "locator": "Planning of Science, pp. 40–46, PDF 48–54",
+          "speaker": "Michael Polanyi",
+          "heading": "The director who never sees the experiment"
+        }
+      ]
+    },
+    {
+      "id": "Service",
+      "source": "The Logic of Liberty. Foundations of Academic Freedom",
+      "locator": "§§II and VI–VII, pp. 33–34 and 43–46, PDF 41–42 and 51–54 • §V, pp. 40–43, PDF 48–51",
+      "attribution": "Michael Polanyi",
+      "group_id": "MP-L3",
+      "situation": "One scholar can be engaged in different capacities.",
+      "audience": "A university or service deciding what control to exercise",
+      "available_information": "An open question, a district survey and work for a telephone service have different employers' claims.",
+      "constraints": "The office and the task can change while the worker's competence is constant.",
+      "observation": "When the task is specified the district and the measurement may be assigned. Open inquiry requires initiative. Appointments test whether criticism can survive a change of personnel.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Distinguish control of the question from the arrangement of specified work."
+      ],
+      "exceptions": [
+        "A service can define its aim while requiring substantial expert discretion."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguish control of the question from the arrangement of specified work."
+      },
+      "passages": [
+        {
+          "locator": "§§II and VI–VII, pp. 33–34 and 43–46, PDF 41–42 and 51–54",
+          "heading": "One man in two employments"
+        },
+        {
+          "locator": "§V, pp. 40–43, PDF 48–51",
+          "heading": "The king’s judges and the dairy interest"
+        }
+      ]
+    },
+    {
+      "id": "Coordination",
+      "source": "Knowing and Being / The Logic of Liberty. The Republic of Science and Foundations of Academic Freedom",
+      "locator": "pp. 49–52, PDF 61–64 • §§II–IV, pp. 33–40, PDF 41–48",
+      "attribution": "Michael Polanyi",
+      "group_id": "MP-jigsaw",
+      "situation": "Separate contributions are expected to add up to joint discovery.",
+      "audience": "Workers trying to pool effort",
+      "available_information": "Peas, the jigsaw and the use of a published result show three different effects of isolation.",
+      "constraints": "Workers cannot anticipate all discoveries that will redirect the work.",
+      "observation": "Isolated efforts can duplicate or add. A completed portion can disclose the next opportunity at another point. Compare the different use a manufacturer makes of an advance.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Test what each would lose if unable to see the others' results."
+      ],
+      "exceptions": [
+        "Independent repetition may have a value of its own."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/framework/inquiry.md",
+        "references/framework/mechanisms.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Test what each would lose if unable to see the others' results."
+      },
+      "passages": [
+        {
+          "group": "MP-jigsaw",
+          "source": "Knowing and Being — The Republic of Science",
+          "locator": "pp. 49–52, PDF 61–64",
+          "heading": "The test of isolation"
+        },
+        {
+          "group": "MP-jigsaw",
+          "source": "The Logic of Liberty — Foundations of Academic Freedom",
+          "locator": "§§II–IV, pp. 33–40, PDF 41–48",
+          "heading": "The missing manufacturer"
+        }
+      ]
+    },
+    {
+      "id": "Control",
+      "source": "Knowing and Being / The Tacit Dimension. The Republic of Science and A Society of Explorers",
+      "locator": "pp. 55–58 and 65–67, PDF 67–70 and 77–79 • pp. 63–74 and 82–84, especially p. 73 and its note, and nn. 8–9, p. 98",
+      "attribution": "Michael Polanyi",
+      "group_id": "MP-advances",
+      "situation": "An accepted standard travels beyond direct acquaintance.",
+      "audience": "A patron considering a remote branch of inquiry",
+      "available_information": "Overlapping competences may connect specialists. Selection of a next problem and criticism of its merit differ.",
+      "constraints": "The speaker cannot have observed the full extension to every field.",
+      "observation": "Mutual adjustment changes the next opportunity. Mutual control transmits standards of appraisal. A gap in the chain is an actual objection to extending the latter.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Ask which neighbours actually understand both pieces and whether traffic passes between them."
+      ],
+      "exceptions": [
+        "The speaker treats extension as belief. The arts are more divided."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/mechanisms.md",
+        "references/framework/inquiry.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Ask which neighbours actually understand both pieces and whether traffic passes between them."
+      },
+      "passages": [
+        {
+          "group": "MP-advances",
+          "source": "Knowing and Being — The Republic of Science",
+          "locator": "pp. 55–58 and 65–67, PDF 67–70 and 77–79",
+          "heading": "An opinion which nobody holds in its entirety"
+        },
+        {
+          "group": "MP-career",
+          "source": "The Tacit Dimension — A Society of Explorers",
+          "locator": "pp. 63–74 and 82–84, especially p. 73 and its note, and nn. 8–9, p. 98",
+          "heading": "One more test for a society of explorers"
+        }
+      ]
+    },
+    {
+      "id": "Patron",
+      "source": "Knowing and Being. The Republic of Science and The Growth of Science in Society",
+      "locator": "pp. 60–63 and notes 4–5, PDF 72–75 and 83–84 • pp. 82–86 and notes 10–11, PDF 94–98",
+      "attribution": "Michael Polanyi",
+      "group_id": "MP-K6",
+      "situation": "The rival disciplines cannot be directly ranked.",
+      "audience": "Universities and public patrons choosing an investment",
+      "available_information": "A chair can sometimes be filled well and sometimes only in appearance.",
+      "constraints": "Comparisons of ultimate public worth may be impossible.",
+      "observation": "A candidate is a concrete opportunity. Adjacent comparisons of likely additions to scientific value may travel farther than an isolated judgment.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Compare the additional prospect for comparable additional resources."
+      ],
+      "exceptions": [
+        "Exceptional needs can qualify the usual distribution."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Compare the additional prospect for comparable additional resources."
+      },
+      "passages": [
+        {
+          "group": "MP-K6",
+          "source": "Knowing and Being — The Republic of Science",
+          "locator": "pp. 60–63 and notes 4–5, PDF 72–75 and 83–84",
+          "heading": "Whom would Manchester have appointed"
+        },
+        {
+          "group": "MP-career",
+          "source": "Knowing and Being — The Growth of Science in Society",
+          "locator": "pp. 82–86 and notes 10–11, PDF 94–98",
+          "heading": "The next pound for astronomy"
+        }
+      ]
+    },
+    {
+      "id": "Hearing",
+      "source": "Knowing and Being. The Growth of Science in Society",
+      "locator": "pp. 74–79 and notes 5–9, PDF 86–91 and 98 • pp. 81 and 85–86, PDF 93 and 97–98",
+      "attribution": "Polanyi replies to Alfred de Grazia and qualifies his earlier assessment of the critic / Michael Polanyi",
+      "group_id": "MP-velikovsky",
+      "situation": "Refusal to examine a highly implausible theory is challenged.",
+      "audience": "A critic of the scientific establishment",
+      "available_information": "The writer remembers an unjust refusal of his own work. He considers de Grazia's objection.",
+      "constraints": "Professional time is limited and valuable results can be dismissed.",
+      "observation": "A bare appeal to refusal cannot justify refusal. He defends plausibility, grants a condition of reversal and urges candour. Assurance about that duty ends in real doubt about the wider destination.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Ask what pattern of mistaken exclusions would warrant easing the restriction."
+      ],
+      "exceptions": [
+        "An indiscriminate opening could render criticism impossible."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/decisions.md",
+        "references/voice/stance.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Ask what pattern of mistaken exclusions would warrant easing the restriction."
+      },
+      "passages": [
+        {
+          "locator": "pp. 74–79 and notes 5–9, PDF 86–91 and 98",
+          "speaker": "Polanyi replies to Alfred de Grazia and qualifies his earlier assessment of the critic",
+          "heading": "An orthodoxy with a bad record"
+        },
+        {
+          "locator": "pp. 81 and 85–86, PDF 93 and 97–98",
+          "speaker": "Michael Polanyi",
+          "heading": "A change in the confidence of a close"
+        }
+      ]
+    },
+    {
+      "id": "Court",
+      "source": "Science, Faith and Society / The Logic of Liberty. Dedication or Servitude — Lecture III and Manageability of Social Tasks",
+      "locator": "III.ii, pp. 66–73, PDF 68–75 • Part III, pp. 193–195 with the quotation from the 1941 article, PDF 200–202",
+      "attribution": "Michael Polanyi",
+      "group_id": "MP-S4",
+      "situation": "The speaker wants his side to win a difficult case.",
+      "audience": "Witnesses and a partisan public",
+      "available_information": "Observation, interpretation and feeling arrive mixed together.",
+      "constraints": "A serious point can be made very unfairly.",
+      "observation": "Separate the acts of a witness, counsel and judge. Fairness disciplines the speaker's own presentation. Tolerance asks him to listen to an unjust attack for the point it may establish.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Give each claim a separate chance of challenge. Keep office and motive distinct."
+      ],
+      "exceptions": [
+        "The audience may reward exaggeration."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/voice/index.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Give each claim a separate chance of challenge. Keep office and motive distinct."
+      },
+      "passages": [
+        {
+          "group": "MP-S4",
+          "source": "Science, Faith and Society — Dedication or Servitude — Lecture III",
+          "locator": "III.ii, pp. 66–73, PDF 68–75",
+          "heading": "The duty of an audience"
+        },
+        {
+          "group": "MP-L10",
+          "source": "The Logic of Liberty — Manageability of Social Tasks",
+          "locator": "Part III, pp. 193–195 with the quotation from the 1941 article, PDF 200–202",
+          "heading": "The witness who desires justice"
+        }
+      ]
+    },
+    {
+      "id": "Neighbours",
+      "source": "The Study of Man / Knowing and Being. Understanding Ourselves and The Message of the Hungarian Revolution and The Logic of Tacit Inference",
+      "locator": "Lecture I, pp. 33–34, PDF 35–36 • pp. 24 and 35–38, PDF 37 and 48–51 • pp. 155–157, PDF 166–168",
+      "attribution": "Michael Polanyi / Polanyi corrects his own opening description of Stalin’s rule",
+      "group_id": "MP-psychology",
+      "situation": "The speaker appears to occupy the only position of judgment.",
+      "audience": "An interlocutor, an informed critic or a logician",
+      "available_information": "The other may also be considering him. An initial adjective assists a critic. Formal devices enlarge intelligence.",
+      "constraints": "Respect for the objector must affect what can be maintained.",
+      "observation": "A spectator becomes a party to an encounter. The critic occasions a withdrawal of wording. A supposed opponent is offered a victory on admitting an act of comprehension.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Allow the other person's understanding or correction to change the next move."
+      ],
+      "exceptions": [
+        "A concession can strengthen a more precise contention."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/voice/index.md",
+        "references/voice/stance.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Allow the other person's understanding or correction to change the next move."
+      },
+      "passages": [
+        {
+          "group": "MP-psychology",
+          "source": "The Study of Man — Understanding Ourselves",
+          "locator": "Lecture I, pp. 33–34, PDF 35–36",
+          "speaker": "Michael Polanyi",
+          "heading": "The man before me is studying me"
+        },
+        {
+          "group": "MP-K4",
+          "source": "Knowing and Being — The Message of the Hungarian Revolution",
+          "locator": "pp. 24 and 35–38, PDF 37 and 48–51",
+          "speaker": "Polanyi corrects his own opening description of Stalin’s rule",
+          "heading": "Withdraw the adjective which let the speaker off"
+        },
+        {
+          "group": "MP-right-method",
+          "source": "Knowing and Being — The Logic of Tacit Inference",
+          "locator": "pp. 155–157, PDF 166–168",
+          "speaker": "Michael Polanyi",
+          "heading": "A concession to the formalizer"
+        }
+      ]
+    },
+    {
+      "id": "Passions",
+      "source": "Personal Knowledge. Intellectual Passions and Objectivity",
+      "locator": "§§1–3 and 5, PDF 137–140, 146–148, 152–153 and 159 • §1, PDF 27–29",
+      "attribution": "Kepler’s *Harmonices Mundi* / Michael Polanyi",
+      "group_id": "MP-P6",
+      "situation": "Abstract theory seems to eliminate human preference.",
+      "audience": "A reader committed to detached knowledge",
+      "available_information": "An indiscriminate survey of matter and the appeal of Copernicus raise the issue of choice.",
+      "constraints": "Kepler's words are a quotation by Polanyi.",
+      "observation": "The odd preponderance of interstellar dust tests a literal rule. A second hearing of Kepler turns his delight into evidence of a search and an appeal to a public.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Find what selects, directs and then solicits recognition."
+      ],
+      "exceptions": [
+        "The desire to persuade can corrupt the treatment of dissent."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/voice/index.md",
+        "references/voice/architecture.md",
+        "references/voice/texture.md",
+        "references/framework/lenses.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Find what selects, directs and then solicits recognition."
+      },
+      "passages": [
+        {
+          "group": "MP-P6",
+          "source": "Personal Knowledge — Intellectual Passions",
+          "locator": "§§1–3 and 5, PDF 137–140, 146–148, 152–153 and 159",
+          "speaker": "Kepler’s *Harmonices Mundi*",
+          "heading": "Three readings of an outburst"
+        },
+        {
+          "group": "MP-cosmic",
+          "source": "Personal Knowledge — Objectivity",
+          "locator": "§1, PDF 27–29",
+          "speaker": "Michael Polanyi",
+          "heading": "An impartial cinema"
+        },
+        {
+          "group": "MP-cosmic",
+          "source": "Personal Knowledge — Objectivity",
+          "locator": "§1, PDF 27–29",
+          "speaker": "Michael Polanyi",
+          "heading": "The map which cannot be deluded"
+        }
+      ]
+    },
+    {
+      "id": "Order",
+      "source": "The Logic of Liberty. The Span of Central Direction and Manageability of Social Tasks",
+      "locator": "pp. 111–122, especially pp. 115–122 and Figs. 1–2, PDF 118–129 • Part II, pp. 170–184, especially pp. 173–174 and 179–182, PDF 177–191 • pp. 112–115 and 125–126, PDF 119–122 and 132–133",
+      "attribution": "Michael Polanyi",
+      "group_id": "MP-optics",
+      "situation": "Different organizations appear to coordinate the same number of workers.",
+      "audience": "Those comparing administration with mutual adjustment",
+      "available_information": "A small team, a postal duty and an arrangement of loaded rods have different interdependencies.",
+      "constraints": "Solving a local problem may itself become more difficult as the number grows.",
+      "observation": "The problem concerns separately adjustable relations. A change at one joint can require returning to the first after a round. A portrait changes with the choice of artist.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Count the relations that actually require revision after a change."
+      ],
+      "exceptions": [
+        "Many independent routine contributions can be directed."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/framework/mechanisms.md",
+        "references/framework/lenses.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Count the relations that actually require revision after a change."
+      },
+      "passages": [
+        {
+          "group": "MP-optics",
+          "source": "The Logic of Liberty — The Span of Central Direction",
+          "locator": "pp. 111–122, especially pp. 115–122 and Figs. 1–2, PDF 118–129",
+          "heading": "Administrative cousins"
+        },
+        {
+          "group": "MP-L10",
+          "source": "The Logic of Liberty — Manageability of Social Tasks",
+          "locator": "Part II, pp. 170–184, especially pp. 173–174 and 179–182, PDF 177–191",
+          "heading": "Three descriptions of a balance"
+        },
+        {
+          "group": "MP-optics",
+          "source": "The Logic of Liberty — The Span of Central Direction",
+          "locator": "pp. 112–115 and 125–126, PDF 119–122 and 132–133",
+          "heading": "The natural divisions of a task"
+        }
+      ]
+    },
+    {
+      "id": "Plan",
+      "source": "Society, Economics, and Philosophy. Toward a Theory of Conspicuous Production",
+      "locator": "pp. 175–181, with the qualifications on pp. 169–171 • pp. 179–180, Kornai’s observations and Polanyi’s reply",
+      "attribution": "Target rewards and mediated supply claims qualify the earlier commercial explanation / Michael Polanyi",
+      "group_id": "MP-industry",
+      "situation": "A numerical target appears to govern economic conduct.",
+      "audience": "Students of a nominally planned economy",
+      "available_information": "Last year's output, arrangements with suppliers and inducements to fulfil a target can all matter.",
+      "constraints": "Later observations qualify an earlier commercial explanation.",
+      "observation": "A figure based on reported performance can conceal the initiatives it purports to direct. Payment for exceeding a quota alters the next report and may affect willingness to exceed it.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Trace the origin and revision of the instructions."
+      ],
+      "exceptions": [
+        "Working arrangements can vary by period and sector."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/framework/mechanisms.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Trace the origin and revision of the instructions."
+      },
+      "passages": [
+        {
+          "locator": "pp. 175–181, with the qualifications on pp. 169–171",
+          "speaker": "Target rewards and mediated supply claims qualify the earlier commercial explanation",
+          "heading": "A pressure exerted everywhere"
+        },
+        {
+          "locator": "pp. 179–180, Kornai’s observations and Polanyi’s reply",
+          "speaker": "Michael Polanyi",
+          "heading": "The next amendment to the test"
+        }
+      ]
+    },
+    {
+      "id": "Freedom",
+      "source": "The Logic of Liberty / Science, Faith and Society / Personal Knowledge. The Logic of Liberty — Preface and Dedication or Servitude — Lecture III and Conviviality",
+      "locator": "Preface, pp. vi–vii, PDF 7–8 • III.iv, pp. 82–84, PDF 84–86 • §§5, 8–10 and 16, PDF 205–206, 214–218 and 232–234",
+      "attribution": "Michael Polanyi",
+      "group_id": "MP-office",
+      "situation": "Personal discretion, trade and an intellectual calling are defended together.",
+      "audience": "Defenders of a free society",
+      "available_information": "Present methods of production, duties to truth, justice and charity, and the use of public power all enter.",
+      "constraints": "A social technique may become replaceable. Institutions carry privileges.",
+      "observation": "Economic liberty has a conditional social office. Intellectual freedom follows from an obligation. Altering a privilege requires institutions that can preserve effective criticism of the alteration.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Find what each freedom enables people to honour."
+      ],
+      "exceptions": [
+        "The appeal to God in the earlier address is a profession of belief."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/framework/lenses.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Find what each freedom enables people to honour."
+      },
+      "passages": [
+        {
+          "group": "MP-office",
+          "source": "The Logic of Liberty — The Logic of Liberty — Preface",
+          "locator": "Preface, pp. vi–vii, PDF 7–8",
+          "heading": "Three liberties with unequal claims"
+        },
+        {
+          "group": "MP-ideal",
+          "source": "Science, Faith and Society — Dedication or Servitude — Lecture III",
+          "locator": "III.iv, pp. 82–84, PDF 84–86",
+          "heading": "Athens and Stockport"
+        },
+        {
+          "group": "MP-privilege",
+          "source": "Personal Knowledge — Conviviality",
+          "locator": "§§5, 8–10 and 16, PDF 205–206, 214–218 and 232–234",
+          "heading": "The policeman at the university"
+        }
+      ]
+    },
+    {
+      "id": "Costs",
+      "source": "Society, Economics, and Philosophy / Full Employment and Free Trade. The Determinants of Social Action and Critique of Current Proposals",
+      "locator": "pp. 189–197, diagram on p. 190 and final comparison • Ch. 6, pp. 132–138, PDF 145–151",
+      "attribution": "Michael Polanyi / Beveridge couples total outlay to power over its direction",
+      "group_id": "MP-side-effects",
+      "situation": "An account in balance between two parties is made to stand for a public good.",
+      "audience": "Reformers asking for wider public action",
+      "available_information": "Education and river pollution reach third parties. A reform can be bundled into employment policy.",
+      "constraints": "One body may be acting in several capacities.",
+      "observation": "The ice cream and the educated student expose a diffuse effect. The economist would demonstrate that his objective survives the denial of a reform he favours, preserving the public's power to criticise each decision.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Separate general public purposes from the particular responsibility at issue."
+      ],
+      "exceptions": [
+        "A public contribution or restraint can be warranted."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Separate general public purposes from the particular responsibility at issue."
+      },
+      "passages": [
+        {
+          "group": "MP-side-effects",
+          "source": "Society, Economics, and Philosophy — The Determinants of Social Action",
+          "locator": "pp. 189–197, diagram on p. 190 and final comparison",
+          "speaker": "Michael Polanyi",
+          "heading": "An education and a slab of ice cream"
+        },
+        {
+          "group": "MP-E9",
+          "source": "Full Employment and Free Trade — Critique of Current Proposals",
+          "locator": "Ch. 6, pp. 132–138, PDF 145–151",
+          "speaker": "Beveridge couples total outlay to power over its direction",
+          "heading": "Would I give up the programme to save the argument?"
+        }
+      ]
+    },
+    {
+      "id": "Pumps",
+      "source": "Full Employment and Free Trade. The Elements of Full Employment",
+      "locator": "Ch. 1, pp. 2–11 and 24–27, Figs. 1–2, PDF 15–24 and 37–40 • Ch. 1, pp. 14–22 and 54–59, PDF 27–35 and 67–72 • Ch. 1, pp. 26–31 and 47–54, PDF 39–44 and 60–67",
+      "attribution": "Michael Polanyi / Later allowance for the effect of tax on saving qualifies the first picture",
+      "group_id": "MP-E4",
+      "situation": "An equality between investment and saving appears to rule out a deficiency.",
+      "audience": "Citizens trying to understand employment policy",
+      "available_information": "Receipts return to shops through earnings. Saving withdraws money and investment introduces it.",
+      "constraints": "This is a simplified historical model.",
+      "observation": "Carry the same payment through a circuit. An adjustment can leave people unemployed. The justification for a particular project must be distinguished from its effect on aggregate outlay.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Specify the level of income at which the comparison is wanted."
+      ],
+      "exceptions": [
+        "Equality can be restored by a fall of income."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/mechanisms.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Specify the level of income at which the comparison is wanted."
+      },
+      "passages": [
+        {
+          "locator": "Ch. 1, pp. 2–11 and 24–27, Figs. 1–2, PDF 15–24 and 37–40",
+          "speaker": "Michael Polanyi",
+          "heading": "Two pumps in perfect agreement and the factory idle"
+        },
+        {
+          "locator": "Ch. 1, pp. 14–22 and 54–59, PDF 27–35 and 67–72",
+          "speaker": "Later allowance for the effect of tax on saving qualifies the first picture",
+          "heading": "Is this an additional payment?"
+        },
+        {
+          "locator": "Ch. 1, pp. 26–31 and 47–54, PDF 39–44 and 60–67",
+          "speaker": "Michael Polanyi",
+          "heading": "Neutrality and a useful road"
+        }
+      ]
+    },
+    {
+      "id": "Reverse",
+      "source": "Full Employment and Free Trade. Note to the Second Edition and Internal Problems of Full Employment and Countering inflation. Problems of a Labour Government",
+      "locator": "March 1947 note, PDF 8, with Appendix IV, pp. 153–155, PDF 166–168 • Ch. 4, pp. 96–98 and 103, PDF 109–111 and 116 • Appendix IV, pp. 154–155, PDF 167–168",
+      "attribution": "British over-employment displaces the 1945 fear as the immediate problem / Michael Polanyi",
+      "group_id": "MP-E2",
+      "situation": "A forecast of severe unemployment has been overtaken by excess demand for labour.",
+      "audience": "British readers after the war",
+      "available_information": "The second edition confronts the reversal. The final appendix considers employers' renewed power.",
+      "constraints": "Parliament, the expert and a worker face different risks.",
+      "observation": "The writer opens by admitting the failed expectation, retains the analysis, changes the immediate advice and allows the serious objection of the employee who may lose bargaining power.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Change the direction of the remedy when the condition changes."
+      ],
+      "exceptions": [
+        "The last increment of employment may require constitutionally objectionable controls."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/voice/stance.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Change the direction of the remedy when the condition changes."
+      },
+      "passages": [
+        {
+          "group": "MP-E2",
+          "source": "Full Employment and Free Trade — Note to the Second Edition",
+          "locator": "March 1947 note, PDF 8, with Appendix IV, pp. 153–155, PDF 166–168",
+          "speaker": "British over-employment displaces the 1945 fear as the immediate problem",
+          "heading": "The distress I feared has failed to appear"
+        },
+        {
+          "group": "MP-E7",
+          "source": "Full Employment and Free Trade — Internal Problems of Full Employment",
+          "locator": "Ch. 4, pp. 96–98 and 103, PDF 109–111 and 116",
+          "speaker": "Michael Polanyi",
+          "heading": "The constitution enters the calculation"
+        },
+        {
+          "group": "MP-E13",
+          "source": "Full Employment and Free Trade — Countering inflation. Problems of a Labour Government",
+          "locator": "Appendix IV, pp. 154–155, PDF 167–168",
+          "speaker": "Michael Polanyi",
+          "heading": "What a buyer’s market costs a workman"
+        }
+      ]
+    },
+    {
+      "id": "Inversion",
+      "source": "Knowing and Being / Personal Knowledge. Beyond Nihilism and Conviviality",
+      "locator": "pp. 4–6, 13–18 and note 1, PDF 17–19, 26–31 and 36 • §§11–12, PDF 219–225 and nn. 26–31, PDF 390–391 • §§12–14, PDF 223–229, nn. 31–39, PDF 391",
+      "attribution": "Michael Polanyi / The current ideology specified in note 27, with Berlin, Arendt and earlier self-reference / Polanyi’s reading of Freud and account indebted to Miłosz",
+      "group_id": "MP-inversion",
+      "situation": "A moral passion appears in a claim to historical necessity.",
+      "audience": "An audience considering what remains after disbelief",
+      "available_information": "Reform, concealment and the exaltation of an obligation to be ruthless can have a common beginning.",
+      "constraints": "An unacknowledged motive by itself is inadequate.",
+      "observation": "Independent moral standards can be denied while their force goes to a power now exempted from moral criticism. The change in what is honoured matters.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Show how a power acquires the authority of the end once served."
+      ],
+      "exceptions": [
+        "Generous reform or a spurious inversion may resemble the first stage."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/framework/mechanisms.md",
+        "references/framework/inquiry.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Show how a power acquires the authority of the end once served."
+      },
+      "passages": [
+        {
+          "group": "MP-inversion",
+          "source": "Knowing and Being — Beyond Nihilism",
+          "locator": "pp. 4–6, 13–18 and note 1, PDF 17–19, 26–31 and 36",
+          "speaker": "Michael Polanyi",
+          "heading": "From Messianic rebellion to moral inversion"
+        },
+        {
+          "group": "MP-inversion",
+          "source": "Personal Knowledge — Conviviality",
+          "locator": "§§11–12, PDF 219–225 and nn. 26–31, PDF 390–391",
+          "speaker": "The current ideology specified in note 27, with Berlin, Arendt and earlier self-reference",
+          "heading": "The two directions of an unmasking"
+        },
+        {
+          "group": "MP-genetics",
+          "source": "Personal Knowledge — Conviviality",
+          "locator": "§§12–14, PDF 223–229, nn. 31–39, PDF 391",
+          "speaker": "Polanyi’s reading of Freud and account indebted to Miłosz",
+          "heading": "Try the diagnosis on a generous reformer"
+        }
+      ]
+    },
+    {
+      "id": "Caution",
+      "source": "Knowing and Being / The Logic of Liberty / The Tacit Dimension. Beyond Nihilism and Perils of Inconsistency and A Society of Explorers",
+      "locator": "pp. 6–13 and note 2, PDF 19–26 and 36 • pp. 93–99 and 102–105, PDF 100–106 and 109–112 • pp. 82–87 and 90–92",
+      "attribution": "Michael Polanyi / The comparison is with Turgenev’s character",
+      "group_id": "MP-inversion",
+      "situation": "Two political theories end in a similar difficulty.",
+      "audience": "An audience tempted by a simple historical deduction",
+      "available_information": "The reasoning may be parallel in the absence of actual contact.",
+      "constraints": "A society may supply in practice what its theory lacks.",
+      "observation": "An imagined Rousseau without readers separates common logic from influence. The English comparison checks inevitability. The late lecture leaves the future direction of a society of explorers open.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Distinguish implication, influence, practice and outcome."
+      ],
+      "exceptions": [
+        "A secular account leaves ultimate reconciliation in doubt."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/voice/index.md",
+        "references/framework/inquiry.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguish implication, influence, practice and outcome."
+      },
+      "passages": [
+        {
+          "group": "MP-inversion",
+          "source": "Knowing and Being — Beyond Nihilism",
+          "locator": "pp. 6–13 and note 2, PDF 19–26 and 36",
+          "speaker": "Michael Polanyi",
+          "heading": "Rousseau could have gone unread"
+        },
+        {
+          "group": "MP-inversion",
+          "source": "The Logic of Liberty — Perils of Inconsistency",
+          "locator": "pp. 93–99 and 102–105, PDF 100–106 and 109–112",
+          "speaker": "The comparison is with Turgenev’s character",
+          "heading": "Bentham and Bazarov"
+        },
+        {
+          "group": "MP-privilege",
+          "source": "The Tacit Dimension — A Society of Explorers",
+          "locator": "pp. 82–87 and 90–92",
+          "speaker": "Michael Polanyi",
+          "heading": "Where are all these explorers going?"
+        }
+      ]
+    },
+    {
+      "id": "Operation",
+      "source": "Personal Knowledge / The Tacit Dimension / Knowing and Being. The Logic of Achievement and Emergence and Life’s Irreducible Structure",
+      "locator": "§§1–3, PDF 304–309, n. 1, PDF 396 • pp. 34–42 and nn. 6–7, pp. 97–98 • §§1–2, pp. 225–227, PDF 234–236",
+      "attribution": "Michael Polanyi / The later use of boundary conditions distinguishes two interests",
+      "group_id": "MP-machine",
+      "situation": "A clock stops and the carrier and clockmaker wish to explain it.",
+      "audience": "A reader confident of physical completeness",
+      "available_information": "Weights and weight matter differently. Rules of speech operate upon possibilities left by sound.",
+      "constraints": "The operational principle alone cannot locate a mechanical fault.",
+      "observation": "A change of occupation changes the import of the same noun. Conditions of use make a higher achievement possible and can defeat it. Marginal control requires the constraints below.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Ask what the physical account leaves open and how an imposed restriction uses it."
+      ],
+      "exceptions": [
+        "A boundary can itself become the subject under study."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/lenses.md",
+        "references/framework/mechanisms.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Ask what the physical account leaves open and how an imposed restriction uses it."
+      },
+      "passages": [
+        {
+          "group": "MP-machine",
+          "source": "Personal Knowledge — The Logic of Achievement",
+          "locator": "§§1–3, PDF 304–309, n. 1, PDF 396",
+          "speaker": "Michael Polanyi",
+          "heading": "An object in transit"
+        },
+        {
+          "group": "MP-boundary",
+          "source": "The Tacit Dimension — Emergence",
+          "locator": "pp. 34–42 and nn. 6–7, pp. 97–98",
+          "speaker": "Michael Polanyi",
+          "heading": "Who disposes of the margin?"
+        },
+        {
+          "group": "MP-boundary",
+          "source": "Knowing and Being — Life’s Irreducible Structure",
+          "locator": "§§1–2, pp. 225–227, PDF 234–236",
+          "speaker": "The later use of boundary conditions distinguishes two interests",
+          "heading": "The saucepan and the chessboard"
+        }
+      ]
+    },
+    {
+      "id": "Organic",
+      "source": "Society, Economics, and Philosophy / Knowing and Being / Personal Knowledge. Do Life Processes Transcend Physics and Chemistry? and Life’s Irreducible Structure and The Rise of Man",
+      "locator": "pp. 299–303, especially the opening, the weakness of the analogy on p. 302 and the final amendment • §§3–4 and 6–7, pp. 227–230 and 231–235, PDF 236–239 and 240–244 • §§4–7, PDF 363–372, nn. 7, 16–17, PDF 401–402",
+      "attribution": "The spoken close narrows an earlier headline / The 1968 essay limits its own earlier blueprint analogy / Teilhard’s terms and the author’s final analogy",
+      "group_id": "MP-boundary",
+      "situation": "A familiar machine is used to explain an organ.",
+      "audience": "A lecturer's audience and readers of a speculative extension",
+      "available_information": "Made parts differ from grown organs. A message differs from its realization.",
+      "constraints": "A structural argument cannot supply a complete history of origins.",
+      "observation": "The sewing machine analogy is brought to its point of failure. The claim is expressly narrowed to structure. Later caveats also limit the blueprint analogy.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Withdraw excess scope at the analogy's weakest point."
+      ],
+      "exceptions": [
+        "Speculative accounts remain conjectures."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/voice/stance.md",
+        "references/framework/mechanisms.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Withdraw excess scope at the analogy's weakest point."
+      },
+      "passages": [
+        {
+          "group": "MP-boundary",
+          "source": "Society, Economics, and Philosophy — Do Life Processes Transcend Physics and Chemistry?",
+          "locator": "pp. 299–303, especially the opening, the weakness of the analogy on p. 302 and the final amendment",
+          "speaker": "The spoken close narrows an earlier headline",
+          "heading": "Why I talked so long about machines"
+        },
+        {
+          "group": "MP-boundary",
+          "source": "Knowing and Being — Life’s Irreducible Structure",
+          "locator": "§§3–4 and 6–7, pp. 227–230 and 231–235, PDF 236–239 and 240–244",
+          "speaker": "The 1968 essay limits its own earlier blueprint analogy",
+          "heading": "Where a blueprint ceases to explain"
+        },
+        {
+          "group": "MP-emergence",
+          "source": "Personal Knowledge — The Rise of Man",
+          "locator": "§§4–7, PDF 363–372, nn. 7, 16–17, PDF 401–402",
+          "speaker": "Teilhard’s terms and the author’s final analogy",
+          "heading": "An opportunity can be refused"
+        }
+      ]
+    },
+    {
+      "id": "Picture",
+      "source": "Society, Economics, and Philosophy. What is a Painting?",
+      "locator": "pp. 347–352, including the comparison with a photograph and the three-row diagram • p. 357 to p. 358, Johnson, Coleridge and the scale of illusions",
+      "attribution": "Pirenne’s suggestion, Kenneth Clark’s approach to Las Meninas, Polanyi’s account / Michael Polanyi",
+      "group_id": "MP-painting",
+      "situation": "A perspective is seen from an unfavourable position.",
+      "audience": "Gallery visitors and readers of an argument about painting",
+      "available_information": "Pozzo's columns, a framed picture and an oblique photograph show different effects.",
+      "constraints": "Pirenne's contribution and Clark's are distinguished from the author's.",
+      "observation": "Compare the ordinary picture's relative stability with the illusion and the photograph. Attention to a flat surface can help hold a picture together and can also disperse it.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Require a proposed explanation to predict another effect."
+      ],
+      "exceptions": [
+        "Coming very close can dissolve the picture."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/inquiry.md",
+        "references/voice/texture.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Require a proposed explanation to predict another effect."
+      },
+      "passages": [
+        {
+          "locator": "pp. 347–352, including the comparison with a photograph and the three-row diagram",
+          "speaker": "Pirenne’s suggestion, Kenneth Clark’s approach to Las Meninas, Polanyi’s account",
+          "heading": "The undistorted picture is the puzzle"
+        },
+        {
+          "locator": "p. 357 to p. 358, Johnson, Coleridge and the scale of illusions",
+          "speaker": "Michael Polanyi",
+          "heading": "An imaginary number"
+        }
+      ]
+    },
+    {
+      "id": "Prayer",
+      "source": "Personal Knowledge / Meaning. Intellectual Passions and From Perception to Metaphor and Works of Art and Acceptance of Religion and Meaning — Order and The Structure of Myth",
+      "locator": "§§12–13, PDF 188–195, n. 83, PDF 389 • PDF 61–67, diagrams on PDF 63 and 65–66 • PDF 73–78, diagrams on PDF 76–78 • PDF 125–131 • PDF 149–150, nn. 7–9 • PDF 106–108 and Ch. 10, PDF 125–126",
+      "attribution": "Michael Polanyi on contemplation in Personal Knowledge. Polanyi and Harry Prosch jointly on the symbol, the sonnet, worship, myth and a summons in Meaning.",
+      "group_id": "MP-art",
+      "situation": "A theory of meaning is asked to confer religious belief.",
+      "audience": "Readers comparing observation, art and worship",
+      "available_information": "The earlier signed discussion of worship differs in authority from the joint account of a flag, sonnet and Communion.",
+      "constraints": "Prosch shares responsibility for the later text. The signed passage alone supports individual phrasing.",
+      "observation": "Participation can gather dispersed associations into a symbol. Verse and message sustain one another. A prayer is itself an act of trust. The joint argument leaves acceptance of a particular summons open.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Ask what the participant does and which act of assent remains."
+      ],
+      "exceptions": [
+        "Removal of an objection supplies no particular faith."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/framework/lenses.md",
+        "references/framework/mechanisms.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Ask what the participant does and which act of assent remains."
+      },
+      "passages": [
+        {
+          "group": "MP-art",
+          "source": "Personal Knowledge — Intellectual Passions",
+          "locator": "§§12–13, PDF 188–195, n. 83, PDF 389",
+          "speaker": "Michael Polanyi",
+          "heading": "Observation, contemplation and worship"
+        },
+        {
+          "group": "MP-M4",
+          "source": "Meaning — From Perception to Metaphor",
+          "locator": "PDF 61–67, diagrams on PDF 63 and 65–66",
+          "speaker": "With Harry Prosch",
+          "heading": "The guide’s finger and the flag"
+        },
+        {
+          "group": "MP-art",
+          "source": "Meaning — Works of Art",
+          "locator": "PDF 73–78, diagrams on PDF 76–78",
+          "speaker": "With Harry Prosch on Sonnet 18",
+          "heading": "A speech that would be intolerable on the telephone"
+        },
+        {
+          "group": "MP-M10",
+          "source": "Meaning — Acceptance of Religion",
+          "locator": "PDF 125–131",
+          "speaker": "With Harry Prosch, on Communion and prayer",
+          "heading": "What is actually being done here?"
+        },
+        {
+          "group": "MP-M11",
+          "source": "Meaning — Meaning — Order",
+          "locator": "PDF 149–150, nn. 7–9",
+          "speaker": "With Harry Prosch on Santayana, James and Augustine",
+          "heading": "Could I try a religion on approval?"
+        },
+        {
+          "group": "MP-myth",
+          "source": "Meaning — The Structure of Myth",
+          "locator": "PDF 106–108 and Ch. 10, PDF 125–126",
+          "speaker": "With Harry Prosch, drawing on Eliade",
+          "heading": "What has to be made afresh each time?"
+        }
+      ]
+    },
+    {
+      "id": "Wall",
+      "source": "On Atomic Reactions Without Appreciable Inertia and On Atomic Reactions Possessing Energy of Activation",
+      "locator": "§II, pp. 33–41, Figs. 13–18, PDF 34–42 • §III, pp. 50–54, Fig. 22 and equations (6)–(9), PDF 51–55 • §III, pp. 54–59, Series 2–7 and note to Series 7, PDF 55–60",
+      "attribution": "Michael Polanyi / Polanyi on the method devised with H. v. Hartel / Measurements with H. v. Hartel and N. Meer",
+      "group_id": "MP-A3",
+      "situation": "An apparatus that records the position of a precipitate might itself supply the place of reaction.",
+      "audience": "Readers inspecting the flame experiment and its successor",
+      "available_information": "Light and precipitate have different distributions. The next procedure requires the loss within the jet to be negligible and the distribution of the other gas almost undisturbed outside it. The series count collisions per success.",
+      "constraints": "Separating two stages leaves a role for the wall. The second method has a limited range and an uncertain diffusion constant.",
+      "observation": "Polanyi admits part of the rejected account within the explanation. He distinguishes an inconclusive variation with branching from opposing effects under simultaneous changes in length and separation.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Determine where a rival explanation could operate. Test the conditions for each comparison."
+      ],
+      "exceptions": [
+        "Attributing every change in a short series to a single cause would miss the opposed changes in Series 7. Two universal comparisons in §II exceed the tables."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/index.md",
+        "references/framework/inquiry.md",
+        "references/framework/lenses.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Determine where a rival explanation could operate. Test the conditions for each comparison."
+      },
+      "passages": [
+        {
+          "group": "MP-A3",
+          "source": "On Atomic Reactions Without Appreciable Inertia",
+          "locator": "§II, pp. 33–41, Figs. 13–18, PDF 34–42",
+          "speaker": "Michael Polanyi",
+          "heading": "What the wall tells us"
+        },
+        {
+          "group": "MP-A4",
+          "source": "On Atomic Reactions Possessing Energy of Activation",
+          "locator": "§III, pp. 50–54, Fig. 22 and equations (6)–(9), PDF 51–55",
+          "speaker": "Polanyi on the method devised with H. v. Hartel",
+          "heading": "Two contrary assumptions about one flow"
+        },
+        {
+          "group": "MP-A4",
+          "source": "On Atomic Reactions Possessing Energy of Activation",
+          "locator": "§III, pp. 54–59, Series 2–7 and note to Series 7, PDF 55–60",
+          "speaker": "Measurements with H. v. Hartel and N. Meer",
+          "heading": "The same indication in opposite circumstances"
+        }
+      ]
+    },
+    {
+      "id": "Publication",
+      "source": "Collectivist Planning",
+      "locator": "Planning of Science, pp. 40–43, PDF 48–51, also Allen paper 9, pp. 130–131 • Planning of Science, pp. 46–48 n. 1, PDF 54–56, also Allen paper 9, n. 5 • Supervisory Authority and The Return of Liberalism, pp. 37–39, 57–60, PDF 45–47, 65–68, also Allen paper 9, pp. 128–129 and 139–141",
+      "attribution": "Michael Polanyi / Polanyi reading a report in the Modern Quarterly",
+      "group_id": "MP-C3",
+      "situation": "Which decisions can an authority take on behalf of workers engaged in discovering and publishing something?",
+      "audience": "Listeners to the planning lecture in April 1940",
+      "available_information": "A tentative idea may be intelligible to immediate associates. A report in the Modern Quarterly describes the reception of an actual bibliography.",
+      "constraints": "The report in a long note contains more than one voice. Allen reprints the lecture.",
+      "observation": "Concern for priority can hurry disclosure once a result has become of use. The politically compromised list shows how even a concession on scientific merit may coexist with withheld publication. The court brings out the public obligation to protect an independent decision.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Distinguish the occasion of disclosure, the conditions of publication and the public interest in protecting initiative."
+      ],
+      "exceptions": [
+        "The example establishes what the journal reported. It supplies no direct count of imprisoned scientists."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/mechanisms.md",
+        "references/voice/architecture.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguish the occasion of disclosure, the conditions of publication and the public interest in protecting initiative."
+      },
+      "passages": [
+        {
+          "locator": "Planning of Science, pp. 40–43, PDF 48–51, also Allen paper 9, pp. 130–131",
+          "speaker": "Michael Polanyi",
+          "heading": "The occasion for making an intimation public"
+        },
+        {
+          "locator": "Planning of Science, pp. 46–48 n. 1, PDF 54–56, also Allen paper 9, n. 5",
+          "speaker": "Polanyi reading a report in the Modern Quarterly",
+          "heading": "An office too scrupulous to strike out a name"
+        },
+        {
+          "locator": "Supervisory Authority and The Return of Liberalism, pp. 37–39, 57–60, PDF 45–47, 65–68, also Allen paper 9, pp. 128–129 and 139–141",
+          "speaker": "Michael Polanyi",
+          "heading": "The public interest in leaving a decision alone"
+        }
+      ]
+    },
+    {
+      "id": "Circulation",
+      "source": "The Elements of Full Employment",
+      "locator": "Ch. 1, pp. 8, 11, 17–18, PDF 21, 24 and 30–31 • Ch. 1, pp. 20–26, esp. Fig. 4 and caption, PDF 33–39 • Ch. 1, pp. 26–31, PDF 39–44 • Ch. 1, pp. 43–46, PDF 56–59 • Ch. 1, pp. 60–62, PDF 73–75",
+      "attribution": "Michael Polanyi / Polanyi’s inference from Richard Stone’s US estimates",
+      "group_id": "MP-E4",
+      "situation": "To judge a remedy one needs a comparison with the right level of employment and the right response to a sudden change.",
+      "audience": "A sceptical reader of the proposed budget",
+      "available_information": "Stone gives estimates of savings, private investment and public expenditure. A cash model and a case of wartime finance allow different simplifications.",
+      "constraints": "Investment at the desired level is hypothetical. Bond purchases may alter later liquidity. Walter James helped with the English.",
+      "observation": "The upper bound on the gap uses the boom level as an assumed minimum for investment. Fluctuations about a depressed average remain a distinct problem. An inflation objection must be tried on the rival route to ample employment. The gesture of gratitude to the saver requires a qualification before the joke.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Compare at the same level and state the behaviour assumed to persist."
+      ],
+      "exceptions": [
+        "Changes in liquidity cannot be measured here. The saver at his desk is useful in this comparison only while his savings stay put."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/inquiry.md",
+        "references/framework/decisions.md",
+        "references/voice/architecture.md",
+        "references/voice/texture.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Compare at the same level and state the behaviour assumed to persist."
+      },
+      "passages": [
+        {
+          "locator": "Ch. 1, pp. 8, 11, 17–18, PDF 21, 24 and 30–31",
+          "speaker": "Michael Polanyi",
+          "heading": "What the publicist can safely leave out"
+        },
+        {
+          "locator": "Ch. 1, pp. 20–26, esp. Fig. 4 and caption, PDF 33–39",
+          "speaker": "Michael Polanyi",
+          "heading": "A very steady depression"
+        },
+        {
+          "locator": "Ch. 1, pp. 26–31, PDF 39–44",
+          "speaker": "Polanyi’s inference from Richard Stone’s US estimates",
+          "heading": "How much must we know of the missing quantity?"
+        },
+        {
+          "locator": "Ch. 1, pp. 43–46, PDF 56–59",
+          "speaker": "Michael Polanyi",
+          "heading": "Give the objection an alternative to defend"
+        },
+        {
+          "locator": "Ch. 1, pp. 60–62, PDF 73–75",
+          "speaker": "Michael Polanyi",
+          "heading": "The more useful subscriber"
+        }
+      ]
+    }
+  ]
+}

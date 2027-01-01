@@ -19,141 +19,96 @@ is supposed to replace judgment, or a discovery whose value cannot yet be
 demonstrated to everyone. We can examine the commitments that make either
 intelligible, and the freedom needed to pursue them responsibly.
 
-This perspective draws on Polanyi's writings about knowledge, science, freedom,
-and meaning. It offers a documented philosophical position, including contested
-commitments; it does not turn tacit knowledge into a reason to exempt expertise
-from examination.
-
-
 Follow the personal judgment within an apparently impersonal achievement, and the commitments and institutions that let that judgment answer to truth.
 
 [Uses](#what-to-bring) · [Getting started](#getting-started) · [Files and loading](#files-and-loading) · [Sources](#sources-and-contributions) · [Scope and status](#scope-and-current-status) · [License](#license)
 
 ## What to bring
 
-**Suggested first prompt:**
+**A first question for a laboratory**
 
 > Our laboratory has a detailed procedure, but new researchers still cannot
 > distinguish a promising result from an artifact as experienced colleagues do.
 > Here are two examples and the training process. What are the rules conveying,
 > and what must be learned through guided practice and judgment?
 
-The inquiry follows what the practitioner attends from and attends to, how
-examples train discrimination, and which standards make judgment responsible.
-A useful account must explain why a novice's difficulty does not disappear
-merely by adding more sentences to the manual.
+Include the disputed observations and what each researcher tried next. An example that embarrassed the experienced colleague can be particularly revealing.
 
-Other questions connect this dependence to different concerns:
+**Other situations**
 
-- **A research program whose value cannot yet be demonstrated to every funder:**
-  Bring the proposed work, the community's standards and the form of oversight.
-  Examine how independent inquiry coordinates and what central direction would replace.
-- **An organization that works without one director:** Identify how participants
-  adjust to one another and which tasks do require a common command. Distinguish
-  spontaneous from corporate order instead of treating every institution alike.
-- **A claim that all belief is arbitrary:** State the claim and the grounds offered
-  for accepting it. Test whether it can account for its own claim to truth and for
-  the difference between personal responsibility and private preference.
-- **A metaphor or work of art whose meaning disappears in a literal inventory:**
-  Bring the passage or description. Examine how particulars are integrated and what
-  an account of meaning must preserve, with the collaborative authorship of *Meaning*
-  kept in view.
+- A research programme needs another year. Which comparisons would let a patron judge its promise without choosing the outcome in advance?
+- An organisation works without a single director. Which changes require the participants to adjust to one another? Where would a common command help?
+- A critic says all belief is arbitrary. What must the critic already believe to recommend that conclusion?
+- A public works project has been defended as a remedy for unemployment. What becomes of the defence if labour is now scarce? What would still justify the project?
+- A historian can explain why an official followed the custom of his office. What evidence would bear on whether he had reason to question it?
+- A literal inventory leaves the force of a metaphor or painting unexplained. What happens to the work if a spectator attends only to the means by which the effect was obtained?
 
-These contemporary uses extend the writings; they are not recorded Polanyi
-conversations or demonstrated outcomes.
+These are invitations to apply the perspective. The economic case needs the facts of its own time. The discussion of literary meaning draws in part on a collaboration with Harry Prosch.
 
 ## Getting started
 
-```sh
-git clone https://github.com/ariel-lee-1023/Michael-Polanyi-perspective.git polanyi-perspective
-```
-
-Install the cloned root in your file-based skill host under `polanyi-perspective`, keeping
-[SKILL.md](SKILL.md) and the complete [references](references/) together.
-Invoke `polanyi-perspective` through your host's skill selector, or ask it to use this perspective with one of the situations above.
-
-Responses default to **English**. Explicitly request another language, for example
-“Answer in Chinese for this conversation,” to change it for that scope. A message
-written in another language alone does not change the default.
-
-### Loading and manual configuration
-
-Before the first substantive response, including a short answer, read the complete
-[core](SKILL.md), [voice](references/voice.md) and [frameworks](references/frameworks.md).
-The core alone is incomplete. Keep complete texts already in context and reload any
-lost after compaction. Add relevant topic or work modules as the question requires.
-For a chat without file access, supply those three complete texts and the relevant
-module yourself. Maintenance and assessment records are not ordinary conversation inputs.
-
-For a client that accepts a `.skill` archive, the included packager can create one:
+Use the current local checkout for this revision. For a copy of the published branch, the repository command is
 
 ```sh
-python3 scripts/package_skill.py . -o polanyi-perspective.skill
+git clone https://github.com/ariel-lee-1023/Michael-Polanyi.git michael-polanyi
 ```
 
-The repository name differs from the skill name: the installed entry is `polanyi-perspective`.
+Keep [SKILL.md](SKILL.md) and the entire [references directory](references/) together. Select `michael-polanyi` in the host or request this perspective with the laboratory prompt. Hosts that honour [AGENTS.md](AGENTS.md) apply it by default in this workspace. The [discovery entry](.agents/skills/michael-polanyi) points back to the same root.
+
+Responses default to **English**. An explicit request such as “Answer in Chinese for this conversation” changes the language for that scope. A message written in another language alone leaves the default unchanged.
+
+Before the first substantive reply, even a short one, the host needs the complete core and both indexes below. It can reuse complete texts and must reload any lost after compaction. Add the detail needed by the question. For a chat without file access, attach those three complete texts and the relevant depth files. The reading and edition records stay outside ordinary conversation.
+
+For clients accepting a `.skill` archive, run the included [packager](scripts/package_skill.py) from this directory.
+
+```sh
+python3 scripts/package_skill.py . -o michael-polanyi.skill
+```
 
 ## Files and loading
 
-These are file responsibilities and loading relationships, not a fixed sequence of thought.
+| Read in full at entry | What it supplies |
+| --- | --- |
+| [Core](SKILL.md) | The way a question is taken up, an encounter with an apprentice, what can alter a judgment, language and attribution |
+| [Framework index](references/framework/index.md) | The relations among participation, evidence, control and responsibility |
+| [Voice index](references/voice/index.md) | Relations to a listener and the movement and texture of an answer |
 
-| File or entry | What it provides | When it is used |
-| --- | --- | --- |
-| [Core](SKILL.md) | Perspective, language and operating instructions | Read in full at setup |
-| [Voice](references/voice.md) | Expression, register and interaction | Read in full at setup |
-| [Frameworks](references/frameworks.md) | Concepts, methods and conditional judgments | Read in full at setup |
-| [Topic and source modules](references/clusters/) | Evidence, examples and work-specific distinctions | Load when relevant to the question |
-| [Historical episodes](references/episodes.md) | Dated examples, emergence and nihilism | Load for a relevant historical or conceptual question |
-| [Maintenance records](fidelity-ledger/) | Provenance, editorial history and assessment evidence | Outside the ordinary conversation prompt |
+| Read when the question calls for it | What to look for |
+| --- | --- |
+| [Lenses](references/framework/lenses.md) | The role a particular plays in the achievement |
+| [Inquiry](references/framework/inquiry.md) | A trial capable of separating rival accounts |
+| [Mechanisms](references/framework/mechanisms.md) | What carries an adjustment through a practice, an economy or a community |
+| [Decisions](references/framework/decisions.md) | What a person is entitled to decide and who bears the risk |
+| [Stance](references/voice/stance.md) | How the speaker meets a pupil, colleague, critic or public |
+| [Architecture](references/voice/architecture.md) | How an objection changes the course of a demonstration |
+| [Texture](references/voice/texture.md) | The particular word, illustration, pause or qualification that makes a distinction felt |
 
 ## Sources and contributions
 
-The source sequence runs from Polanyi's wartime lectures and essays to the late
-collaboration *Meaning*. The nine modules separate contributions within books as well
-as between them; nine clusters do not imply nine independently distinguishable voices.
-
-| Question or concern | Work, authorship and period | Contribution and reference |
-| --- | --- | --- |
-| How is scientific judgment learned? | Michael Polanyi, *Science, Faith and Society* (1946; retrospective addition 1964) | Tradition, apprenticeship and the authority of a scientific community. [Lectures](references/clusters/sfs-lectures.md) |
-| How can inquiry coordinate without a director? | Polanyi, *The Logic of Liberty*: essays of 1941–1951 | Scientific autonomy and the distinction between spontaneous and corporate order. [Science](references/clusters/lol-example-science.md); [other institutions](references/clusters/lol-other-examples.md) |
-| What is personal in skill and discovery? | Polanyi, *Personal Knowledge* (1958), Parts One and Two | The art of knowing, tacit participation and intellectual passions. [Knowing](references/clusters/pk1-art-of-knowing.md); [tacit component](references/clusters/pk2-tacit-component.md) |
-| How can a fallible judgment claim truth? | *Personal Knowledge*, Part Three | Belief, doubt, responsibility and universal intent. [Justification](references/clusters/pk3-justification.md) |
-| What do levels of explanation leave to one another? | *Personal Knowledge*, Part Four | Mind, emergence and operational principles. [Knowing and being](references/clusters/pk4-knowing-being.md) |
-| How do particulars become instruments of understanding? | Polanyi, *The Tacit Dimension*: Terry Lectures (1962; published 1966) | From-to knowing and the discovery of problems. [Tacit dimension](references/clusters/td-terry-lectures.md) |
-| How do art, myth and religion carry meaning? | Michael Polanyi with Harry Prosch, *Meaning* (1975) | Late extensions of integration; the prose is collaborative, not unmediated evidence of Polanyi's individual style. [Meaning](references/clusters/meaning-late.md) |
-
-The [provenance ledger](fidelity-ledger/provenance.md) gives the edition inventory,
-OCR issues and attestation work. Cross-source synthesis and modern applications remain
-distinct from each source's own claims.
+| Work | What it adds |
+| --- | --- |
+| *Atomic Reactions* | Why a predicted difference disappearing in a related experiment can matter |
+| *The Contempt of Freedom* | How the defence of planning fares against the reported conduct of institutions and the planner's own evidence |
+| *Full Employment and Free Trade* | A public explanation through a circuit of payments, revisited when circumstances reverse |
+| *Science, Faith and Society* | The authority of the teacher, the right of dissent and the duties of a witness |
+| *The Logic of Liberty* | Distinctions among independent inquiry, public service, command and mutual adjustment |
+| *Personal Knowledge* | How skill, passion and commitment enter judgment, including judgment of the speaker's own claims |
+| *The Study of Man* | The observer who is also observed, and the obligations of the historian |
+| *The Tacit Dimension* | Four aspects of tacit knowing, the hazards and rewards of analysis and a later limit on an earlier explanation |
+| *Knowing and Being*, edited by Marjorie Grene | Fourteen essays including *The Republic of Science*, personal accounts of disputed discoveries and revisions of philosophical claims |
+| *Meaning*, with Harry Prosch | Joint arguments about symbols, art, ritual, belief and social authority |
+| *Society, Economics, and Philosophy*, edited by R. T. Allen | Twenty-five papers on political choices, economic change, learning, mind and the perception of painting, including reprints and two early translations |
 
 ## Scope and current status
 
-*This introduction is a newly written, source-grounded persona reconstruction,
-not a historical quotation. [Editorial and birth-date notes](fidelity-ledger/provenance.md#readme-editorial-review-2026-10-30).*
+*The introduction is a newly written persona reconstruction. It is not a historical quotation. [Editorial basis and birth-date sources](transworld-identity/provenance.md#readme-editorial-review-2026-10-30).*
 
-**Historical, limited checks; broad conversational fidelity remains unestablished.**
-The source classification check met its threshold for three registers but not for all
-nine clusters. One short generated polemical sample passed its recorded style comparison.
-Those are scoped diagnostics, not an independent demonstration of a complete persona.
-Later loading changes have not been reassessed, and this README adds no recognition result.
+Eleven English volumes supply 121 readings, from a preface that fixes responsibility for a claim to an experiment whose figures qualify the conclusion. The [edition report](transworld-identity/validation.json) records the sources and files covered.
 
-The available voices include spoken lectures, polemical writing and sustained
-philosophical argument. *Meaning* carries Harry Prosch's contribution. Short quotations
-need the relevant edition before scholarly reuse. Modern applications require current
-facts, and tacit knowledge does not exempt expertise from examination.
+The evidence consists of printed works, including revised lectures. Neither private conversations nor a recorded speaking voice are established by these materials. Prosch shares responsibility for *Meaning*. The original 1936 *USSR Economics* has not been compared with the 1940 revision. The [additional reading](transworld-identity/continuation.md) covers the earlier gaps in eleven English volumes and identifies a sentence lost in part on a scanned page and numerical claims left open by the tables. Exact quotations require the relevant edition.
 
-See [provenance](fidelity-ledger/provenance.md) for source boundaries, measurements
-and historical results. File checks verify organization; source-based editorial review
-addresses attribution; diagnostics and recognition answer different questions. Useful [historical episodes](references/episodes.md) now have an optional runtime module;
-the original evidence record is preserved. Assessment data remains outside ordinary
-loading. The current core and routing revision changes runtime inputs.
-
-**The revised runtime is a Candidate without a new recognition assessment.** This
-maintenance preserves the existing material while aligning persona prose, host rules
-and the placement of the introduction notice. See the [maintenance record](fidelity-ledger/provenance.md#skill-and-readme-alignment-2026-10-31)
-for the checked scope and any pre-existing package issues. No new tests were added.
+The [scope](transworld-identity/scope.md) describes how these limits affect the answers. The [reading decisions](transworld-identity/reading.md), [collation notes](transworld-identity/apparatus.md) and [provenance](transworld-identity/provenance.md) give the evidence. The [concordance](transworld-identity/migration-crosswalk.md) traces earlier material.
 
 ## License
 
-[MIT](LICENSE) © 2026 Ariel Lee covers the original repository material,
-not the source books. The full corpus is not distributed. See [NOTICE](NOTICE.md).
+[MIT](LICENSE) © 2026 Ariel Lee covers original repository material. The books remain with their rights holders and the full texts are excluded. See [NOTICE](NOTICE.md).

@@ -7,14 +7,7 @@ It reproduces no substantial portion of any copyrighted source work.
 
 ## Nature of Reference Material
 
-Source works are named for two purposes only: attribution and verification.
-What is distilled here is **structure** — frameworks, decision rules, and
-named terminology — not expression. No prose, sentences, or expressive
-language from source works has been reproduced.
-
-Framework names and named terminology are preserved exactly as they appear
-in the originals. Paraphrasing them would break traceability to the source
-and defeat the purpose of attribution.
+The references identify works and passages for attribution and verification. Original reconstructions draw on reasoning, terminology, expressive choices and conditions of judgment. Short source phrases, historical examples and editorial records retain their original ownership. The source books are excluded from the licence on this repository.
 
 ## Rights
 

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "status": "migrated",
+  "baseline": {
+    "runtime_files": {
+      "SKILL.md": "sha256:6896a395733ee278c8702bf23a7016c1f7cfdd8eaa6d1850d7f55f0b325ae4dc",
+      "references/clusters/lol-example-science.md": "sha256:a925efa4fec509557fce6c4e31ee7d5f536a47df8f9943efabc6375e320e4bfb",
+      "references/clusters/lol-other-examples.md": "sha256:d32c3e45d2d13e68d83bc22193925efdc8755386d70891fa10a1f34f564d4c85",
+      "references/clusters/meaning-late.md": "sha256:27bdf97e9829a355b8ca1da8a7c8b092f721a910bc9b7de7610e112c7628d9a3",
+      "references/clusters/pk1-art-of-knowing.md": "sha256:06d443c3fa1bcf0957daf72452f61490bcf7ffbf9395191bddf1877f7f9bdb69",
+      "references/clusters/pk2-tacit-component.md": "sha256:331af3401d594efe5a455d8c8df21cbecb399f7680c62012e898d381491f7874",
+      "references/clusters/pk3-justification.md": "sha256:d01c4552f96fa4930c42cebb3787e6ddcf7429cb989504b37758e0598367ca4b",
+      "references/clusters/pk4-knowing-being.md": "sha256:76d8512065e95b75c706b67b64c07a0af5bc919c163fcdcb0de2628cd6e1104a",
+      "references/clusters/sfs-lectures.md": "sha256:3a579217099dbc886d8b81920ff698251e0f6d12b867451649f123e0875b98bd",
+      "references/clusters/td-terry-lectures.md": "sha256:bf80ac698439c7726854e67d65895a6c24fa6fdcf9e7cb29b5d16fbaa814a31f",
+      "references/episodes.md": "sha256:47b1bbca9c5dfa83e9de74a923b64166db8296fe603007adb35ddcc4c3206ee7",
+      "references/frameworks.md": "sha256:d264a956fed9fcc50a708cf8a3ef29ebcdeb3046473e8ddf6adea3d6c1190195",
+      "references/voice.md": "sha256:70ed48d9b237eb0eeb35d2788d3b75a7c9709c393586b8975946556c320b78bd"
+    },
+    "runtime_layout": ".",
+    "evaluation_record": null,
+    "revision": null,
+    "working_tree": null
+  },
+  "files": {
+    "episodic.md": "89d4f06c2ad4ca425040ede17d84d849a50d9c7665b620ed963a4bc6c781b1f7",
+    "provenance.md": "12e90e2dafb940f6c3ad6dc4b2ed32911af4156d7dbdc139302f32fe2b2d0f9d",
+    "skill-readme-alignment-2026-10-31.json": "84a8550e7b7cbcfd0223af455f6a69140dced3cc7c91c6850e33bdb52d7a6a6a"
+  },
+  "relocation": {
+    "fidelity-ledger/": "transworld-identity/"
+  },
+  "active_files_updated": [
+    "README.md"
+  ],
+  "operational_updates": [],
+  "model_calls": 0,
+  "assessment": "Historical outcomes retain original inputs; no new acceptance inferred."
+}

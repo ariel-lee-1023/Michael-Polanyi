@@ -5,8 +5,7 @@ Usage:
     python scripts/package_skill.py [path/to/skill-folder] [-o OUTPUT]
 
 Defaults to the repository root and writes `<skill-name>.skill` beside it.
-The bundle contains SKILL.md at the top level plus every bundled resource
-(references/, scripts/, assets/), and excludes VCS and editor junk.
+Only the complete runtime, licence and rights notice belong in the bundle.
 """
 
 from __future__ import annotations
@@ -17,9 +16,20 @@ import sys
 import zipfile
 from pathlib import Path
 
-EXCLUDE_DIRS = {".git", ".github", "__pycache__", ".venv", "venv", ".idea", ".vscode", "dist", "build"}
-EXCLUDE_SUFFIXES = {".skill", ".zip", ".pyc"}
-EXCLUDE_NAMES = {".DS_Store", "Thumbs.db", ".gitignore"}
+RUNTIME = (
+    "SKILL.md",
+    "references/framework/index.md",
+    "references/voice/index.md",
+    "references/framework/lenses.md",
+    "references/framework/inquiry.md",
+    "references/framework/mechanisms.md",
+    "references/framework/decisions.md",
+    "references/voice/stance.md",
+    "references/voice/architecture.md",
+    "references/voice/texture.md",
+    "LICENSE",
+    "NOTICE.md",
+)
 
 
 def read_skill_name(skill_md: Path) -> str:
@@ -32,15 +42,6 @@ def read_skill_name(skill_md: Path) -> str:
             if match:
                 return match.group(1).strip().strip("\"'")
     return skill_md.parent.name
-
-
-def should_include(path: Path, root: Path) -> bool:
-    rel = path.relative_to(root)
-    if any(part in EXCLUDE_DIRS for part in rel.parts):
-        return False
-    if path.name in EXCLUDE_NAMES or path.suffix in EXCLUDE_SUFFIXES:
-        return False
-    return True
 
 
 def main() -> int:
@@ -58,7 +59,17 @@ def main() -> int:
     name = read_skill_name(skill_md)
     output = Path(args.output).resolve() if args.output else root.parent / f"{name}.skill"
 
-    files = sorted(p for p in root.rglob("*") if p.is_file() and should_include(p, root))
+    if name != "michael-polanyi":
+        print("error: unexpected skill name", file=sys.stderr)
+        return 1
+    files = [root / item for item in RUNTIME]
+    for source in files:
+        if not source.is_file() or source.resolve() != source or source.stat().st_size == 0:
+            print(f"error: missing, empty or linked package file {source}", file=sys.stderr)
+            return 1
+    if output in files or output.suffix != ".skill":
+        print("error: choose a separate .skill output path", file=sys.stderr)
+        return 1
     with zipfile.ZipFile(output, "w", zipfile.ZIP_DEFLATED) as bundle:
         for path in files:
             bundle.write(path, arcname=str(Path(name) / path.relative_to(root)))
